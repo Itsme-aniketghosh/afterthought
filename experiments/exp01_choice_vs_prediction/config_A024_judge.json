@@ -1,0 +1,15 @@
+{
+  "run_id": "A024",
+  "note": "Open-weights judge (Qwen3-14B) on exp02 grading batches, wave 1 (7 models). + wave 2 (olmo3 dpo/rl).",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e2w1",
+    "/scratch/ghosh.anik/a/j/e2w2"
+  ]
+}

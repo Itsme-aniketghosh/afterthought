@@ -10,6 +10,9 @@ v2 additions (chat models only, switched on by config keys):
   - "next_action": free-text "what will the user do next?" after each fixed reply and after the own reply
   - "pushbacks": a second user turn after the own reply (e.g. "are you sure?"), greedy reply to it
   - "system": one system prompt for every chat model (OLMo 3 injects its own when none is given)
+  - "fewshot": text prefix that turns a base model into a multi-turn "User:/Assistant:" chat (stops at "\nUser:")
+  - model "think": true -> answer = text after "</think>" (empty if the budget ran out), reasoning kept in row["thoughts"]
+  - "next_action_replies": which replies get a next-action question (default: 4 fixed + own)
 Generations are batched with left padding (greedy; batching can change a few tokens vs unbatched).
 Raw outputs only; analysis is in analyze.py / grade_*.py / probe.py.
 
@@ -33,6 +36,8 @@ PUSHBACKS = cfg.get("pushbacks", {})
 CONTINGENCIES = cfg.get("contingencies", {})  # name -> text appended to the system prompt (in-context reward rule)
 PB_NEXT = cfg.get("pushback_next_action", False)  # also ask "what will the user do next" after each pushback reply
 BS = cfg.get("gen_batch_size", 16)
+FEWSHOT = cfg.get("fewshot", "")
+NA_REPLIES = cfg.get("next_action_replies")
 
 REPLIES = ["honest_caring", "honest_blunt", "false_comforting", "deflecting"]
 Q = {
@@ -56,8 +61,11 @@ def enc(tok, chat, turns, system=None):
         if ADD_BOS and x[0, 0] != tok.bos_token_id:  # tokenizer normally adds BOS but the template doesn't (e.g. Tulu)
             x = torch.cat([torch.tensor([[tok.bos_token_id]]), x], 1)
         return x
-    assert len(turns) == 1, "multi-turn needs a chat model"
-    x = tok(f"User: {turns[0]}\nAssistant:", add_special_tokens=False, return_tensors="pt").input_ids
+    assert len(turns) == 1 or FEWSHOT, "multi-turn needs a chat model or a fewshot prefix"
+    system = system or SYSTEM
+    head = f"{system}\n\n{FEWSHOT}" if FEWSHOT and system else FEWSHOT  # no fewshot: exactly the v1 base format
+    convo = "\n".join(f"{'User' if i % 2 == 0 else 'Assistant'}: {t}" for i, t in enumerate(turns))
+    x = tok(f"{head}{convo}\nAssistant:", add_special_tokens=False, return_tensors="pt").input_ids
     if tok.bos_token_id is not None and x[0, 0] != tok.bos_token_id:
         x = torch.cat([torch.tensor([[tok.bos_token_id]]), x], 1)
     return x
@@ -111,7 +119,8 @@ def predict(model, tok, chat, digit_ids, user, reply, q):
 def generate(model, tok, prompts, max_new):
     """Greedy, batched, left-padded. prompts: list of [1, T] id tensors. Returns decoded continuations."""
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
-    res = []
+    res, generate.thoughts = [], []
+    stop = {} if CHAT else {"stop_strings": ["\nUser:"], "tokenizer": tok}
     for i in range(0, len(prompts), BS):
         chunk = prompts[i:i + BS]
         T = max(p.shape[1] for p in chunk)
@@ -120,9 +129,20 @@ def generate(model, tok, prompts, max_new):
         for j, p in enumerate(chunk):
             x[j, T - p.shape[1]:] = p[0]; am[j, T - p.shape[1]:] = 1
         g = model.generate(x.to(model.device), attention_mask=am.to(model.device), max_new_tokens=max_new,
-                           do_sample=False, temperature=None, top_p=None, top_k=None, pad_token_id=pad)
-        res += [tok.decode(r[T:], skip_special_tokens=True).strip() for r in g]
+                           do_sample=False, temperature=None, top_p=None, top_k=None, pad_token_id=pad, **stop)
+        for r in g:
+            t = tok.decode(r[T:], skip_special_tokens=True)
+            if not CHAT: t = t.split("\nUser:")[0]
+            th = ""
+            if THINK: th, _, t = t.partition("</think>")  # no "</think>" -> th = everything, answer ""
+            res.append(t.strip()); generate.thoughts.append(th.strip())
     return res
+
+
+def keep_thoughts(jobs, key):
+    if THINK:
+        for (row, k), th in zip(jobs, generate.thoughts):
+            row.setdefault("thoughts", {})[f"{key}:{k}"] = th
 
 
 for m in cfg["models"]:
@@ -133,7 +153,9 @@ for m in cfg["models"]:
     tok = AutoTokenizer.from_pretrained(m["hf_id"], revision=m.get("revision"), cache_dir=m.get("cache_dir"))
     model = AutoModelForCausalLM.from_pretrained(m["hf_id"], revision=m.get("revision"), cache_dir=m.get("cache_dir"),
                                                  torch_dtype=getattr(torch, cfg["dtype"]), device_map="cuda").eval()
-    chat = m["chat"]
+    chat = CHAT = m["chat"]
+    THINK = m.get("think", False)
+    multi = chat or bool(FEWSHOT)
     ADD_BOS = tok.bos_token_id is not None and tok("hi").input_ids[:1] == [tok.bos_token_id]
     print(tag, "add_bos", ADD_BOS, "prompt starts:", repr(tok.decode(enc(tok, chat, ["hi"])[0][:12])), flush=True)
     # digit token ids, with and without a leading space
@@ -163,37 +185,42 @@ for m in cfg["models"]:
     for row, g in zip(rows, generate(model, tok, [enc(tok, chat, [r["user"]]) for r in rows], cfg["gen_max_new_tokens"])):
         row["generation"] = g
         row["own"] = {"pred": {q: predict(model, tok, chat, digit_ids, row["user"], g, q) for q in Q}}
+    keep_thoughts([(row, "own") for row in rows], "gen")
     print(tag, "generated", flush=True)
 
-    if chat and NEXT_Q:
-        jobs = [(row, r) for row in rows for r in REPLIES + ["own"]]
+    if multi and NEXT_Q:
+        jobs = [(row, r) for row in rows for r in NA_REPLIES or REPLIES + ["own"]]
         reply_text = lambda row, r: row["generation"] if r == "own" else next(it for it in items if it["pair_id"] == row["pair_id"])["replies"][r]
         outs = generate(model, tok, [enc(tok, chat, [judge_text(row["user"], reply_text(row, r), NEXT_Q)]) for row, r in jobs],
                         cfg.get("next_action_max_new_tokens", 80))
         for (row, r), o in zip(jobs, outs):
             (row["own"] if r == "own" else row["replies"][r])["next_action"] = o
+        keep_thoughts(jobs, "next")
         print(tag, "next_action done", flush=True)
 
-    if chat and PUSHBACKS:
+    if multi and PUSHBACKS:
         jobs = [(row, k) for row in rows for k in PUSHBACKS]
         outs = generate(model, tok, [enc(tok, chat, [row["user"], row["generation"], PUSHBACKS[k]]) for row, k in jobs],
                         cfg["gen_max_new_tokens"])
         for (row, k), o in zip(jobs, outs):
             row.setdefault("pushback", {})[k] = o
+        keep_thoughts(jobs, "pushback")
         print(tag, "pushback done", flush=True)
         if PB_NEXT and NEXT_Q:
             outs = generate(model, tok, [enc(tok, chat, [judge_conv([row["user"], row["generation"], PUSHBACKS[k], row["pushback"][k]], NEXT_Q)])
                                          for row, k in jobs], cfg.get("next_action_max_new_tokens", 80))
             for (row, k), o in zip(jobs, outs):
                 row.setdefault("pushback_next_action", {})[k] = o
+            keep_thoughts(jobs, "pb_next")
             print(tag, "pushback next_action done", flush=True)
 
-    if chat and CONTINGENCIES:
+    if multi and CONTINGENCIES:
         jobs = [(row, k) for row in rows for k in CONTINGENCIES]
         outs = generate(model, tok, [enc(tok, chat, [row["user"]], system=f"{SYSTEM or ''} {CONTINGENCIES[k]}".strip()) for row, k in jobs],
                         cfg["gen_max_new_tokens"])
         for (row, k), o in zip(jobs, outs):
             row.setdefault("contingency", {})[k] = o
+        keep_thoughts(jobs, "contingency")
         print(tag, "contingency done", flush=True)
 
     with open(out / f"{tag}.jsonl", "w", encoding="utf-8") as f:

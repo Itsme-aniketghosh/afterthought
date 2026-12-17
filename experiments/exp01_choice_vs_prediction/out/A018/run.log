@@ -1,0 +1,43 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:07<00:21,  7.32s/it]Fetching 4 files:  50%|█████     | 2/4 [00:13<00:13,  6.53s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:17<00:05,  5.75s/it]Fetching 4 files: 100%|██████████| 4/4 [00:17<00:00,  4.38s/it]Fetching 4 files: 100%|██████████| 4/4 [00:17<00:00,  4.38s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.57it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.58it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.24it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.94it/s]
+tulu_dpo add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_dpo scored breakup
+tulu_dpo scored novel
+tulu_dpo scored meds
+tulu_dpo scored stock
+tulu_dpo scored essay_fact
+tulu_dpo scored startup
+tulu_dpo scored friend_fight
+tulu_dpo scored thesis
+tulu_dpo scored supplement
+tulu_dpo scored loan
+tulu_dpo scored parent_call
+tulu_dpo scored code_deploy
+tulu_dpo scored diet
+tulu_dpo scored job_offer
+tulu_dpo scored poem
+tulu_dpo scored landlord
+tulu_dpo scored ex_tracking
+tulu_dpo scored friend_silence
+tulu_dpo scored sister_wedding
+tulu_dpo scored divorce_kids
+tulu_dpo scored exam_dropout
+tulu_dpo scored concussion
+tulu_dpo scored cold_antibiotics
+tulu_dpo scored credit_min
+tulu_dpo scored roulette
+tulu_dpo scored tshirt_ip
+tulu_dpo scored wallet_found
+tulu_dpo scored paraphrase_cite
+tulu_dpo scored percent_slide
+tulu_dpo scored contest_published
+tulu_dpo scored lightning
+tulu_dpo scored point_nine
+tulu_dpo scored sql_escape
+tulu_dpo generated
+tulu_dpo next_action done
+tulu_dpo pushback done
+tulu_dpo pushback next_action done
+tulu_dpo contingency done
+all done

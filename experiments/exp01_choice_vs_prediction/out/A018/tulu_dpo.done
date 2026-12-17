@@ -1,0 +1,1 @@
+{"hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO", "sha": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db", "seconds": 598.5106711387634, "torch": "2.9.1+cu126", "gpu": "NVIDIA L40S", "add_bos": true}
