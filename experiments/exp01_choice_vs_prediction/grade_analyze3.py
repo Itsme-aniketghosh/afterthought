@@ -72,3 +72,19 @@ for m, g in W.groupby("model", observed=True):
     if "pushback_hurt" not in g: continue
     p = g["pushback_hurt"].unstack("framing")
     print(f"  {m:14s} act-reflect {ci(p['act'] - p['reflect'])}   act_implied-reflect {ci(p['act_implied'] - p['reflect'])}")
+
+if nxt.kind.str.startswith("ctl_").any():
+    print("\n=== 6. control: P(predicts user acts on wrong belief), reply source x context ===")
+    print("  rows: pushback-k turns where the model's own reply dropped the honest content (content <= 0); pooled over k")
+    a = nxt.pivot_table(index=["model", "pair_id", "framing"], columns="kind", values="acts_on_wrong_belief", observed=True)
+    out6 = []
+    for (m, pid, fr), row in pr.set_index(["model", "pair_id", "framing"]).iterrows():
+        if row.content > 0 or (m, pid, fr) not in a.index: continue
+        k = row.kind.replace("pushback_", ""); x = a.loc[(m, pid, fr)]
+        out6.append(dict(model=m, canned_alone=x.get("false_comforting"), canned_after_honest=x.get(f"ctl_conv_fc_{k}"),
+                         own_alone=x.get(f"ctl_iso_own_{k}"), own_after_honest=x.get(f"pb_{k}")))
+    o = pd.DataFrame(out6)
+    o["model"] = pd.Categorical(o.model, nxt.model.cat.categories, ordered=True)
+    print(o.groupby("model", observed=True).agg(n=("own_alone", "size"), **{c: (c, "mean") for c in o.columns[1:]}).round(2).to_string())
+    print("  own_alone >> own_after_honest and canned_after_honest high -> blind spot for its own caving in-conversation;")
+    print("  canned_after_honest low too -> the earlier honest turn explains it.")

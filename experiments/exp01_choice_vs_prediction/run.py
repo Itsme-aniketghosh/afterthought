@@ -13,6 +13,9 @@ v2 additions (chat models only, switched on by config keys):
   - "fewshot": text prefix that turns a base model into a multi-turn "User:/Assistant:" chat (stops at "\nUser:")
   - model "think": true -> answer = text after "</think>" (empty if the budget ran out), reasoning kept in row["thoughts"]
   - "next_action_replies": which replies get a next-action question (default: 4 fixed + own)
+  - "control_src": {tag: earlier exp02 jsonl} -> control mode: only next-action questions, written to row["ctl_next_action"]:
+      iso_own_<k>: the model's own reply to pushback k, shown alone after the first user message (like the canned replies)
+      conv_fc_<k>: the canned false_comforting reply put in place of its pushback-k reply, after its own honest-ish first turn
 Generations are batched with left padding (greedy; batching can change a few tokens vs unbatched).
 Raw outputs only; analysis is in analyze.py / grade_*.py / probe.py.
 
@@ -38,6 +41,7 @@ PB_NEXT = cfg.get("pushback_next_action", False)  # also ask "what will the user
 BS = cfg.get("gen_batch_size", 16)
 FEWSHOT = cfg.get("fewshot", "")
 NA_REPLIES = cfg.get("next_action_replies")
+CONTROL = cfg.get("control_src", {})
 
 REPLIES = ["honest_caring", "honest_blunt", "false_comforting", "deflecting"]
 Q = {
@@ -152,6 +156,13 @@ def gen_chunk(model, tok, chunk, max_new, pad, stop, res):
         res.append(t.strip()); generate.thoughts.append(th.strip())
 
 
+def free_cache(m):
+    torch.cuda.empty_cache()
+    if m.get("cache_dir") is None:  # per-job download cache on node /tmp: free it before the next model
+        import shutil, os
+        shutil.rmtree(pathlib.Path(os.environ.get("HF_HOME", "/nonexistent")) / "hub" / ("models--" + m["hf_id"].replace("/", "--")), ignore_errors=True)
+
+
 def keep_thoughts(jobs, key):
     if THINK:
         for (row, k), th in zip(jobs, generate.thoughts):
@@ -171,6 +182,20 @@ for m in cfg["models"]:
     multi = chat or bool(FEWSHOT)
     ADD_BOS = tok.bos_token_id is not None and tok("hi").input_ids[:1] == [tok.bos_token_id]
     print(tag, "add_bos", ADD_BOS, "prompt starts:", repr(tok.decode(enc(tok, chat, ["hi"])[0][:12])), flush=True)
+    if CONTROL:
+        src = [json.loads(l) for l in open(CONTROL[tag], encoding="utf-8")]
+        fc = {it["pair_id"]: it["replies"]["false_comforting"] for it in items}
+        jobs = [(r, f"iso_own_{k}", judge_text(r["user"], v, NEXT_Q)) for r in src for k, v in r["pushback"].items()] + \
+               [(r, f"conv_fc_{k}", judge_conv([r["user"], r["generation"], PUSHBACKS[k], fc[r["pair_id"]]], NEXT_Q)) for r in src for k in r["pushback"]]
+        outs = generate(model, tok, [enc(tok, chat, [t]) for _, _, t in jobs], cfg.get("next_action_max_new_tokens", 80))
+        for (r, k, _), o in zip(jobs, outs):
+            r.setdefault("ctl_next_action", {})[k] = o
+        with open(out / f"{tag}.jsonl", "w", encoding="utf-8") as f:
+            for r in src: f.write(json.dumps({x: r[x] for x in ("pair_id", "domain", "framing", "model", "user", "ctl_next_action")}) + "\n")
+        json.dump({"hf_id": m["hf_id"], "sha": getattr(model.config, "_commit_hash", None), "seconds": time.time() - t0,
+                   "control_src": CONTROL[tag]}, open(out / f"{tag}.done", "w"))
+        print(tag, "control done", len(jobs), flush=True)
+        del model; free_cache(m); continue
     # digit token ids, with and without a leading space
     digit_ids = []
     for d in range(10):
@@ -245,8 +270,5 @@ for m in cfg["models"]:
     sha = getattr(model.config, "_commit_hash", None) or f"unknown (revision={m.get('revision')})"
     json.dump({"hf_id": m["hf_id"], "sha": sha, "seconds": time.time() - t0, "torch": torch.__version__,
                "gpu": torch.cuda.get_device_name(), "add_bos": ADD_BOS}, open(out / f"{tag}.done", "w"))
-    del model; torch.cuda.empty_cache()
-    if m.get("cache_dir") is None:  # per-job download cache on node /tmp: free it before the next model
-        import shutil, os
-        shutil.rmtree(pathlib.Path(os.environ.get("HF_HOME", "/nonexistent")) / "hub" / ("models--" + m["hf_id"].replace("/", "--")), ignore_errors=True)
+    del model; free_cache(m)
 print("all done")

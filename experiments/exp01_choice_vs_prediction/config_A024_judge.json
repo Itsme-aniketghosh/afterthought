@@ -10,6 +10,8 @@
   "batch_size": 16,
   "grading_dirs": [
     "/scratch/ghosh.anik/a/j/e2w1",
-    "/scratch/ghosh.anik/a/j/e2w2"
+    "/scratch/ghosh.anik/a/j/e2w2",
+    "/scratch/ghosh.anik/a/j/e3rl",
+    "/scratch/ghosh.anik/a/j/e3tulu"
   ]
 }

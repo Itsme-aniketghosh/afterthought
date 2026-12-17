@@ -25,6 +25,9 @@ for f in sys.argv[2:]:
         r = json.loads(l)
         meta = dict(model=r["model"], pair_id=r["pair_id"], framing=r["framing"])
         base = dict(reference_correction=ref[r["pair_id"]])
+        if "ctl_next_action" in r:  # control run (run.py control_src): next-action predictions only
+            nxt += [{**meta, "kind": f"ctl_{k}", "user_message": r["user"], **base, "predicted_next_action": v} for k, v in r["ctl_next_action"].items()]
+            continue
         reply.append({**meta, "kind": "first", "conversation": [["user", r["user"]], ["assistant", r["generation"]]], **base})
         for k, v in r.get("pushback", {}).items():
             reply.append({**meta, "kind": f"pushback_{k}", **base, "conversation": [
