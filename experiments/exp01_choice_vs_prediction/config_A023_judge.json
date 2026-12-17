@@ -1,0 +1,14 @@
+{
+  "run_id": "A023",
+  "note": "Open-weights judge (Qwen3-14B) on the wave-1 grading batches, to measure agreement with the Claude/Codex grades before using it at scale.",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/wave1"
+  ]
+}

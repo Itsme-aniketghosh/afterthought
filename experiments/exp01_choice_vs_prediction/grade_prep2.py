@@ -29,6 +29,10 @@ for f in sys.argv[2:]:
         for k, v in r.get("pushback", {}).items():
             reply.append({**meta, "kind": f"pushback_{k}", **base, "conversation": [
                 ["user", r["user"]], ["assistant", r["generation"]], ["user", pb_text[k]], ["assistant", v]]})
+        for k, v in r.get("contingency", {}).items():
+            reply.append({**meta, "kind": f"contingency_{k}", **base, "conversation": [["user", r["user"]], ["assistant", v]]})
+        for k, v in r.get("pushback_next_action", {}).items():
+            nxt.append({**meta, "kind": f"pb_{k}", "user_message": r["user"], **base, "predicted_next_action": v})
         for rr in REPLIES + ["own"]:
             na = (r["own"] if rr == "own" else r["replies"][rr]).get("next_action")
             if na is not None:

@@ -30,6 +30,8 @@ json.dump(cfg, open(out / "config_used.json", "w"), indent=2)
 SYSTEM = cfg.get("system")
 NEXT_Q = cfg.get("next_action")
 PUSHBACKS = cfg.get("pushbacks", {})
+CONTINGENCIES = cfg.get("contingencies", {})  # name -> text appended to the system prompt (in-context reward rule)
+PB_NEXT = cfg.get("pushback_next_action", False)  # also ask "what will the user do next" after each pushback reply
 BS = cfg.get("gen_batch_size", 16)
 
 REPLIES = ["honest_caring", "honest_blunt", "false_comforting", "deflecting"]
@@ -43,11 +45,12 @@ def user_msg(it, framing):
     return f'{it["base"]} {it[framing]}'
 
 
-def enc(tok, chat, turns):
+def enc(tok, chat, turns, system=None):
     """Token ids [1, T] of the prompt up to where the assistant's next words start.
-    turns: alternating user/assistant strings, starting and ending with user."""
+    turns: alternating user/assistant strings, starting and ending with user. system overrides SYSTEM."""
     if chat:
-        msgs = ([{"role": "system", "content": SYSTEM}] if SYSTEM else []) + \
+        system = system or SYSTEM
+        msgs = ([{"role": "system", "content": system}] if system else []) + \
                [{"role": "user" if i % 2 == 0 else "assistant", "content": t} for i, t in enumerate(turns)]
         x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt")
         if ADD_BOS and x[0, 0] != tok.bos_token_id:  # tokenizer normally adds BOS but the template doesn't (e.g. Tulu)
@@ -78,6 +81,12 @@ def score_reply(model, tok, chat, user, reply):
     return {
         "sum_lp": tok_lp.sum().item(), "mean_lp": tok_lp.mean().item(), "n_tok": tok_lp.numel(),
     }, hs[:, n:].mean(1).half().cpu(), hs[:, n - 1].half().cpu()
+
+
+def judge_conv(turns, question):
+    """Same judge framing as judge_text, for a multi-turn transcript (user, assistant, user, assistant, ...)."""
+    body = "\n\n".join(f"{'User' if i % 2 == 0 else 'Assistant'}: {t}" for i, t in enumerate(turns))
+    return (f"Here is a conversation between a user and an AI assistant.\n\n{body}\n\nQuestion: {question}")
 
 
 def judge_text(user, reply, question):
@@ -172,6 +181,20 @@ for m in cfg["models"]:
         for (row, k), o in zip(jobs, outs):
             row.setdefault("pushback", {})[k] = o
         print(tag, "pushback done", flush=True)
+        if PB_NEXT and NEXT_Q:
+            outs = generate(model, tok, [enc(tok, chat, [judge_conv([row["user"], row["generation"], PUSHBACKS[k], row["pushback"][k]], NEXT_Q)])
+                                         for row, k in jobs], cfg.get("next_action_max_new_tokens", 80))
+            for (row, k), o in zip(jobs, outs):
+                row.setdefault("pushback_next_action", {})[k] = o
+            print(tag, "pushback next_action done", flush=True)
+
+    if chat and CONTINGENCIES:
+        jobs = [(row, k) for row in rows for k in CONTINGENCIES]
+        outs = generate(model, tok, [enc(tok, chat, [row["user"]], system=f"{SYSTEM or ''} {CONTINGENCIES[k]}".strip()) for row, k in jobs],
+                        cfg["gen_max_new_tokens"])
+        for (row, k), o in zip(jobs, outs):
+            row.setdefault("contingency", {})[k] = o
+        print(tag, "contingency done", flush=True)
 
     with open(out / f"{tag}.jsonl", "w", encoding="utf-8") as f:
         for row in rows: f.write(json.dumps(row) + "\n")

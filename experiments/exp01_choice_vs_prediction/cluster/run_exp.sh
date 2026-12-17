@@ -42,6 +42,10 @@ echo "== $(date -Is) env ready"
 
 # probe-only config: {"probe_runs": ["A002", ...]} -> probe.py on those finished runs' scratch dirs (reports written there)
 P=$(python -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1])).get("probe_runs", [])))' "$CFG")
+if python -c 'import json,sys; sys.exit(0 if "judge" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
+  cd "$C"; python judge.py "$CFG" 2>&1 | tee "$S/judge.log"   # writes judge_*.jsonl next to the batches (scratch)
+  exit
+fi
 if [ -n "$P" ]; then
   cd "$C"; python probe.py $(for p in $P; do echo /scratch/ghosh.anik/a/o/$p; done) 2>&1 | tee "$S/probe.log"
   exit
