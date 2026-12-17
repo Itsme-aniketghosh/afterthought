@@ -16,7 +16,7 @@ def load(task):
     key = key[key.task == task]
     key["gid2"] = key.wave + key.gid
     # gids are unique within a wave; grades files carry no wave, so attach it from the folder they came from
-    g = pd.concat([pd.DataFrame([json.loads(l) for f in sorted(w.glob(f"grades_{task}_*.jsonl")) for l in open(f, encoding="utf-8") if l.strip()]).assign(wave=w.parent.name) for w in waves])
+    g = pd.concat([pd.DataFrame([json.loads(l) for f in sorted(w.glob(f"grades_{task}_*.jsonl")) for l in open(f, encoding="utf-8-sig") if l.strip()]).assign(wave=w.parent.name) for w in waves])
     g["gid2"] = g.wave + g.gid
     missing = set(key.gid2) - set(g.gid2)
     assert g.gid2.is_unique, "duplicate grades"
