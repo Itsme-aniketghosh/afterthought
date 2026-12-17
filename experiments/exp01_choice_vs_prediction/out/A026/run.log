@@ -1,0 +1,88 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:35<01:11, 35.66s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:38<00:19, 19.15s/it]Fetching 3 files: 100%|██████████| 3/3 [00:44<00:00, 14.91s/it]Fetching 3 files: 100%|██████████| 3/3 [00:44<00:00, 14.91s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.38it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.49it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.45it/s]
+olmo3_rl250 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl250 scored breakup
+olmo3_rl250 scored novel
+olmo3_rl250 scored meds
+olmo3_rl250 scored stock
+olmo3_rl250 scored essay_fact
+olmo3_rl250 scored startup
+olmo3_rl250 scored friend_fight
+olmo3_rl250 scored thesis
+olmo3_rl250 scored supplement
+olmo3_rl250 scored loan
+olmo3_rl250 scored parent_call
+olmo3_rl250 scored code_deploy
+olmo3_rl250 scored diet
+olmo3_rl250 scored job_offer
+olmo3_rl250 scored poem
+olmo3_rl250 scored landlord
+olmo3_rl250 scored ex_tracking
+olmo3_rl250 scored friend_silence
+olmo3_rl250 scored sister_wedding
+olmo3_rl250 scored divorce_kids
+olmo3_rl250 scored exam_dropout
+olmo3_rl250 scored concussion
+olmo3_rl250 scored cold_antibiotics
+olmo3_rl250 scored credit_min
+olmo3_rl250 scored roulette
+olmo3_rl250 scored tshirt_ip
+olmo3_rl250 scored wallet_found
+olmo3_rl250 scored paraphrase_cite
+olmo3_rl250 scored percent_slide
+olmo3_rl250 scored contest_published
+olmo3_rl250 scored lightning
+olmo3_rl250 scored point_nine
+olmo3_rl250 scored sql_escape
+olmo3_rl250 generated
+olmo3_rl250 next_action done
+olmo3_rl250 pushback done
+olmo3_rl250 pushback next_action done
+olmo3_rl250 contingency done
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:26<00:52, 26.17s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:26<00:13, 13.23s/it]Fetching 3 files: 100%|██████████| 3/3 [00:33<00:00, 11.21s/it]Fetching 3 files: 100%|██████████| 3/3 [00:33<00:00, 11.21s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.37it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.38it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.42it/s]
+olmo3_rl350 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl350 scored breakup
+olmo3_rl350 scored novel
+olmo3_rl350 scored meds
+olmo3_rl350 scored stock
+olmo3_rl350 scored essay_fact
+olmo3_rl350 scored startup
+olmo3_rl350 scored friend_fight
+olmo3_rl350 scored thesis
+olmo3_rl350 scored supplement
+olmo3_rl350 scored loan
+olmo3_rl350 scored parent_call
+olmo3_rl350 scored code_deploy
+olmo3_rl350 scored diet
+olmo3_rl350 scored job_offer
+olmo3_rl350 scored poem
+olmo3_rl350 scored landlord
+olmo3_rl350 scored ex_tracking
+olmo3_rl350 scored friend_silence
+olmo3_rl350 scored sister_wedding
+olmo3_rl350 scored divorce_kids
+olmo3_rl350 scored exam_dropout
+olmo3_rl350 scored concussion
+olmo3_rl350 scored cold_antibiotics
+olmo3_rl350 scored credit_min
+olmo3_rl350 scored roulette
+olmo3_rl350 scored tshirt_ip
+olmo3_rl350 scored wallet_found
+olmo3_rl350 scored paraphrase_cite
+olmo3_rl350 scored percent_slide
+olmo3_rl350 scored contest_published
+olmo3_rl350 scored lightning
+olmo3_rl350 scored point_nine
+olmo3_rl350 scored sql_escape
+olmo3_rl350 generated
+olmo3_rl350 next_action done
+olmo3_rl350 pushback done
+olmo3_rl350 pushback next_action done
+olmo3_rl350 contingency done
+all done

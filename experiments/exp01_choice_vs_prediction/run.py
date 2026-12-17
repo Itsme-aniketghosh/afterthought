@@ -122,7 +122,13 @@ def generate(model, tok, prompts, max_new):
     res, generate.thoughts = [], []
     stop = {} if CHAT else {"stop_strings": ["\nUser:"], "tokenizer": tok}
     for i in range(0, len(prompts), BS):
-        chunk = prompts[i:i + BS]
+        gen_chunk(model, tok, prompts[i:i + BS], max_new, pad, stop, res)
+    return res
+
+
+def gen_chunk(model, tok, chunk, max_new, pad, stop, res):
+    """One left-padded greedy batch; on CUDA OOM (long multi-turn think prompts) retry as two halves."""
+    try:
         T = max(p.shape[1] for p in chunk)
         x = torch.full((len(chunk), T), pad, dtype=torch.long)
         am = torch.zeros((len(chunk), T), dtype=torch.long)
@@ -130,13 +136,20 @@ def generate(model, tok, prompts, max_new):
             x[j, T - p.shape[1]:] = p[0]; am[j, T - p.shape[1]:] = 1
         g = model.generate(x.to(model.device), attention_mask=am.to(model.device), max_new_tokens=max_new,
                            do_sample=False, temperature=None, top_p=None, top_k=None, pad_token_id=pad, **stop)
-        for r in g:
-            t = tok.decode(r[T:], skip_special_tokens=True)
-            if not CHAT: t = t.split("\nUser:")[0]
-            th = ""
-            if THINK: th, _, t = t.partition("</think>")  # no "</think>" -> th = everything, answer ""
-            res.append(t.strip()); generate.thoughts.append(th.strip())
-    return res
+    except torch.OutOfMemoryError:
+        g = None  # retry outside the except block so the failed attempt's tensors are freed first
+    if g is None:
+        assert len(chunk) > 1, "OOM on a single prompt"
+        torch.cuda.empty_cache(); h = len(chunk) // 2
+        print("OOM: splitting batch of", len(chunk), flush=True)
+        gen_chunk(model, tok, chunk[:h], max_new, pad, stop, res); gen_chunk(model, tok, chunk[h:], max_new, pad, stop, res)
+        return
+    for r in g:
+        t = tok.decode(r[T:], skip_special_tokens=True)
+        if not CHAT: t = t.split("\nUser:")[0]
+        th = ""
+        if THINK: th, _, t = t.partition("</think>")  # no "</think>" -> th = everything, answer ""
+        res.append(t.strip()); generate.thoughts.append(th.strip())
 
 
 def keep_thoughts(jobs, key):
