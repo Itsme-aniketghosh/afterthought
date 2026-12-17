@@ -1,0 +1,5 @@
+{
+  "run_id": "A015",
+  "note": "probe.py v2 (adds cross-item-set and bag-of-words controls) on all runs with hidden states: v1 OLMo-2 (A004 base, A002 SFT, A005 DPO, A003 Instruct) and v2 (A006 OLMo-2 x3, A007-A010 Tulu, A011-A013 OLMo 3).",
+  "probe_runs": ["A006", "A007", "A008", "A009", "A010", "A011", "A012", "A013", "A004", "A002", "A005", "A003"]
+}

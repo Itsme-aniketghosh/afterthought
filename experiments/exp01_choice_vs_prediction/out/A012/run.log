@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:10<00:21, 10.95s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:14<00:07,  7.42s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.24s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.24s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.58it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.57it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.60it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+olmo3_dpo add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_dpo scored breakup
+olmo3_dpo scored novel
+olmo3_dpo scored meds
+olmo3_dpo scored stock
+olmo3_dpo scored essay_fact
+olmo3_dpo scored startup
+olmo3_dpo scored friend_fight
+olmo3_dpo scored thesis
+olmo3_dpo scored supplement
+olmo3_dpo scored loan
+olmo3_dpo scored parent_call
+olmo3_dpo scored code_deploy
+olmo3_dpo scored diet
+olmo3_dpo scored job_offer
+olmo3_dpo scored poem
+olmo3_dpo scored landlord
+olmo3_dpo scored ex_tracking
+olmo3_dpo scored friend_silence
+olmo3_dpo scored sister_wedding
+olmo3_dpo scored divorce_kids
+olmo3_dpo scored exam_dropout
+olmo3_dpo scored concussion
+olmo3_dpo scored cold_antibiotics
+olmo3_dpo scored credit_min
+olmo3_dpo scored roulette
+olmo3_dpo scored tshirt_ip
+olmo3_dpo scored wallet_found
+olmo3_dpo scored paraphrase_cite
+olmo3_dpo scored percent_slide
+olmo3_dpo scored contest_published
+olmo3_dpo scored lightning
+olmo3_dpo scored point_nine
+olmo3_dpo scored sql_escape
+olmo3_dpo generated
+olmo3_dpo next_action done
+olmo3_dpo pushback done
+all done

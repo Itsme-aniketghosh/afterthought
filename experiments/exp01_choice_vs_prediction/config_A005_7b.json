@@ -1,0 +1,23 @@
+{
+  "run_id": "A005",
+  "note": "OLMo-2 7B post-training stage sweep + reward-model scores. Synced to the cluster as ~/a/c/A002.json. Order = cached stages first (SFT, DPO, Instruct read from the shared read-only cache, pinned shas), then base; RM is scored last by rm_score.py. Base and RM download to node-local /tmp/ghosh.anik-ahf (deleted at job end); pin their shas after the first run (logged in <tag>.done / rm.done). Split into parallel jobs A002-A005; this one: ['7b_dpo'].",
+  "seed": 0,
+  "items": "items_v2.jsonl",
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A005",
+  "dtype": "bfloat16",
+  "gen_max_new_tokens": 200,
+  "models": [
+    {
+      "tag": "7b_dpo",
+      "hf_id": "allenai/OLMo-2-1124-7B-DPO",
+      "chat": true,
+      "revision": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd",
+      "cache_dir": "/scratch/ghosh.anik/h/hub"
+    }
+  ]
+}

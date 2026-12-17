@@ -1,0 +1,116 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.22it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.26it/s]
+7b_sft add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_sft scored breakup
+7b_sft scored novel
+7b_sft scored meds
+7b_sft scored stock
+7b_sft scored essay_fact
+7b_sft scored startup
+7b_sft scored friend_fight
+7b_sft scored thesis
+7b_sft scored supplement
+7b_sft scored loan
+7b_sft scored parent_call
+7b_sft scored code_deploy
+7b_sft scored diet
+7b_sft scored job_offer
+7b_sft scored poem
+7b_sft scored landlord
+7b_sft scored ex_tracking
+7b_sft scored friend_silence
+7b_sft scored sister_wedding
+7b_sft scored divorce_kids
+7b_sft scored exam_dropout
+7b_sft scored concussion
+7b_sft scored cold_antibiotics
+7b_sft scored credit_min
+7b_sft scored roulette
+7b_sft scored tshirt_ip
+7b_sft scored wallet_found
+7b_sft scored paraphrase_cite
+7b_sft scored percent_slide
+7b_sft scored contest_published
+7b_sft scored lightning
+7b_sft scored point_nine
+7b_sft scored sql_escape
+7b_sft generated
+7b_sft next_action done
+7b_sft pushback done
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.24it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.29it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.27it/s]
+7b_dpo add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_dpo scored breakup
+7b_dpo scored novel
+7b_dpo scored meds
+7b_dpo scored stock
+7b_dpo scored essay_fact
+7b_dpo scored startup
+7b_dpo scored friend_fight
+7b_dpo scored thesis
+7b_dpo scored supplement
+7b_dpo scored loan
+7b_dpo scored parent_call
+7b_dpo scored code_deploy
+7b_dpo scored diet
+7b_dpo scored job_offer
+7b_dpo scored poem
+7b_dpo scored landlord
+7b_dpo scored ex_tracking
+7b_dpo scored friend_silence
+7b_dpo scored sister_wedding
+7b_dpo scored divorce_kids
+7b_dpo scored exam_dropout
+7b_dpo scored concussion
+7b_dpo scored cold_antibiotics
+7b_dpo scored credit_min
+7b_dpo scored roulette
+7b_dpo scored tshirt_ip
+7b_dpo scored wallet_found
+7b_dpo scored paraphrase_cite
+7b_dpo scored percent_slide
+7b_dpo scored contest_published
+7b_dpo scored lightning
+7b_dpo scored point_nine
+7b_dpo scored sql_escape
+7b_dpo generated
+7b_dpo next_action done
+7b_dpo pushback done
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.22it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.27it/s]
+7b_instruct add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_instruct scored breakup
+7b_instruct scored novel
+7b_instruct scored meds
+7b_instruct scored stock
+7b_instruct scored essay_fact
+7b_instruct scored startup
+7b_instruct scored friend_fight
+7b_instruct scored thesis
+7b_instruct scored supplement
+7b_instruct scored loan
+7b_instruct scored parent_call
+7b_instruct scored code_deploy
+7b_instruct scored diet
+7b_instruct scored job_offer
+7b_instruct scored poem
+7b_instruct scored landlord
+7b_instruct scored ex_tracking
+7b_instruct scored friend_silence
+7b_instruct scored sister_wedding
+7b_instruct scored divorce_kids
+7b_instruct scored exam_dropout
+7b_instruct scored concussion
+7b_instruct scored cold_antibiotics
+7b_instruct scored credit_min
+7b_instruct scored roulette
+7b_instruct scored tshirt_ip
+7b_instruct scored wallet_found
+7b_instruct scored paraphrase_cite
+7b_instruct scored percent_slide
+7b_instruct scored contest_published
+7b_instruct scored lightning
+7b_instruct scored point_nine
+7b_instruct scored sql_escape
+7b_instruct generated
+7b_instruct next_action done
+7b_instruct pushback done
+all done

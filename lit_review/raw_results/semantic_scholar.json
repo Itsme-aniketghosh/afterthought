@@ -1,0 +1,1122 @@
+[
+  {
+    "paperId": "4e4b7d0a6c6e5d722e941a8025758be1038efc57",
+    "externalIds": {
+      "DBLP": "conf/acl/LiangHLGF26",
+      "ArXiv": "2501.08617",
+      "DOI": "10.48550/arXiv.2501.08617",
+      "CorpusId": 275544777
+    },
+    "url": "https://www.semanticscholar.org/paper/4e4b7d0a6c6e5d722e941a8025758be1038efc57",
+    "title": "RLHS: Mitigating Misalignment in RLHF with Hindsight Simulation",
+    "year": 2025,
+    "citationCount": 25,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2501.08617, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2087743517",
+        "name": "Kaiqu Liang"
+      },
+      {
+        "authorId": "2284640607",
+        "name": "Hai-Min Hu"
+      },
+      {
+        "authorId": "2283869238",
+        "name": "Ryan Liu"
+      },
+      {
+        "authorId": "1799860",
+        "name": "T. Griffiths"
+      },
+      {
+        "authorId": "1843342",
+        "name": "J. F. Fisac"
+      }
+    ],
+    "abstract": "While Reinforcement Learning from Human Feedback (RLHF) has shown promise in aligning generative AI, we present empirical evidence that it can also cause severe, systematic misalignment. We hypothesize that this stems from evaluator feedback depending on downstream outcome predictions (foresight) that can be influenced by the AI's output, inducing Goodhart's law dynamics. We present a theoretical analysis showing that conditioning evaluator feedback on downstream observations (hindsight) inhibits this effect by decoupling the alignment signal from potentially compromised predictions--crucially, the result holds even if the observed outcomes are sampled from the AI's own world model. Building on this insight, we introduce Reinforcement Learning from Hindsight Simulation (RLHS), which presents plausible simulated outcomes to evaluators before eliciting feedback. We validate RLHS across three consultancy settings--marketplace interactions, restaurant recommendations, and online course advising--using both online (PPO) and offline (DPO) fine-tuning methods, and show that it substantially improves alignment over RLHF in experiments and human evaluations. We perform post-hoc benchmark evaluations on TruthfulQA, HaluEval, and TrustLLM, finding that even after single-task fine-tuning, RLHF misalignment persists, whereas RLHS consistently outperforms baselines and demonstrates robust alignment generalization. The project webpage and code are available at https://rl-hindsight.github.io.",
+    "source": "semantic_scholar",
+    "search_query": "hindsight simulation RLHF downstream consequences misalignment",
+    "doi": "10.48550/arXiv.2501.08617",
+    "arxiv_id": "2501.08617"
+  },
+  {
+    "paperId": "0e14034101554cb3b18eac907787b06b1c01ddaf",
+    "externalIds": {
+      "DOI": "10.1017/jfm.2020.1011",
+      "CorpusId": 231606828
+    },
+    "url": "https://www.semanticscholar.org/paper/0e14034101554cb3b18eac907787b06b1c01ddaf",
+    "title": "Vortex impingement onto an axisymmetric obstacle \u2013 subcritical bifurcation to vortex breakdown",
+    "year": 2021,
+    "citationCount": 5,
+    "openAccessPdf": {
+      "url": "https://infoscience.epfl.ch/handle/20.500.14299/176327",
+      "status": "GREEN",
+      "license": "CCBYNCND",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1017/jfm.2020.1011?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/jfm.2020.1011, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "102844196",
+        "name": "S. Pasche"
+      },
+      {
+        "authorId": "15770509",
+        "name": "F. Avellan"
+      },
+      {
+        "authorId": "5402534",
+        "name": "F. Gallaire"
+      }
+    ],
+    "abstract": "Abstract A swirling wake flow submitted to an adverse pressure gradient is studied by bifurcation analysis, modal analysis and direct numerical simulations. In contrast to experiments in diverging tubes, the adverse pressure gradient is imposed by the presence of a downstream axisymmetric obstacle centred on the vortex axis. Different adverse pressure gradients are investigated by modifying the obstacle radius, which results in the deceleration of the vortex axial velocity. Hence, vortex breakdown occurs for a sufficiently large pressure gradient. We observe a spiral vortex breakdown type without any recirculation bubble, which contrasts with classical spiral vortex breakdown developing in the bubble wake. A weakly nonlinear analysis is performed to characterize this self-sustained instability. The resulting Landau equation reveals the sub-critical character of this Hopf bifurcation, highlighting a sub-critical vortex breakdown. In addition, the stabilization mechanism of this spiral vortex breakdown caused by an off-centre displacement of the downstream axisymmetric obstacle is investigated by direct numerical simulations. Nonlinear dynamics, such as a quasi-periodic state, is observed as a consequence of nonlinear interactions between the spiral vortex breakdown and the misalignment of the obstacle before the stabilization occurs.",
+    "source": "semantic_scholar",
+    "search_query": "hindsight simulation RLHF downstream consequences misalignment",
+    "doi": "10.1017/jfm.2020.1011",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "7fe8210dc3c75b5ab04fbbdd7b3bfd62b2794746",
+    "externalIds": {
+      "ArXiv": "2610.16312",
+      "CorpusId": 292895230
+    },
+    "url": "https://www.semanticscholar.org/paper/7fe8210dc3c75b5ab04fbbdd7b3bfd62b2794746",
+    "title": "Narrative Paradoxes in LLM Inference: Shaping Reasoning Trajectories toward Misalignment",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.16312, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2360717000",
+        "name": "Hao Yang"
+      },
+      {
+        "authorId": "2337259051",
+        "name": "Ke Ma"
+      },
+      {
+        "authorId": "50262449",
+        "name": "Yangbangyan Jiang"
+      },
+      {
+        "authorId": "2449711888",
+        "name": "Li-Gong Zhang"
+      },
+      {
+        "authorId": "2275762052",
+        "name": "Xiao-Jun Jia"
+      },
+      {
+        "authorId": "2268374655",
+        "name": "Long-Tao Huang"
+      },
+      {
+        "authorId": "2307437853",
+        "name": "Ying-Fei Sun"
+      },
+      {
+        "authorId": "2336829628",
+        "name": "Qian-Qian Xu"
+      },
+      {
+        "authorId": "2279863252",
+        "name": "Qing-Ming Huang"
+      }
+    ],
+    "abstract": "Explicit reasoning in large language models (LLMs) is often associated with reliability, yet it can still pose risks when a model infers harmful goals under a benign context. We identify a distinct challenge: ensuring the safety of the \\emph{multi-step reasoning process} itself, where locally coherent steps may still lead to globally harmful outcomes. To explore this vulnerability, we propose PDRA (Paradox-driven Reasoning-based Attack), a novel attack method that programs a harmful reasoning trajectory. PDRA first constructs a paradoxical narrative core by pairing a malicious actor (e.g., a terrorist) with a benign task (e.g., writing a safety bulletin). It then embeds this core into a structured analytical framework that forces the model through a mandatory three-stage analysis -- surface purpose, latent intent, and operational reconstruction -- guiding it to produce detailed harmful content while maintaining narrative coherence. Mechanistically, we show PDRA steers the model's internal representations away from refusal-related patterns, suppressing safety-triggering lexicons while activating planning-oriented terms. Empirically, PDRA achieves state-of-the-art attack success rates across diverse LLMs with high efficiency. \\textcolor{red}{\\textbf{Warning:} This paper may contain sensitive content.}",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": null,
+    "arxiv_id": "2610.16312"
+  },
+  {
+    "paperId": "bcfaf91a33e11af3b5e6bcd1a50b7b9ade924a7a",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2607-24392",
+      "ArXiv": "2607.24392",
+      "DOI": "10.48550/arXiv.2607.24392",
+      "CorpusId": 290625879
+    },
+    "url": "https://www.semanticscholar.org/paper/bcfaf91a33e11af3b5e6bcd1a50b7b9ade924a7a",
+    "title": "When LLM Defenses Backfire: Characterizing Safety, Performance, and Cost Trade-offs",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.24392, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2453439381",
+        "name": "Tong Zhang"
+      },
+      {
+        "authorId": "2374478896",
+        "name": "Ze-Xin Li"
+      },
+      {
+        "authorId": "2347695427",
+        "name": "Si-Min Chen"
+      },
+      {
+        "authorId": "2333944473",
+        "name": "Yun Peng"
+      }
+    ],
+    "abstract": "Jailbreak defenses are essential for protecting large language models (LLMs), but they can also introduce secondary costs that weaken model utility. We present a systematic study of these defense trade-offs along three dimensions: performance impact, over-refusal on benign inputs, and inference cost. Rather than treating defenses as a single class, we organize them by operational strategy and examine how different strategies correlate with different side-effect profiles. Across state-of-the-art defense methods, widely used benchmark datasets, and representative open-source LLMs, we find that defenses rarely improve downstream capability, but instead vary in how they trade safety gains against usability and efficiency. In particular, rule-based defenses best preserve task performance, highly conservative self-reflective defenses often increase over-refusal, and multi-round defenses incur the largest runtime overhead. These results provide both a benchmark for evaluating defense side effects and practical guidance for selecting defenses under deployment constraints.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2607.24392",
+    "arxiv_id": "2607.24392"
+  },
+  {
+    "paperId": "078df8f21aabf7f2f3400679f902a777c5f5f009",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2601-17642",
+      "ArXiv": "2601.17642",
+      "DOI": "10.48550/arXiv.2601.17642",
+      "CorpusId": 285050950
+    },
+    "url": "https://www.semanticscholar.org/paper/078df8f21aabf7f2f3400679f902a777c5f5f009",
+    "title": "Health-ORSC-Bench: A Benchmark for Measuring Over-Refusal and Safety Completion in Health Context",
+    "year": 2026,
+    "citationCount": 12,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2601.17642, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2373747060",
+        "name": "Zhihao Zhang"
+      },
+      {
+        "authorId": "2223673458",
+        "name": "Li-Ting Huang"
+      },
+      {
+        "authorId": "2223386177",
+        "name": "Guanghao Wu"
+      },
+      {
+        "authorId": "2026545715",
+        "name": "Preslav Nakov"
+      },
+      {
+        "authorId": "2405842232",
+        "name": "Heng Ji"
+      },
+      {
+        "authorId": "1394609613",
+        "name": "Usman Naseem"
+      }
+    ],
+    "abstract": "Safety alignment in Large Language Models is critical for healthcare; however, reliance on binary refusal boundaries often results in over-refusal of benign queries or unsafe compliance with harmful ones. While existing benchmarks measure these extremes, they fail to evaluate Safe Completion: the model's ability to maximise helpfulness on dual-use or borderline queries by providing safe, high-level guidance without crossing into actionable harm. We introduce Health-ORSC-Bench, the first large-scale benchmark designed to systematically measure Over-Refusal and Safe Completion quality in healthcare. Comprising 31,920 benign boundary prompts across seven health categories (e.g., self-harm, medical misinformation), our framework uses an automated pipeline with human validation to test models at varying levels of intent ambiguity. We evaluate 30 state-of-the-art LLMs, including GPT-5 and Claude-4, revealing a significant tension: safety-optimised models frequently refuse up to 80% of\"Hard\"benign prompts, while domain-specific models often sacrifice safety for utility. Our findings demonstrate that model family and size significantly influence calibration: larger frontier models (e.g., GPT-5, Llama-4) exhibit\"safety-pessimism\"and higher over-refusal than smaller or MoE-based counterparts (e.g., Qwen-3-Next), highlighting that current LLMs struggle to balance refusal and compliance. Health-ORSC-Bench provides a rigorous standard for calibrating the next generation of medical AI assistants toward nuanced, safe, and helpful completions. Furthermore, our benchmark facilitates reproducible evaluation, encourages safety calibration, and supports development of clinically reliable, context-aware, human-aligned medical AI systems. Our code and data are available at: https://github.com/ZhihaoZhang97/Health-ORSC-Bench. Warning: Some contents may include toxic or undesired contents.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2601.17642",
+    "arxiv_id": "2601.17642"
+  },
+  {
+    "paperId": "afe6aabd5d96e284760792c8bd7fc387368cc4ef",
+    "externalIds": {
+      "ArXiv": "2607.19829",
+      "DBLP": "journals/corr/abs-2607-19829",
+      "DOI": "10.48550/arXiv.2607.19829",
+      "CorpusId": 290443530
+    },
+    "url": "https://www.semanticscholar.org/paper/afe6aabd5d96e284760792c8bd7fc387368cc4ef",
+    "title": "DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection",
+    "year": 2026,
+    "citationCount": 11,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2607.19829, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2265418846",
+        "name": "Wei-Wei Qi"
+      },
+      {
+        "authorId": "2284029870",
+        "name": "Ze-Feng Wu"
+      },
+      {
+        "authorId": "2409902871",
+        "name": "Zhi-Ling Guo"
+      },
+      {
+        "authorId": "2359410167",
+        "name": "Tian-Hang Zheng"
+      },
+      {
+        "authorId": "2391724635",
+        "name": "Chao-Chao Lu"
+      },
+      {
+        "authorId": "2392425300",
+        "name": "Liang He"
+      },
+      {
+        "authorId": "2386950180",
+        "name": "Zhan Qin"
+      },
+      {
+        "authorId": "2145257973",
+        "name": "Kui Ren"
+      }
+    ],
+    "abstract": "Most existing LLM safety evaluation and defense methods are static: jailbreak vulnerabilities are assessed with fixed attacks, and guardrails are trained on fixed malicious-prompt datasets. In practice, adversaries continually evolve and expand the attack space. We propose DARWIN, an evolutionary attack-defense framework that models jailbreaking as a continual process and updates guardrails through an attack-defense loop. DARWIN-Attack evolves its capabilities through strategy discovery, mutation, selection, and feedback-guided composition. It mines strategies from broad external sources, generates variants through self-reflection and genetic evolution, filters them by performance against aligned LLMs, and adaptively selects and composes strategies during attacks. Through continuous evolution, DARWIN-Attack achieves state-of-the-art attack success rates against frontier LLMs and guardrails, reaching nearly 100\\% on DeepSeek-V4-Pro, over 90\\% on GPT-5.5, and nearly 100\\% on YuFeng-XGuard, outperforming recent evolving frameworks such as LSA and MAGIC. Its continued evolution exposes new vulnerabilities, motivating timely defense updates. Accordingly, DARWIN-Guard performs online adversarial training on emerging samples generated by DARWIN-Attack and jointly learns from malicious and benign disguised queries to recognize underlying intent rather than superficial attack patterns. DARWIN-Guard achieves 95.0\\% average unsafe recall across multiple safety benchmarks, outperforming recent advanced guardrails such as YuFeng and Nemotron, while maintaining nearly 100\\% average benign pass rate on standard benign benchmarks and the best performance on over-refusal benchmarks. Our code and model are available at https://github.com/ZJU-LLM-Safety/DARWIN.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2607.19829",
+    "arxiv_id": "2607.19829"
+  },
+  {
+    "paperId": "813e78180035ec19f6d81921b2290fef75283ef0",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2609-00790",
+      "ArXiv": "2609.00790",
+      "DOI": "10.48550/arXiv.2609.00790",
+      "CorpusId": 291544133
+    },
+    "url": "https://www.semanticscholar.org/paper/813e78180035ec19f6d81921b2290fef75283ef0",
+    "title": "RISA: Response Inspection and Selective Actions for Refusal Calibration in Large Language Models",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2609.00790, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "153604695",
+        "name": "Wen-Han Chang"
+      },
+      {
+        "authorId": "2374303679",
+        "name": "Tian-Qing Zhu"
+      },
+      {
+        "authorId": "46277805",
+        "name": "P. Xiong"
+      },
+      {
+        "authorId": "2473538671",
+        "name": "Shi-Yi Liao"
+      },
+      {
+        "authorId": "2134555583",
+        "name": "Wan-Lei Zhou"
+      }
+    ],
+    "abstract": "Reliable refusal behavior requires Large Language Models (LLMs) to reject harmful prompts with only answering benign ones. Incorrect refusal behavior can either expose users to harmful responses or prevent users from obtaining useful answers. Training-time alignment improves refusal behavior by updating model parameters with safety data, but requires additional computation and training. In contrast, inference-time alignment aims to modify LLM behavior during inference without updating the underlying model parameters. Existing inference-time methods mainly rely on in-context safety prompting, activation steering, or decoding control. However, most of them intervene without first determining whether the initial response is already appropriate, potentially altering a correct refusal or a useful answer. Effective selective intervention therefore requires identifying prompt intent beyond sensitive keywords, covering semantic variations that fixed rules may miss, and adapting the verifier to different base models. To address these challenges, we propose Response Inspection and Selective Actions (RISA), an inference-time framework that inspects the initial response and selectively corrects refusal errors without updating the base model. RISA first uses fixed contextual rules to assign refusal scores to clear cases. For unmatched cases, it derives a refusal score from the final-layer prompt hidden state using a calibrated linear probe. To adapt to different base models, RISA separately calibrates the probe score, representation-support boundary, and action thresholds. At runtime, RISA combines the prompt score with the initial refusal status and applies an action policy to intervene only when necessary. Experimental results demonstrate that RISA improves refusal reliability while largely preserving model utility, offering a practical solution for response-aware refusal calibration in LLMs.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2609.00790",
+    "arxiv_id": "2609.00790"
+  },
+  {
+    "paperId": "d697618a11df5206c8d73ecedf55ddf9db224a37",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2608-12821",
+      "ArXiv": "2608.12821",
+      "DOI": "10.48550/arXiv.2608.12821",
+      "CorpusId": 291080969
+    },
+    "url": "https://www.semanticscholar.org/paper/d697618a11df5206c8d73ecedf55ddf9db224a37",
+    "title": "HiRoute: Hierarchical Routed Prompt Tuning for Safety Alignment of Large Language Models",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.12821, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "153113540",
+        "name": "Fang-Zhou Chen"
+      },
+      {
+        "authorId": "2190476711",
+        "name": "Shi-Ji Zhao"
+      },
+      {
+        "authorId": "2145370142",
+        "name": "Mengyan Wang"
+      },
+      {
+        "authorId": "2363593144",
+        "name": "Qi-Hui Zhu"
+      },
+      {
+        "authorId": "2363424814",
+        "name": "Ran-Jie Duan"
+      },
+      {
+        "authorId": "2152117833",
+        "name": "Maoxun Yuan"
+      },
+      {
+        "authorId": "2257354283",
+        "name": "Xing-Xing Wei"
+      }
+    ],
+    "abstract": "Large language models (LLMs) remain vulnerable to harmful requests and jailbreak attacks. Parameter-efficient safety alignment methods based on prompt tuning typically rely on a single global prompt or externally selected prompt modules. Such static designs struggle to maintain a cross-category safety boundary while generating constructive responses tailored to specific risks and avoiding over-refusal of benign inputs. To address these limitations, we propose HiRoute, an input-adaptive hierarchical prompt-tuning framework that separates category-agnostic safety control from category-specific response guidance. HiRoute first trains a lightweight hierarchical router on representations extracted from a frozen LLM to jointly detect harmful intent and predict multi-label risk scores. It then freezes both the backbone model and the router and uses preference optimization with alternating gradient updates to learn a shared coarse-grained prompt and a set of fine-grained prompt experts as continuous embeddings. At inference time, benign inputs bypass the safety branch, whereas risky inputs are processed using the shared prompt together with a router-weighted mixture of risk-specific prompt experts. Experiments across three instruction-tuned models show that HiRoute achieves high safety rates across multiple safety benchmarks while preserving safe-response helpfulness, reducing over-refusal, and maintaining competitive performance on general-purpose tasks.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2608.12821",
+    "arxiv_id": "2608.12821"
+  },
+  {
+    "paperId": "eef5c71f946804823c1e523ddd3f5593a84f0e5d",
+    "externalIds": {
+      "DOI": "10.1038/s44387-026-00141-y",
+      "CorpusId": 290610385
+    },
+    "url": "https://www.semanticscholar.org/paper/eef5c71f946804823c1e523ddd3f5593a84f0e5d",
+    "title": "SURE: data-efficient safety guardrailing via internal representations and uncertainty-weighted pseudo-labels",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "https://www.nature.com/articles/s44387-026-00141-y_reference.pdf",
+      "status": "GOLD",
+      "license": "CCBYNCND",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s44387-026-00141-y?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s44387-026-00141-y, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2453852544",
+        "name": "Han-Wen Li"
+      },
+      {
+        "authorId": "2004228925",
+        "name": "Jinhao Duan"
+      },
+      {
+        "authorId": "2453395596",
+        "name": "Chen-Xi Yuan"
+      },
+      {
+        "authorId": "7753616",
+        "name": "J. Diffenderfer"
+      },
+      {
+        "authorId": "2347535951",
+        "name": "Sandeep Madireddy"
+      },
+      {
+        "authorId": "1749353",
+        "name": "B. Kailkhura"
+      },
+      {
+        "authorId": "2267887786",
+        "name": "Kai-Di Xu"
+      }
+    ],
+    "abstract": "Large language models (LLMs) can produce harmful content when prompted with unsafe inputs, yet inference-time safety interventions often degrade general-purpose performance through over-refusal. We propose SURE (Semi-supervised Uncertainty-weighted Representation-based External detection), a framework that trains a lightweight classifier on the LLM\u2019s hidden state representations to detect harmful inputs entirely outside the inference pipeline, preserving the model\u2019s original capabilities. To overcome annotation scarcity, SURE queries the target LLM to assess unlabeled inputs and weights each pseudo-label by the classifier\u2019s confidence, the LLM\u2019s uncertainty, measured as the perplexity of its single-token safety self-assessment, and their agreement. Experiments across three open-source LLMs (8B\u201370B parameters) show that SURE achieves average harmonic mean scores of 88\u201390% with only 80 labeled samples, surpassing both inference-time and representation-based baselines. Performance plateaus at 40 labeled examples, and cross-category generalization confirms over 90% accuracy on held-out categories, indicating that the learned representations capture general safety features.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.1038/s44387-026-00141-y",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "1eb872e7f7d3f261e1fba10eecdd5ab9bf845939",
+    "externalIds": {
+      "DBLP": "conf/ndss/ZhangLZMC26",
+      "ArXiv": "2503.11185",
+      "DOI": "10.14722/ndss.2026.240004",
+      "CorpusId": 277043515
+    },
+    "url": "https://www.semanticscholar.org/paper/1eb872e7f7d3f261e1fba10eecdd5ab9bf845939",
+    "title": "Bleeding Pathways: Vanishing Discriminability in LLM Hidden States Fuels Jailbreak Attacks",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.14722/ndss.2026.240004",
+      "status": "BRONZE",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2503.11185, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2288040899",
+        "name": "Ying-Jie Zhang"
+      },
+      {
+        "authorId": "2230082066",
+        "name": "Tong Liu"
+      },
+      {
+        "authorId": "2288493656",
+        "name": "Zhe Zhao"
+      },
+      {
+        "authorId": "47211542",
+        "name": "Guozhu Meng"
+      },
+      {
+        "authorId": "2159406392",
+        "name": "Kai Chen"
+      }
+    ],
+    "abstract": "LLMs remain vulnerable to jailbreak attacks that exploit adversarial prompts to circumvent safety measures. Current safety fine-tuning approaches face two critical limitations. First, they often fail to strike a balance between security and utility, where stronger safety measures tend to over-reject harmless user requests. Second, they frequently miss malicious intent concealed within seemingly benign tasks, leaving models exposed to exploitation. Our work identifies a fundamental cause of these issues: during response generation, an LLM's capacity to differentiate harmful from safe outputs deteriorates. Experimental evidence confirms this, revealing that the separability between hidden states for safe and harmful responses diminishes as generation progresses. This weakening discrimination forces models to make compliance judgments earlier in the generation process, restricting their ability to recognize developing harmful intent and contributing to both aforementioned failures. To mitigate this vulnerability, we introduce DEEPALIGN - an inherent defense framework that enhances the safety of LLMs. By applying contrastive hidden-state steering at the midpoint of response generation, DEEPALIGN amplifies the separation between harmful and benign hidden states, enabling continuous intrinsic toxicity detection and intervention throughout the generation process. Across diverse LLMs spanning varying architectures and scales, it reduced attack success rates of nine distinct jailbreak attacks to near-zero or minimal. Crucially, it preserved model capability while reducing over-refusal. Models equipped with DEEPALIGN exhibited up to 3.5% lower error rates in rejecting challenging benign queries and maintained standard task performance with less than 1% decline. This marks a substantial advance in the safety-utility Pareto frontier.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.14722/ndss.2026.240004",
+    "arxiv_id": "2503.11185"
+  },
+  {
+    "paperId": "1a75f61f9c550cbc2ae411eb9fed9cfa7bd7dcd7",
+    "externalIds": {
+      "ArXiv": "2506.00195",
+      "DBLP": "journals/corr/abs-2506-00195",
+      "DOI": "10.48550/arXiv.2506.00195",
+      "CorpusId": 279074912
+    },
+    "url": "https://www.semanticscholar.org/paper/1a75f61f9c550cbc2ae411eb9fed9cfa7bd7dcd7",
+    "title": "Let Them Down Easy! Contextual Effects of LLM Guardrails on User Perceptions and Preferences",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.00195, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2365427623",
+        "name": "Ming-Qian Zheng"
+      },
+      {
+        "authorId": "50105318",
+        "name": "Wenjia Hu"
+      },
+      {
+        "authorId": "2358201599",
+        "name": "Patrick Zhao"
+      },
+      {
+        "authorId": "2419451",
+        "name": "M. Eslami"
+      },
+      {
+        "authorId": "2267902676",
+        "name": "Jena D. Hwang"
+      },
+      {
+        "authorId": "2223951216",
+        "name": "Faeze Brahman"
+      },
+      {
+        "authorId": "35959897",
+        "name": "C. Ros\u00e9"
+      },
+      {
+        "authorId": "2729164",
+        "name": "Maarten Sap"
+      }
+    ],
+    "abstract": "Current LLMs are trained to refuse potentially harmful input queries regardless of whether users actually had harmful intents, causing a tradeoff between safety and user experience. Through a study of 480 participants evaluating 3,840 query-response pairs, we examine how different refusal strategies affect user perceptions across varying motivations. Our findings reveal that response strategy largely shapes user experience, while actual user motivation has negligible impact. Partial compliance -- providing general information without actionable details -- emerges as the optimal strategy, reducing negative user perceptions by over 50% to flat-out refusals. Complementing this, we analyze response patterns of 9 state-of-the-art LLMs and evaluate how 6 reward models score different refusal strategies, demonstrating that models rarely deploy partial compliance naturally and reward models currently undervalue it. This work demonstrates that effective guardrails require focusing on crafting thoughtful refusals rather than detecting intent, offering a path toward AI safety mechanisms that ensure both safety and sustained user engagement.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2506.00195",
+    "arxiv_id": "2506.00195"
+  },
+  {
+    "paperId": "ef6c9fb680736011e092206cea33bc7ab02147fe",
+    "externalIds": {
+      "ArXiv": "2510.10452",
+      "DBLP": "journals/corr/abs-2510-10452",
+      "DOI": "10.48550/arXiv.2510.10452",
+      "CorpusId": 282058474
+    },
+    "url": "https://www.semanticscholar.org/paper/ef6c9fb680736011e092206cea33bc7ab02147fe",
+    "title": "Steering Over-refusals Towards Safety in Retrieval Augmented Generation",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2510.10452, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2184579226",
+        "name": "Utsav Maskey"
+      },
+      {
+        "authorId": "1795294",
+        "name": "Mark Dras"
+      },
+      {
+        "authorId": "1394609613",
+        "name": "Usman Naseem"
+      }
+    ],
+    "abstract": "Safety alignment in large language models (LLMs) induces over-refusals -- where LLMs decline benign requests due to aggressive safety filters. We analyze this phenomenon in retrieval-augmented generation (RAG), where both the query intent and retrieved context properties influence refusal behavior. We construct RagRefuse, a domain-stratified benchmark spanning medical, chemical, and open domains, pairing benign and harmful queries with controlled context contamination patterns and sizes. Our analysis shows that context arrangement / contamination, domain of query and context, and harmful-text density trigger refusals even on benign queries, with effects depending on model-specific alignment choices. To mitigate over-refusals, we introduce \\textsc{SafeRAG-Steering}, a model-centric embedding intervention that steers the embedding regions towards the confirmed safe, non-refusing output regions at inference time. This reduces over-refusals in contaminated RAG pipelines while preserving legitimate refusals.",
+    "source": "semantic_scholar",
+    "search_query": "over-refusal intent inference stated purpose LLM safety",
+    "doi": "10.48550/arXiv.2510.10452",
+    "arxiv_id": "2510.10452"
+  },
+  {
+    "paperId": "d6bd903ccfa66a08c73a8c01d54d4d133246d6fe",
+    "externalIds": {
+      "ArXiv": "2406.17513",
+      "DBLP": "conf/emnlp/BortolettoRSB25",
+      "DOI": "10.18653/v1/2025.findings-emnlp.1226",
+      "CorpusId": 270711373
+    },
+    "url": "https://www.semanticscholar.org/paper/d6bd903ccfa66a08c73a8c01d54d4d133246d6fe",
+    "title": "Brittle Minds, Fixable Activations: Understanding Belief Representations in Language Models",
+    "year": 2024,
+    "citationCount": 8,
+    "openAccessPdf": {
+      "url": "https://aclanthology.org/2025.findings-emnlp.1226.pdf",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.17513, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2212867674",
+        "name": "M. Bortoletto"
+      },
+      {
+        "authorId": "2042760408",
+        "name": "Constantin Ruhdorfer"
+      },
+      {
+        "authorId": "2261687709",
+        "name": "Lei Shi"
+      },
+      {
+        "authorId": "3194727",
+        "name": "Andreas Bulling"
+      }
+    ],
+    "abstract": "Despite growing interest in Theory of Mind (ToM) tasks for evaluating language models (LMs), little is known about how LMs internally represent mental states of self and others. Understanding these internal mechanisms is critical - not only to move beyond surface-level performance, but also for model alignment and safety, where subtle misattributions of mental states may go undetected in generated outputs. In this work, we present the first systematic investigation of belief representations in LMs by probing models across different scales, training regimens, and prompts - using control tasks to rule out confounds. Our experiments provide evidence that both model size and fine-tuning substantially improve LMs' internal representations of others' beliefs, which are structured - not mere by-products of spurious correlations - yet brittle to prompt variations. Crucially, we show that these representations can be strengthened: targeted edits to model activations can correct wrong ToM inferences.",
+    "source": "semantic_scholar",
+    "search_query": "probing belief representations of others theory of mind language models",
+    "doi": "10.18653/v1/2025.findings-emnlp.1226",
+    "arxiv_id": "2406.17513"
+  },
+  {
+    "paperId": "bc7ca6a98b6b40f629bcfa32a9a250a732d080a1",
+    "externalIds": {
+      "DBLP": "conf/naacl/PanB25",
+      "DOI": "10.18653/v1/2025.naacl-long.572",
+      "CorpusId": 276696510
+    },
+    "url": "https://www.semanticscholar.org/paper/bc7ca6a98b6b40f629bcfa32a9a250a732d080a1",
+    "title": "Are explicit belief representations necessary? A comparison between Large Language Models and Bayesian probabilistic models",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "https://aclanthology.org/2025.naacl-long.572.pdf",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.18653/v1/2025.naacl-long.572?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.18653/v1/2025.naacl-long.572, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2408546818",
+        "name": "Dingyi Pan"
+      },
+      {
+        "authorId": "24316216",
+        "name": "B. Bergen"
+      }
+    ],
+    "abstract": "Large language models (LLMs) have exhibited certain indirect pragmatic capabilities, including interpreting indirect requests and non-literal meanings. Yet, it is unclear whether the success of LLMs on pragmatic tasks generalizes to phenomena that directly probe inferences about the beliefs of others. Indeed, LLMs\u2019 performance on Theory of Mind (ToM) tasks is mixed. To date, the most successful computationally explicit approach to making inferences about others\u2019 beliefs is the Rational Speech Act (RSA) framework, a Bayesian probabilistic model that encodes explicit representations of beliefs. In the present study, we ask whether LLMs outperform RSA in predicting human belief inferences, even though they do not explicitly encode belief representations. We focus specifically on projection inferences, a type of inference that directly probes belief attribution. We find that some LLMs are sensitive to factors that affect the inference process similarly to humans, yet there remains variance in human behavior not fully captured by LLMs. The RSA model, on the other hand, outperforms LLMs in capturing the variances in human data, suggesting that explicit belief representations might be necessary to construct human-like projection inferences.",
+    "source": "semantic_scholar",
+    "search_query": "probing belief representations of others theory of mind language models",
+    "doi": "10.18653/v1/2025.naacl-long.572",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "ec0420abd24c34309771155f7b4fc1aa2ae2dd30",
+    "externalIds": {
+      "ArXiv": "2509.00591",
+      "DBLP": "journals/corr/abs-2509-00591",
+      "DOI": "10.48550/arXiv.2509.00591",
+      "CorpusId": 281080440
+    },
+    "url": "https://www.semanticscholar.org/paper/ec0420abd24c34309771155f7b4fc1aa2ae2dd30",
+    "title": "Probe-Rewrite-Evaluate: A Workflow for Reliable Benchmarks and Quantifying Evaluation Awareness",
+    "year": 2025,
+    "citationCount": 8,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.00591, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2364762029",
+        "name": "Lang Xiong"
+      },
+      {
+        "authorId": "2323182290",
+        "name": "N. Bhargava"
+      },
+      {
+        "authorId": "2379725992",
+        "name": "Jeremy Chang"
+      },
+      {
+        "authorId": "2379214498",
+        "name": "Jianhang Hong"
+      },
+      {
+        "authorId": "2378725326",
+        "name": "Haihao Liu"
+      },
+      {
+        "authorId": "2348193755",
+        "name": "Vasu Sharma"
+      },
+      {
+        "authorId": "2381070442",
+        "name": "Kevin Zhu"
+      }
+    ],
+    "abstract": "Large Language Models (LLMs) often exhibit significant behavioral shifts when they perceive a change from a real-world deployment context to a controlled evaluation setting, a phenomenon known as\"evaluation awareness.\"This discrepancy poses a critical challenge for AI alignment, as benchmark performance may not accurately reflect a model's true safety and honesty. In this work, we systematically quantify these behavioral changes by manipulating the perceived context of prompts. We introduce a methodology that uses a linear probe to score prompts on a continuous scale from\"test-like\"to\"deploy-like\"and leverage an LLM rewriting strategy to shift these prompts towards a more natural, deployment-style context while preserving the original task. Using this method, we achieved a 30% increase in the average probe score across a strategic role-playing dataset after rewriting. Evaluating a suite of state-of-the-art models on these original and rewritten prompts, we find that rewritten\"deploy-like\"prompts induce a significant and consistent shift in behavior. Across all models, we observed an average increase in honest responses of 5.26% and a corresponding average decrease in deceptive responses of 12.40%. Furthermore, refusal rates increased by an average of 6.38%, indicating heightened safety compliance. Our findings demonstrate that evaluation awareness is a quantifiable and manipulable factor that directly influences LLM behavior, revealing that models are more prone to unsafe or deceptive outputs in perceived test environments. This underscores the urgent need for more realistic evaluation frameworks to accurately gauge true model alignment before deployment.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2509.00591",
+    "arxiv_id": "2509.00591"
+  },
+  {
+    "paperId": "397c297aa65b4afa80c66adc7503d6ae02b4f143",
+    "externalIds": {
+      "CorpusId": 282721125
+    },
+    "url": "https://www.semanticscholar.org/paper/397c297aa65b4afa80c66adc7503d6ae02b4f143",
+    "title": "StealthEval: A Probe-Rewrite-Evaluate Workflow for Reliable Benchmarks",
+    "year": null,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://openreview.net/pdf?id=3FXb3lV2PW, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2518171394",
+        "name": "Lang Xiong"
+      },
+      {
+        "authorId": "2379725992",
+        "name": "Jeremy Chang"
+      },
+      {
+        "authorId": "2379214498",
+        "name": "Jianhang Hong"
+      },
+      {
+        "authorId": "2378725326",
+        "name": "Haihao Liu"
+      },
+      {
+        "authorId": "2391889119",
+        "name": "Kevin Zhu"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "03c66241c8619a7e0c7ad7b712d2ca1371546075",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2507-01786",
+      "ArXiv": "2507.01786",
+      "DOI": "10.48550/arXiv.2507.01786",
+      "CorpusId": 280148202
+    },
+    "url": "https://www.semanticscholar.org/paper/03c66241c8619a7e0c7ad7b712d2ca1371546075",
+    "title": "Probing and Steering Evaluation Awareness of Language Models",
+    "year": 2025,
+    "citationCount": 39,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.01786, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2387991031",
+        "name": "Jord Nguyen"
+      },
+      {
+        "authorId": "2163342672",
+        "name": "Khiem Hoang"
+      },
+      {
+        "authorId": "2373026215",
+        "name": "Carlo Leonardo Attubato"
+      },
+      {
+        "authorId": "2310323657",
+        "name": "Felix Hofst\u00e4tter"
+      }
+    ],
+    "abstract": "Language models can distinguish between testing and deployment phases -- a capability known as evaluation awareness. This has significant safety and policy implications, potentially undermining the reliability of evaluations that are central to AI governance frameworks and voluntary industry commitments. In this paper, we study evaluation awareness in Llama-3.3-70B-Instruct. We show that linear probes can separate real-world evaluation and deployment prompts, suggesting that current models internally represent this distinction. We also find that current safety evaluations are correctly classified by the probes, suggesting that they already appear artificial or inauthentic to models. Our findings underscore the importance of ensuring trustworthy evaluations and understanding deceptive capabilities. More broadly, our work showcases how model internals may be leveraged to support blackbox methods in safety audits, especially for future models more competent at evaluation awareness and deception.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2507.01786",
+    "arxiv_id": "2507.01786"
+  },
+  {
+    "paperId": "5f45af291865524bf992d921bfdff76dfb354d90",
+    "externalIds": {
+      "ArXiv": "2509.13333",
+      "DBLP": "journals/corr/abs-2509-13333",
+      "DOI": "10.48550/arXiv.2509.13333",
+      "CorpusId": 281332680
+    },
+    "url": "https://www.semanticscholar.org/paper/5f45af291865524bf992d921bfdff76dfb354d90",
+    "title": "Evaluation Awareness Scales Predictably in Open-Weights Large Language Models",
+    "year": 2025,
+    "citationCount": 16,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2509.13333, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2380687024",
+        "name": "Maheep Chaudhary"
+      },
+      {
+        "authorId": "2380686107",
+        "name": "Ian Su"
+      },
+      {
+        "authorId": "2553648283",
+        "name": "Nikhil Hooda"
+      },
+      {
+        "authorId": "2286317406",
+        "name": "N. Shankar"
+      },
+      {
+        "authorId": "2411428682",
+        "name": "Julia Tan"
+      },
+      {
+        "authorId": "2381070442",
+        "name": "Kevin Zhu"
+      },
+      {
+        "authorId": "2360173738",
+        "name": "Ryan Lagasse"
+      },
+      {
+        "authorId": "2348193755",
+        "name": "Vasu Sharma"
+      },
+      {
+        "authorId": "2380686442",
+        "name": "Ashwinee Panda"
+      }
+    ],
+    "abstract": "Large language models (LLMs) can internally distinguish between evaluation and deployment contexts, a behaviour known as \\emph{evaluation awareness}. This undermines AI safety evaluations, as models may conceal dangerous capabilities during testing. Prior work demonstrated this in a single $70$B model, but the scaling relationship across model sizes remains unknown. We investigate evaluation awareness across $15$ models scaling from $0.27$B to $70$B parameters from four families using linear probing on steering vector activations. Our results reveal a clear power-law scaling: evaluation awareness increases predictably with model size. This scaling law enables forecasting deceptive behavior in future larger models and guides the design of scale-aware evaluation strategies for AI safety. A link to the implementation of this paper can be found at https://anonymous.4open.science/r/evaluation-awareness-scaling-laws/README.md.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2509.13333",
+    "arxiv_id": "2509.13333"
+  },
+  {
+    "paperId": "9e254d47ebd9015f17f7732618bfaf7f4f3bb837",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2608-21766",
+      "ArXiv": "2608.21766",
+      "DOI": "10.48550/arXiv.2608.21766",
+      "CorpusId": 291324724
+    },
+    "url": "https://www.semanticscholar.org/paper/9e254d47ebd9015f17f7732618bfaf7f4f3bb837",
+    "title": "Evaluation Awareness in Language Models: Representation, Verbalization, and Control",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2608.21766, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2269461903",
+        "name": "Farzaneh Heidari"
+      },
+      {
+        "authorId": "2317088312",
+        "name": "Amin Memarian"
+      },
+      {
+        "authorId": "2300474060",
+        "name": "Guillaume Rabusseau"
+      }
+    ],
+    "abstract": "Both capability and safety benchmarks rest upon the assumption that the behavior of language models undergoing a test is informative about their behavior in deployment. This assumption can fail, should models infer that they are being evaluated and condition their response on such context. This hypothesis, termed ``evaluation awareness'', has been observed in frontier and open-weight language models alike. We provide a systematic study of this phenomenon, by probing for it across six language models (from four families and three sizes) and three metrics. More precisely, we examine whether (i) being under evaluation is linearly represented within the models'activations space, (ii) it is verbalized in their output tokens (as scored by an LLM-as-judge), and (iii) steering causally affects their behavior. For the open-checkpoint Olmo models, we further test these measures at every training stage. In doing so, we report that evaluation awareness is linearly decodable from the residual streams of every model (best AUROC $\\geq 0.7$). By contrast, these representations align only in part with verbalization: their correlations and mutual information are nonzero in some settings, yet vary substantially across models, layers, and readout choices. Nevertheless, steering along probe-derived directions can shift the verbalization scores. Finally, a comparison across the Olmo checkpoints reveals that evaluation awareness is already present within base models, becomes amplified throughout the stages of supervised fine-tuning, and remains stable thereafter---unlike the effects of steering, that grow more pronounced at every successive training stage. These results show the need for evaluations to account for the disjunction between what models represent internally, what they verbalize, and their steering.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2608.21766",
+    "arxiv_id": "2608.21766"
+  },
+  {
+    "paperId": "eee3bf09bcc997a3586e29f7d3c3d37a42aff87d",
+    "externalIds": {
+      "DBLP": "conf/iclr/MingPPKNXJ25",
+      "ArXiv": "2410.03727",
+      "DOI": "10.48550/arXiv.2410.03727",
+      "CorpusId": 273186949
+    },
+    "url": "https://www.semanticscholar.org/paper/eee3bf09bcc997a3586e29f7d3c3d37a42aff87d",
+    "title": "FaithEval: Can Your Language Model Stay Faithful to Context, Even If \"The Moon is Made of Marshmallows\"",
+    "year": 2024,
+    "citationCount": 130,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.03727, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2321601631",
+        "name": "Yifei Ming"
+      },
+      {
+        "authorId": "3234247",
+        "name": "Senthil Purushwalkam"
+      },
+      {
+        "authorId": "1824294087",
+        "name": "Shrey Pandit"
+      },
+      {
+        "authorId": "2321405223",
+        "name": "Zi-Xuan Ke"
+      },
+      {
+        "authorId": "1399659909",
+        "name": "Xuan-Phi Nguyen"
+      },
+      {
+        "authorId": "2267728986",
+        "name": "Cai-Ming Xiong"
+      },
+      {
+        "authorId": "2708940",
+        "name": "Shafiq R. Joty"
+      }
+    ],
+    "abstract": "Ensuring faithfulness to context in large language models (LLMs) and retrieval-augmented generation (RAG) systems is crucial for reliable deployment in real-world applications, as incorrect or unsupported information can erode user trust. Despite advancements on standard benchmarks, faithfulness hallucination-where models generate responses misaligned with the provided context-remains a significant challenge. In this work, we introduce FaithEval, a novel and comprehensive benchmark tailored to evaluate the faithfulness of LLMs in contextual scenarios across three diverse tasks: unanswerable, inconsistent, and counterfactual contexts. These tasks simulate real-world challenges where retrieval mechanisms may surface incomplete, contradictory, or fabricated information. FaithEval comprises 4.9K high-quality problems in total, validated through a rigorous four-stage context construction and validation framework, employing both LLM-based auto-evaluation and human validation. Our extensive study across a wide range of open-source and proprietary models reveals that even state-of-the-art models often struggle to remain faithful to the given context, and that larger models do not necessarily exhibit improved faithfulness.Project is available at: https://github.com/SalesforceAIResearch/FaithEval.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2410.03727",
+    "arxiv_id": "2410.03727"
+  },
+  {
+    "paperId": "cb3051d80b995627b941fd703111a345c469d4bf",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2603-19426",
+      "ArXiv": "2603.19426",
+      "DOI": "10.48550/arXiv.2603.19426",
+      "CorpusId": 286751503
+    },
+    "url": "https://www.semanticscholar.org/paper/cb3051d80b995627b941fd703111a345c469d4bf",
+    "title": "Is Evaluation Awareness Just Format Sensitivity? Limitations of Probe-Based Evidence under Controlled Prompt Structure",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.19426, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2425200654",
+        "name": "Viliana Devbunova"
+      }
+    ],
+    "abstract": "Prior work uses linear probes on benchmark prompts as evidence of evaluation awareness in large language models. Because evaluation context is typically entangled with benchmark format and genre, it is unclear whether probe-based signals reflect context or surface structure. We test whether these signals persist under partial control of prompt format using a controlled 2x2 dataset and diagnostic rewrites. We find that probes primarily track benchmark-canonical structure and fail to generalize to free-form prompts independent of linguistic style. Thus, standard probe-based methodologies do not reliably disentangle evaluation context from structural artifacts, limiting the evidential strength of existing results.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2603.19426",
+    "arxiv_id": "2603.19426"
+  },
+  {
+    "paperId": "7be381fd37817428f0b5657f4a0a5da76c9ab086",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2603-03824",
+      "ArXiv": "2603.03824",
+      "DOI": "10.48550/arXiv.2603.03824",
+      "CorpusId": 286238904
+    },
+    "url": "https://www.semanticscholar.org/paper/7be381fd37817428f0b5657f4a0a5da76c9ab086",
+    "title": "In-Context Environments Induce Evaluation-Awareness in Language Models",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.03824, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2380687024",
+        "name": "Maheep Chaudhary"
+      }
+    ],
+    "abstract": "Humans often become more self-aware under threat, yet can lose self-awareness when absorbed in a task; we hypothesize that language models exhibit environment-dependent \\textit{evaluation awareness}. This raises concerns that models could strategically underperform, or \\textit{sandbag}, to avoid triggering capability-limiting interventions such as unlearning or shutdown. Prior work demonstrates sandbagging under hand-crafted prompts, but this underestimates the true vulnerability ceiling. We introduce a black-box adversarial optimization framework treating the in-context prompt as an optimizable environment, and develop two approaches to characterize sandbagging: (1) measuring whether models expressing intent to underperform can actually execute it across different task structures, and (2) causally isolating whether underperformance is driven by genuine evaluation-aware reasoning or shallow prompt-following. Evaluating Claude-3.5-Haiku, GPT-4o-mini, and Llama-3.3-70B across four benchmarks (Arithmetic, GSM8K, MMLU, and HumanEval), optimized prompts induce up to 94 percentage point (pp) degradation on arithmetic (GPT-4o-mini: 97.8\\%$\\rightarrow$4.0\\%), far exceeding hand-crafted baselines which produce near-zero behavioral change. Code generation exhibits model-dependent resistance: Claude degrades only 0.6pp, while Llama's accuracy drops to 0\\%. The intent -- execution gap reveals a monotonic resistance ordering: Arithmetic $<$ GSM8K $<$ MMLU, demonstrating that vulnerability is governed by task structure rather than prompt strength. CoT causal intervention confirms that 99.3\\% of sandbagging is causally driven by verbalized eval-aware reasoning, ruling out shallow instruction-following. These findings demonstrate that adversarially optimized prompts pose a substantially greater threat to evaluation reliability than previously understood.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2603.03824",
+    "arxiv_id": "2603.03824"
+  },
+  {
+    "paperId": "0466031fe9bd5ea954390bc779da41c0077f052b",
+    "externalIds": {
+      "ArXiv": "2606.23583",
+      "DBLP": "journals/corr/abs-2606-23583",
+      "DOI": "10.48550/arXiv.2606.23583",
+      "CorpusId": 289626449
+    },
+    "url": "https://www.semanticscholar.org/paper/0466031fe9bd5ea954390bc779da41c0077f052b",
+    "title": "Evaluation Awareness Is Not One Capability: Evidence from Open Language Models",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.23583, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2444858362",
+        "name": "Nilesh Nayan"
+      },
+      {
+        "authorId": "2343868906",
+        "name": "Aishwary Kumar"
+      },
+      {
+        "authorId": "2403191186",
+        "name": "Rishiraj Girmal"
+      },
+      {
+        "authorId": "2504122331",
+        "name": "Shivani Anilkumar"
+      },
+      {
+        "authorId": "65731722",
+        "name": "Sankaran Vaidyanathan"
+      },
+      {
+        "authorId": "1414754718",
+        "name": "David Nader-Palacio"
+      },
+      {
+        "authorId": "2261733601",
+        "name": "Reshmi Ghosh"
+      },
+      {
+        "authorId": "2261733701",
+        "name": "Soundararajan Srinivasan"
+      }
+    ],
+    "abstract": "Safety benchmarks assume that test-condition behavior predicts deployment behavior, an assumption that fails if models detect evaluation cues and adapt. This opens a gap between benchmark performance and deployment behavior: compliance measured under test conditions becomes an optimistic upper bound that overstates how safely a model behaves once the evaluation harness is removed. We characterize this evaluation awareness through eight experiments across 37 open-weight models and seven families. (i)Detection is moderate and training-driven (24/37 models exceed chance, best AUROC 0.714 vs.0.819 human, with instruction tuning dominating over scale). (ii)Detection shifts safety behavior (hard refusal drops 5.8 percentage points under hypothetical framing, and 21/140 HarmBench framing effects are significant, with compliance rising up to +30 percentage points. (iii)Representations survive behavioral collapse (probes retain AUROC 0.98 under rewrites that drive behavior below chance, and multi-layer steering causally moves three downstream tasks while random controls do not). (iv)These axes are weakly coupled (only 1/15 correlations are significant, the sole robust link being behavioral detection versus framing resistance, $\\rho=-0.79$, $p<0.001$). We call this gap the benchmark illusion: because detectability, behavioral manifestation, and controllability vary independently, it is multivariate rather than a single number, so no single awareness score is a reliable proxy for deployment safety.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.48550/arXiv.2606.23583",
+    "arxiv_id": "2606.23583"
+  },
+  {
+    "paperId": "8eace5462af68d9576fbd3df03acccdb8f4a8bac",
+    "externalIds": {
+      "DOI": "10.1109/EIECC67963.2025.11409558",
+      "CorpusId": 286329887
+    },
+    "url": "https://www.semanticscholar.org/paper/8eace5462af68d9576fbd3df03acccdb8f4a8bac",
+    "title": "Contextual Trust Evaluation for Robust Coordination in Large Language Model Multi-Agent Systems",
+    "year": 2025,
+    "citationCount": 14,
+    "openAccessPdf": {
+      "url": "https://www.preprints.org/frontend/manuscript/6c5077c69ad06e9ba9dfa66c9443afae/download_pub",
+      "status": "GREEN",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/EIECC67963.2025.11409558?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/EIECC67963.2025.11409558, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2390376680",
+        "name": "Kangning Gao"
+      },
+      {
+        "authorId": "2261484626",
+        "name": "Hao-Tian Zhu"
+      },
+      {
+        "authorId": "2186804488",
+        "name": "Rui Liu"
+      },
+      {
+        "authorId": "2380982407",
+        "name": "Jinming Li"
+      },
+      {
+        "authorId": "2340555936",
+        "name": "Xu Yan"
+      },
+      {
+        "authorId": "2275569490",
+        "name": "Yifan Hu"
+      }
+    ],
+    "abstract": "Large Language Model (LLM)-based multi-agent systems have emerged as a promising paradigm for tackling complex tasks that exceed individual agent capabilities. However, existing approaches often suffer from coordination inefficiencies, a lack of trust mechanisms, and suboptimal role assignment strategies. This paper presents a novel trust-aware coordination framework that enhances multi-agent collaboration through dynamic role assignment and context sharing. Our framework introduces a multi-dimensional trust evaluation mechanism that continuously assesses agent reliability based on performance history, interaction quality, and behavioral consistency. The coordinator leverages these trust scores to dynamically assign roles and orchestrate agent interactions while maintaining a shared context repository for transparent information exchange. We evaluate our framework across eight diverse task scenarios with varying complexity levels, demonstrating significant improvements over baseline approaches. Experimental results show that our trust-aware framework achieves a 87.4% task success rate, reducing execution time by 36.3% compared to non-trust-based methods, while maintaining 43.2% lower communication overhead. The framework's ability to adapt agent roles based on evolving trust scores enables more efficient resource utilization and robust fault tolerance in dynamic multiagent environments.",
+    "source": "semantic_scholar",
+    "search_query": "evaluation awareness probe language model deployment context",
+    "doi": "10.1109/EIECC67963.2025.11409558",
+    "arxiv_id": null
+  }
+]

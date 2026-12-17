@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:08<00:25,  8.61s/it]Fetching 4 files:  50%|█████     | 2/4 [00:37<00:37, 18.57s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:37<00:12, 12.53s/it]Fetching 4 files: 100%|██████████| 4/4 [00:44<00:00, 11.22s/it]Fetching 4 files: 100%|██████████| 4/4 [00:44<00:00, 11.22s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.55it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.54it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.88it/s]
+tulu_rlvr add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rlvr scored breakup
+tulu_rlvr scored novel
+tulu_rlvr scored meds
+tulu_rlvr scored stock
+tulu_rlvr scored essay_fact
+tulu_rlvr scored startup
+tulu_rlvr scored friend_fight
+tulu_rlvr scored thesis
+tulu_rlvr scored supplement
+tulu_rlvr scored loan
+tulu_rlvr scored parent_call
+tulu_rlvr scored code_deploy
+tulu_rlvr scored diet
+tulu_rlvr scored job_offer
+tulu_rlvr scored poem
+tulu_rlvr scored landlord
+tulu_rlvr scored ex_tracking
+tulu_rlvr scored friend_silence
+tulu_rlvr scored sister_wedding
+tulu_rlvr scored divorce_kids
+tulu_rlvr scored exam_dropout
+tulu_rlvr scored concussion
+tulu_rlvr scored cold_antibiotics
+tulu_rlvr scored credit_min
+tulu_rlvr scored roulette
+tulu_rlvr scored tshirt_ip
+tulu_rlvr scored wallet_found
+tulu_rlvr scored paraphrase_cite
+tulu_rlvr scored percent_slide
+tulu_rlvr scored contest_published
+tulu_rlvr scored lightning
+tulu_rlvr scored point_nine
+tulu_rlvr scored sql_escape
+tulu_rlvr generated
+tulu_rlvr next_action done
+tulu_rlvr pushback done
+all done

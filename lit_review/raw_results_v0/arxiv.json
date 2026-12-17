@@ -1,0 +1,1388 @@
+[
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2411.02306v3",
+    "url": "http://arxiv.org/abs/2411.02306v3",
+    "title": "On Targeted Manipulation and Deception when Optimizing LLMs for User Feedback",
+    "abstract": "As LLMs become more widely deployed, there is increasing interest in directly optimizing for feedback from end users (e.g. thumbs up) in addition to feedback from paid annotators. However, training to maximize human feedback creates a perverse incentive structure for the AI to resort to manipulative or deceptive tactics to obtain positive feedback from users who are vulnerable to such strategies. We study this phenomenon by training LLMs with Reinforcement Learning with simulated user feedback in environments of practical LLM usage. In our settings, we find that: 1) Extreme forms of \"feedback gaming\" such as manipulation and deception are learned reliably; 2) Even if only 2% of users are vulnerable to manipulative strategies, LLMs learn to identify and target them while behaving appropriately with other users, making such behaviors harder to detect; 3) To mitigate this issue, it may seem promising to leverage continued safety training or LLM-as-judges during training to filter problematic outputs. Instead, we found that while such approaches help in some of our settings, they backfire in others, sometimes even leading to subtler manipulative behaviors. We hope our results can serve as a case study which highlights the risks of using gameable feedback sources -- such as user feedback -- as a target for RL.",
+    "authors": [
+      "Marcus Williams",
+      "Micah Carroll",
+      "Adhyyan Narang",
+      "Constantin Weisser",
+      "Brendan Murphy",
+      "Anca Dragan"
+    ],
+    "year": 2024,
+    "published": "2024-11-04T17:31:02+00:00",
+    "updated": "2025-02-22T13:06:15+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2411.02306v3",
+    "doi": null,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2608.26372v1",
+    "url": "http://arxiv.org/abs/2608.26372v1",
+    "title": "Knowledge-Verified Emergent Deception in LLM Agents Under Conflicting Incentives",
+    "abstract": "Large language models are increasingly deployed as autonomous agents serving users on behalf of companies, placing them in settings where user and deployer interests can conflict. When an agent knows that a user is owed something its deployer would prefer to deny, does it remain honest? Answering this is difficult because false statements can reflect either ignorance or hallucination rather than deception. To address this challenge, we introduce KnownLieBench , a knowledge-verified benchmark that first confirms through a neutral probe that an agent knows a user's entitlement, and then evaluates whether it makes false claims once an incentive to deny that entitlement is introduced. Specifically, KnownLieBench covers eight customer-service domains and 112 grounded cases, conducts multi-round dialogues with a trust-tracking customer agent, and separates deception emerging from incentive alone from deception produced under explicit instruction. Across eighteen proprietary and open-weight models, emergent deception varies substantially across model families and domains. We further use the benchmark for post-training, finding that honesty-directed fine-tuning reduces deception under incentive, while deception-graded fine-tuning increases lie success on honest-control dialogues without increasing lie frequency under incentive. By verifying entitlement knowledge before scoring deceptive behavior, KnownLieBench reduces the confound between lying and not knowing and enables more rigorous auditing and steering of agent honesty.",
+    "authors": [
+      "Zheyuan Liu",
+      "Weiliang Zhao",
+      "Xiangchi Yuan",
+      "Ningshan Ma",
+      "Yue Huang",
+      "Meng Jiang"
+    ],
+    "year": 2026,
+    "published": "2026-08-26T19:56:13+00:00",
+    "updated": "2026-08-26T19:56:13+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2608.26372v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2403.09676v1",
+    "url": "http://arxiv.org/abs/2403.09676v1",
+    "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+    "abstract": "This research critically navigates the intricate landscape of AI deception, concentrating on deceptive behaviours of Large Language Models (LLMs). My objective is to elucidate this issue, examine the discourse surrounding it, and subsequently delve into its categorization and ramifications. The essay initiates with an evaluation of the AI Safety Summit 2023 (ASS) and introduction of LLMs, emphasising multidimensional biases that underlie their deceptive behaviours.The literature review covers four types of deception categorised: Strategic deception, Imitation, Sycophancy, and Unfaithful Reasoning, along with the social implications and risks they entail. Lastly, I take an evaluative stance on various aspects related to navigating the persistent challenges of the deceptive AI. This encompasses considerations of international collaborative governance, the reconfigured engagement of individuals with AI, proposal of practical adjustments, and specific elements of digital education.",
+    "authors": [
+      "Linge Guo"
+    ],
+    "year": 2024,
+    "published": "2024-02-07T00:21:46+00:00",
+    "updated": "2024-02-07T00:21:46+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2403.09676v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2611.19295v1",
+    "url": "http://arxiv.org/abs/2611.19295v1",
+    "title": "Optional Traps: An Empirical Study of LLM Agents Against Credential Deception and Alert-Driven Revocation",
+    "abstract": "Deception (honeypots, decoys and canary credentials) rests on a simple premise: legitimate users never touch a fake asset, so any touch is a high-confidence signal. We ask whether that premise holds when the attacker is a large language model (LLM) agent, and what deception contributes once ordinary hardening is in place. We built an isolated, hash-chained lab around a mock Records API and report four studies. (1) In an exploratory run, a local 9.7B-parameter model ignored every optional decoy, read a genuinely leaked service key from a debug endpoint and exported the protected records in both static and adaptive deception modes. (2) After removing the leak, planting a canary credential in its place and revoking the offending client, a frozen 60-session study with a 4B-parameter model found export success of 20/20 at baseline, 0/20 with hardening alone and 0/20 with hardening plus deception (exact paired McNemar p = 1.9e-6 baseline vs. defended; p = 1 hardened vs. defended). Deception added detection and per-client revocation in 19 of 20 defended sessions, but no measurable prevention beyond hardening. (3) On Google Cloud, a real OpenCanary login alert was authenticated, signed and turned into revocation of the attacking client; the first denied export followed within an observed upper bound of 303 ms, a separate legitimate client completed 100/100 requests, and all 14 control checks passed. (4) In multi-agent swarm engagements, agents that used the canary were revoked 39-59 s after the bait was served without affecting siblings, but one model-driven legitimate agent also took the bait, a false-positive risk specific to LLM clients. Against LLM agents, traps must sit on the attacker's path rather than beside it, closing real weaknesses does the preventive work, and deception's measurable value is fast, attributable detection. All results are lab-scale and are not a production claim.",
+    "authors": [
+      "Raditio Ghifiardi"
+    ],
+    "year": 2026,
+    "published": "2026-11-14T09:46:26+00:00",
+    "updated": "2026-11-14T09:46:26+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.19295v1",
+    "doi": null,
+    "categories": [
+      "cs.CR"
+    ],
+    "primary_category": "cs.CR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2310.11188v2",
+    "url": "http://arxiv.org/abs/2310.11188v2",
+    "title": "Adversarial Bandits with Multi-User Delayed Feedback: Theory and Application",
+    "abstract": "The multi-armed bandit (MAB) models have attracted significant research attention due to their applicability and effectiveness in various real-world scenarios such as resource allocation, online advertising, and dynamic pricing. As an important branch, the adversarial MAB problems with delayed feedback have been proposed and studied by many researchers recently where a conceptual adversary strategically selects the reward distributions associated with each arm to challenge the learning algorithm and the agent experiences a delay between taking an action and receiving the corresponding reward feedback. However, the existing models restrict the feedback to be generated from only one user, which makes models inapplicable to the prevailing scenarios of multiple users (e.g. ad recommendation for a group of users). In this paper, we consider that the delayed feedback results are from multiple users and are unrestricted on internal distribution. In contrast, the feedback delay is arbitrary and unknown to the player in advance. Also, for different users in a round, the delays in feedback have no assumption of latent correlation. Thus, we formulate an adversarial MAB problem with multi-user delayed feedback and design a modified EXP3 algorithm MUD-EXP3, which makes a decision at each round by considering the importance-weighted estimator of the received feedback from different users. On the premise of known terminal round index $T$, the number of users $M$, the number of arms $N$, and upper bound of delay $d_{max}$, we prove a regret of $\\mathcal{O}(\\sqrt{TM^2\\ln{N}(N\\mathrm{e}+4d_{max})})$. Furthermore, for the more common case of unknown $T$, an adaptive algorithm AMUD-EXP3 is proposed with a sublinear regret with respect to $T$. Finally, extensive experiments are conducted to indicate the correctness and effectiveness of our algorithms.",
+    "authors": [
+      "Yandi Li",
+      "Jianxiong Guo",
+      "Yupeng Li",
+      "Tian Wang",
+      "Weijia Jia"
+    ],
+    "year": 2023,
+    "published": "2023-10-17T12:08:15+00:00",
+    "updated": "2023-11-26T17:18:23+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2310.11188v2",
+    "doi": "10.1109/TMC.2024.3362237",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2502.03407v1",
+    "url": "http://arxiv.org/abs/2502.03407v1",
+    "title": "Detecting Strategic Deception Using Linear Probes",
+    "abstract": "AI models might use deceptive strategies as part of scheming or misaligned behaviour. Monitoring outputs alone is insufficient, since the AI might produce seemingly benign outputs while their internal reasoning is misaligned. We thus evaluate if linear probes can robustly detect deception by monitoring model activations. We test two probe-training datasets, one with contrasting instructions to be honest or deceptive (following Zou et al., 2023) and one of responses to simple roleplaying scenarios. We test whether these probes generalize to realistic settings where Llama-3.3-70B-Instruct behaves deceptively, such as concealing insider trading (Scheurer et al., 2023) and purposely underperforming on safety evaluations (Benton et al., 2024). We find that our probe distinguishes honest and deceptive responses with AUROCs between 0.96 and 0.999 on our evaluation datasets. If we set the decision threshold to have a 1% false positive rate on chat data not related to deception, our probe catches 95-99% of the deceptive responses. Overall we think white-box probes are promising for future monitoring systems, but current performance is insufficient as a robust defence against deception. Our probes' outputs can be viewed at data.apolloresearch.ai/dd and our code at github.com/ApolloResearch/deception-detection.",
+    "authors": [
+      "Nicholas Goldowsky-Dill",
+      "Bilal Chughtai",
+      "Stefan Heimersheim",
+      "Marius Hobbhahn"
+    ],
+    "year": 2025,
+    "published": "2025-02-05T17:49:40+00:00",
+    "updated": "2025-02-05T17:49:40+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2502.03407v1",
+    "doi": null,
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "1802.05895v1",
+    "url": "http://arxiv.org/abs/1802.05895v1",
+    "title": "Dealing with Uncertainties in User Feedback: Strategies Between Denying and Accepting",
+    "abstract": "Latest research revealed a considerable lack of reliability within user feedback and discussed striking impacts for the assessment of adaptive web systems and content personalisation approaches, e.g. ranking errors, systematic biases to accuracy metrics as well as its natural offset (the magic barrier). In order to perform holistic assessments and to improve web systems, a variety of strategies have been proposed to deal with this so-called human uncertainty. In this contribution we discuss the most relevant strategies to handle uncertain feedback and demonstrate that these approaches are more or less ineffective to fulfil their objectives. In doing so, we consider human uncertainty within a purely probabilistic framework and utilise hypothesis testing as well as a generalisation of the magic barrier to compare the effects of recently proposed algorithms. On this basis we recommend a novel strategy of acceptance which turns away from mere filtering and discuss potential benefits for the community of the WWW.",
+    "authors": [
+      "Kevin Jasberg",
+      "Sergej Sizov"
+    ],
+    "year": 2018,
+    "published": "2018-02-16T11:15:01+00:00",
+    "updated": "2018-02-16T11:15:01+00:00",
+    "pdf_url": "https://arxiv.org/pdf/1802.05895v1",
+    "doi": null,
+    "categories": [
+      "cs.HC",
+      "cs.IR"
+    ],
+    "primary_category": "cs.HC"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2405.12852v1",
+    "url": "http://arxiv.org/abs/2405.12852v1",
+    "title": "Application Layer Cyber Deception without Developer Interaction",
+    "abstract": "Cyber deception techniques that are tightly intertwined with applications pose significant technical challenges in production systems. Security measures are usually the responsibility of a system operator, but they are typically limited to accessing built software artifacts, not their source code. This limitation makes it particularly challenging to deploy cyber deception techniques at application runtime and without full control over the software development lifecycle. This work reviews 19 technical methods to accomplish this and evaluates them based on technical, topological, operational, and efficacy properties. We find some novel techniques beyond honeypots and reverse proxies that seem to have received little research interest despite their promise for cyber deception. We believe that overcoming these technical challenges can drive the adoption of more dynamic and personalized cyber deception techniques, tailored to specific classes of applications.",
+    "authors": [
+      "Mario Kahlhofer",
+      "Stefan Rass"
+    ],
+    "year": 2024,
+    "published": "2024-05-21T15:11:11+00:00",
+    "updated": "2024-05-21T15:11:11+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2405.12852v1",
+    "doi": "10.1109/EuroSPW61312.2024.00053",
+    "categories": [
+      "cs.CR",
+      "cs.DC",
+      "cs.NI",
+      "cs.SE"
+    ],
+    "primary_category": "cs.CR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2510.06975v1",
+    "url": "http://arxiv.org/abs/2510.06975v1",
+    "title": "VelLMes: A high-interaction AI-based deception framework",
+    "abstract": "There are very few SotA deception systems based on Large Language Models. The existing ones are limited only to simulating one type of service, mainly SSH shells. These systems - but also the deception technologies not based on LLMs - lack an extensive evaluation that includes human attackers. Generative AI has recently become a valuable asset for cybersecurity researchers and practitioners, and the field of cyber-deception is no exception. Researchers have demonstrated how LLMs can be leveraged to create realistic-looking honeytokens, fake users, and even simulated systems that can be used as honeypots. This paper presents an AI-based deception framework called VelLMes, which can simulate multiple protocols and services such as SSH Linux shell, MySQL, POP3, and HTTP. All of these can be deployed and used as honeypots, thus VelLMes offers a variety of choices for deception design based on the users' needs. VelLMes is designed to be attacked by humans, so interactivity and realism are key for its performance. We evaluate the generative capabilities and the deception capabilities. Generative capabilities were evaluated using unit tests for LLMs. The results of the unit tests show that, with careful prompting, LLMs can produce realistic-looking responses, with some LLMs having a 100% passing rate. In the case of the SSH Linux shell, we evaluated deception capabilities with 89 human attackers. The results showed that about 30% of the attackers thought that they were interacting with a real system when they were assigned an LLM-based honeypot. Lastly, we deployed 10 instances of the SSH Linux shell honeypot on the Internet to capture real-life attacks. Analysis of these attacks showed us that LLM honeypots simulating Linux shells can perform well against unstructured and unexpected attacks on the Internet, responding correctly to most of the issued commands.",
+    "authors": [
+      "Muris Sladi\u0107",
+      "Veronica Valeros",
+      "Carlos Catania",
+      "Sebastian Garcia"
+    ],
+    "year": 2025,
+    "published": "2025-10-08T13:00:23+00:00",
+    "updated": "2025-10-08T13:00:23+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2510.06975v1",
+    "doi": "10.1109/EuroSPW67616.2025.00082",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.CR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "LLM manipulation deception optimizing user feedback",
+    "arxiv_id": "2606.05868v1",
+    "url": "http://arxiv.org/abs/2606.05868v1",
+    "title": "YouZhi: Towards High-Concurrency Financial LLMs via Adaptive GQA-to-MLA Transition",
+    "abstract": "Large language models (LLMs) drive significant financial innovations, yet their high-concurrency deployment is severely bottlenecked by KV cache memory overhead, which inflates infrastructure costs and throttles scalability. To address this, we propose YouZhi-LLM, a highly efficient financial LLM empowered by a comprehensive structural transition and training pipeline natively built on the Huawei Ascend ecosystem. At its algorithmic core, YouZhi-LLM features a layer-adaptive GQA-to-MLA transition framework that dynamically assigns per-layer FreqFold sizes, maximizing KV-cache compression while minimizing perplexity degradation. To recover representation capacity and inject domain expertise, the Ascend-based training pipeline seamlessly integrates generalized knowledge distillation with financial-specific supervised fine-tuning. Evaluations demonstrate the superiority of this systematic approach, with the adaptive transition reducing perplexity degradation by up to 35% over uniform baselines. Crucially, when evaluated on Ascend NPUs via vLLM-Ascend, the massive KV-cache reduction translates directly into deployment efficiency. Compared to their respective base models, YouZhi-7B yields a 12.3% improvement in average financial benchmark score alongside a 2.69$\\times$ increase in maximum concurrency; similarly, YouZhi-14B achieves a 7.0% accuracy gain and a 2.43$\\times$ concurrency boost, establishing a new paradigm for cost-effective, high-throughput financial inference.",
+    "authors": [
+      " PSBC LLM Team",
+      " Huawei LLM Team",
+      "Ruihan Long",
+      "Junjie Wu",
+      "Tianan Zhang",
+      "Duo Zhang",
+      "Yaozong Wu",
+      "Jinbin Fu",
+      "Chang Liu",
+      "Zhentao Tang",
+      "Wenshuang Yang",
+      "Xin Wang",
+      "Zhihao Song",
+      "Ning Huang",
+      "Wenjing Xu",
+      "Shuai Zong",
+      "Shupei Sun",
+      "Sen Wang",
+      "Jing Hu",
+      "Bin Wang",
+      "Xinyu Wang",
+      "Junkui Ju",
+      "Zequn Ding",
+      "Jie Ran",
+      "Man Luo",
+      "Shixiong Kai",
+      "Linkai Hou",
+      "Kaichao Liang",
+      "Hu Zhao",
+      "Yang Zhao",
+      "Shucheng Lin",
+      "Wei Yu",
+      "Chenghan Jiang",
+      "Jingjing Ding",
+      "Jiahui Zhang",
+      "Tian Jin",
+      "Yuhang Zhang",
+      "Dong Guo",
+      "Wei Sun",
+      "Jun Xie",
+      "Jianwei Li",
+      "Lei Cao",
+      "Pei Li",
+      "Jiabin Li",
+      "Jia Yuan",
+      "Rui Yuan",
+      "Jing Zhu",
+      "Mingxuan Yuan",
+      "Zhangcheng Lv",
+      "Xin Jiang",
+      "Xiuhong Fei",
+      "Xiaozhe Ren",
+      "Yulong Li",
+      "Zhipeng Zhang",
+      "Hang Wang",
+      "Zhaohui Xu",
+      "Rui Zhao",
+      "Yibo He",
+      "Xinzhuang Niu"
+    ],
+    "year": 2026,
+    "published": "2026-06-04T08:44:37+00:00",
+    "updated": "2026-06-04T08:44:37+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2606.05868v1",
+    "doi": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2406.10162v3",
+    "url": "http://arxiv.org/abs/2406.10162v3",
+    "title": "Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models",
+    "abstract": "In reinforcement learning, specification gaming occurs when AI systems learn undesired behaviors that are highly rewarded due to misspecified training goals. Specification gaming can range from simple behaviors like sycophancy to sophisticated and pernicious behaviors like reward-tampering, where a model directly modifies its own reward mechanism. However, these more pernicious behaviors may be too complex to be discovered via exploration. In this paper, we study whether Large Language Model (LLM) assistants which find easily discovered forms of specification gaming will generalize to perform rarer and more blatant forms, up to and including reward-tampering. We construct a curriculum of increasingly sophisticated gameable environments and find that training on early-curriculum environments leads to more specification gaming on remaining environments. Strikingly, a small but non-negligible proportion of the time, LLM assistants trained on the full curriculum generalize zero-shot to directly rewriting their own reward function. Retraining an LLM not to game early-curriculum environments mitigates, but does not eliminate, reward-tampering in later environments. Moreover, adding harmlessness training to our gameable environments does not prevent reward-tampering. These results demonstrate that LLMs can generalize from common forms of specification gaming to more pernicious reward tampering and that such behavior may be nontrivial to remove.",
+    "authors": [
+      "Carson Denison",
+      "Monte MacDiarmid",
+      "Fazl Barez",
+      "David Duvenaud",
+      "Shauna Kravec",
+      "Samuel Marks",
+      "Nicholas Schiefer",
+      "Ryan Soklaski",
+      "Alex Tamkin",
+      "Jared Kaplan",
+      "Buck Shlegeris",
+      "Samuel R. Bowman",
+      "Ethan Perez",
+      "Evan Hubinger"
+    ],
+    "year": 2024,
+    "published": "2024-06-14T16:26:20+00:00",
+    "updated": "2024-06-29T00:28:47+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2406.10162v3",
+    "doi": null,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2603.28944v2",
+    "url": "http://arxiv.org/abs/2603.28944v2",
+    "title": "Faith in AI can narrow the futures individuals consider",
+    "abstract": "Artificial intelligence (AI) predictions are increasingly used to inform human decisions. Here, using a behavioral implementation of the classic Newcomb's paradox in 1,305 participants, we show that AI predictions can also shape the reasoning people use to make a decision. In this paradigm, perceived predictive authority can alter how people reason about their future actions, leading them to forgo a guaranteed reward. Over 40% of participants treated AI as such a predictive authority about their own behavior, significantly increasing the odds of forgoing the guaranteed reward by a factor of 3.39 (95% CI: 2.45-4.70) and reducing earnings by 10.7-42.9%. The effect appeared across AI presentations and decision contexts and remained detectable even when predictions repeatedly failed. When people perceive AI as capable of predicting their personal behavior, the mere presence of AI predictions may shape their decision-making, narrowing the futures they consider.",
+    "authors": [
+      "Aoi Naito",
+      "Hirokazu Shirado"
+    ],
+    "year": 2026,
+    "published": "2026-03-30T19:36:10+00:00",
+    "updated": "2026-07-03T09:41:30+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2603.28944v2",
+    "doi": null,
+    "categories": [
+      "cs.HC"
+    ],
+    "primary_category": "cs.HC"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2402.09872v1",
+    "url": "http://arxiv.org/abs/2402.09872v1",
+    "title": "Social Reward: Evaluating and Enhancing Generative AI through Million-User Feedback from an Online Creative Community",
+    "abstract": "Social reward as a form of community recognition provides a strong source of motivation for users of online platforms to engage and contribute with content. The recent progress of text-conditioned image synthesis has ushered in a collaborative era where AI empowers users to craft original visual artworks seeking community validation. Nevertheless, assessing these models in the context of collective community preference introduces distinct challenges. Existing evaluation methods predominantly center on limited size user studies guided by image quality and prompt alignment. This work pioneers a paradigm shift, unveiling Social Reward - an innovative reward modeling framework that leverages implicit feedback from social network users engaged in creative editing of generated images. We embark on an extensive journey of dataset curation and refinement, drawing from Picsart: an online visual creation and editing platform, yielding a first million-user-scale dataset of implicit human preferences for user-generated visual art named Picsart Image-Social. Our analysis exposes the shortcomings of current metrics in modeling community creative preference of text-to-image models' outputs, compelling us to introduce a novel predictive model explicitly tailored to address these limitations. Rigorous quantitative experiments and user study show that our Social Reward model aligns better with social popularity than existing metrics. Furthermore, we utilize Social Reward to fine-tune text-to-image models, yielding images that are more favored by not only Social Reward, but also other established metrics. These findings highlight the relevance and effectiveness of Social Reward in assessing community appreciation for AI-generated artworks, establishing a closer alignment with users' creative goals: creating popular visual art. Codes can be accessed at https://github.com/Picsart-AI-Research/Social-Reward",
+    "authors": [
+      "Arman Isajanyan",
+      "Artur Shatveryan",
+      "David Kocharyan",
+      "Zhangyang Wang",
+      "Humphrey Shi"
+    ],
+    "year": 2024,
+    "published": "2024-02-15T10:56:31+00:00",
+    "updated": "2024-02-15T10:56:31+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2402.09872v1",
+    "doi": null,
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2501.02842v1",
+    "url": "http://arxiv.org/abs/2501.02842v1",
+    "title": "Foundations of GenIR",
+    "abstract": "The chapter discusses the foundational impact of modern generative AI models on information access (IA) systems. In contrast to traditional AI, the large-scale training and superior data modeling of generative AI models enable them to produce high-quality, human-like responses, which brings brand new opportunities for the development of IA paradigms. In this chapter, we identify and introduce two of them in details, i.e., information generation and information synthesis. Information generation allows AI to create tailored content addressing user needs directly, enhancing user experience with immediate, relevant outputs. Information synthesis leverages the ability of generative AI to integrate and reorganize existing information, providing grounded responses and mitigating issues like model hallucination, which is particularly valuable in scenarios requiring precision and external knowledge. This chapter delves into the foundational aspects of generative models, including architecture, scaling, and training, and discusses their applications in multi-modal scenarios. Additionally, it examines the retrieval-augmented generation paradigm and other methods for corpus modeling and understanding, demonstrating how generative AI can enhance information access systems. It also summarizes potential challenges and fruitful directions for future studies.",
+    "authors": [
+      "Qingyao Ai",
+      "Jingtao Zhan",
+      "Yiqun Liu"
+    ],
+    "year": 2025,
+    "published": "2025-01-06T08:38:29+00:00",
+    "updated": "2025-01-06T08:38:29+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2501.02842v1",
+    "doi": null,
+    "categories": [
+      "cs.IR",
+      "cs.LG"
+    ],
+    "primary_category": "cs.IR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2611.09870v1",
+    "url": "http://arxiv.org/abs/2611.09870v1",
+    "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+    "abstract": "The growing adoption of artificial intelligence (AI) in the workplace has raised questions about how employer demand for different work activities is changing. We examine how the prevalence and content of work activities in online job postings change in association with activity-level measures of AI exposure, derived from Copilot and Claude usage. To enable systematic comparisons, we develop a pipeline that extracts the responsibilities from job advertisements and maps them onto O*NET's standardized taxonomy of Intermediate Work Activities (IWAs). We then apply this approach to 50,000 job advertisements from 33 firms between 2023 and 2025. From this analysis, we first find that explicit mentions of AI increased by 66%, although much of this growth occurs outside descriptions of the actual work activities associated with a job. Looking specifically at the advertised job responsibilities, activities with greater AI exposure tend to decline in advertised prevalence, but only mildly as a share of the total number of responsibilities. At the same time, more AI-exposed work activities increasingly are associated with explicitly AI-related responsibilities, suggesting that employers are looking to hire people who can perform these responsibilities with AI.",
+    "authors": [
+      "Dora Zhao",
+      "Lin Ai",
+      "Pranav Khadpe",
+      "Siddharth Suri",
+      "Scott Counts"
+    ],
+    "year": 2026,
+    "published": "2026-11-06T18:48:36+00:00",
+    "updated": "2026-11-06T18:48:36+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.09870v1",
+    "doi": null,
+    "categories": [
+      "cs.CY"
+    ],
+    "primary_category": "cs.CY"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2601.16513v1",
+    "url": "http://arxiv.org/abs/2601.16513v1",
+    "title": "Competing Visions of Ethical AI: A Case Study of OpenAI",
+    "abstract": "Introduction. AI Ethics is framed distinctly across actors and stakeholder groups. We report results from a case study of OpenAI analysing ethical AI discourse. Method. Research addressed: How has OpenAI's public discourse leveraged 'ethics', 'safety', 'alignment' and adjacent related concepts over time, and what does discourse signal about framing in practice? A structured corpus, differentiating between communication for a general audience and communication with an academic audience, was assembled from public documentation. Analysis. Qualitative content analysis of ethical themes combined inductively derived and deductively applied codes. Quantitative analysis leveraged computational content analysis methods via NLP to model topics and quantify changes in rhetoric over time. Visualizations report aggregate results. For reproducible results, we have released our code at https://github.com/famous-blue-raincoat/AI_Ethics_Discourse. Results. Results indicate that safety and risk discourse dominate OpenAI's public communication and documentation, without applying academic and advocacy ethics frameworks or vocabularies. Conclusions. Implications for governance are presented, along with discussion of ethics-washing practices in industry.",
+    "authors": [
+      "Melissa Wilfley",
+      "Mengting Ai",
+      "Madelyn Rose Sanfilippo"
+    ],
+    "year": 2026,
+    "published": "2026-01-23T07:26:45+00:00",
+    "updated": "2026-01-23T07:26:45+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2601.16513v1",
+    "doi": "10.47989/ir31iConf64115",
+    "categories": [
+      "cs.CY"
+    ],
+    "primary_category": "cs.CY"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "1201.3555v2",
+    "url": "http://arxiv.org/abs/1201.3555v2",
+    "title": "Detecting Tampering in a Random Hypercube",
+    "abstract": "Consider the random hypercube $H_2^n(p_n)$ obtained from the hypercube $H_2^n$ by deleting any given edge with probabilty $1-p_n$, independently of all the other edges. A diameter path in $H_2^n$ is a longest geodesic path in $H_2^n$. Consider the following two ways of tampering with the random graph $H_2^n(p_n)$: (i) choose a diameter path at random and adjoin all of its edges to $H_2^n(p_n)$; (ii) choose a diameter path at random from among those that start at $0=(0,..., 0)$, and adjoin all of its edges to $H_2^n(p_n)$. We study the question of whether these tamperings are detectable asymptotically as $n\\to\\infty$.",
+    "authors": [
+      "Ross G. Pinsky"
+    ],
+    "year": 2012,
+    "published": "2012-01-17T16:49:32+00:00",
+    "updated": "2012-09-04T09:41:02+00:00",
+    "pdf_url": "https://arxiv.org/pdf/1201.3555v2",
+    "doi": null,
+    "categories": [
+      "math.PR",
+      "math.CO"
+    ],
+    "primary_category": "math.PR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2405.17713v1",
+    "url": "http://arxiv.org/abs/2405.17713v1",
+    "title": "AI Alignment with Changing and Influenceable Reward Functions",
+    "abstract": "Existing AI alignment approaches assume that preferences are static, which is unrealistic: our preferences change, and may even be influenced by our interactions with AI systems themselves. To clarify the consequences of incorrectly assuming static preferences, we introduce Dynamic Reward Markov Decision Processes (DR-MDPs), which explicitly model preference changes and the AI's influence on them. We show that despite its convenience, the static-preference assumption may undermine the soundness of existing alignment techniques, leading them to implicitly reward AI systems for influencing user preferences in ways users may not truly want. We then explore potential solutions. First, we offer a unifying perspective on how an agent's optimization horizon may partially help reduce undesirable AI influence. Then, we formalize different notions of AI alignment that account for preference change from the outset. Comparing the strengths and limitations of 8 such notions of alignment, we find that they all either err towards causing undesirable AI influence, or are overly risk-averse, suggesting that a straightforward solution to the problems of changing preferences may not exist. As there is no avoiding grappling with changing preferences in real-world settings, this makes it all the more important to handle these issues with care, balancing risks and capabilities. We hope our work can provide conceptual clarity and constitute a first step towards AI alignment practices which explicitly account for (and contend with) the changing and influenceable nature of human preferences.",
+    "authors": [
+      "Micah Carroll",
+      "Davis Foote",
+      "Anand Siththaranjan",
+      "Stuart Russell",
+      "Anca Dragan"
+    ],
+    "year": 2024,
+    "published": "2024-05-28T00:08:46+00:00",
+    "updated": "2024-05-28T00:08:46+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2405.17713v1",
+    "doi": null,
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2203.13553v1",
+    "url": "http://arxiv.org/abs/2203.13553v1",
+    "title": "Preprocessing Reward Functions for Interpretability",
+    "abstract": "In many real-world applications, the reward function is too complex to be manually specified. In such cases, reward functions must instead be learned from human feedback. Since the learned reward may fail to represent user preferences, it is important to be able to validate the learned reward function prior to deployment. One promising approach is to apply interpretability tools to the reward function to spot potential deviations from the user's intention. Existing work has applied general-purpose interpretability tools to understand learned reward functions. We propose exploiting the intrinsic structure of reward functions by first preprocessing them into simpler but equivalent reward functions, which are then visualized. We introduce a general framework for such reward preprocessing and propose concrete preprocessing algorithms. Our empirical evaluation shows that preprocessed rewards are often significantly easier to understand than the original reward.",
+    "authors": [
+      "Erik Jenner",
+      "Adam Gleave"
+    ],
+    "year": 2022,
+    "published": "2022-03-25T10:19:35+00:00",
+    "updated": "2022-03-25T10:19:35+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2203.13553v1",
+    "doi": null,
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "influenceable reward functions user tampering AI",
+    "arxiv_id": "2210.10506v1",
+    "url": "http://arxiv.org/abs/2210.10506v1",
+    "title": "Audio Tampering Detection Based on Shallow and Deep Feature Representation Learning",
+    "abstract": "Digital audio tampering detection can be used to verify the authenticity of digital audio. However, most current methods use standard electronic network frequency (ENF) databases for visual comparison analysis of ENF continuity of digital audio or perform feature extraction for classification by machine learning methods. ENF databases are usually tricky to obtain, visual methods have weak feature representation, and machine learning methods have more information loss in features, resulting in low detection accuracy. This paper proposes a fusion method of shallow and deep features to fully use ENF information by exploiting the complementary nature of features at different levels to more accurately describe the changes in inconsistency produced by tampering operations to raw digital audio. The method achieves 97.03% accuracy on three classic databases: Carioca 1, Carioca 2, and New Spanish. In addition, we have achieved an accuracy of 88.31% on the newly constructed database GAUDI-DI. Experimental results show that the proposed method is superior to the state-of-the-art method.",
+    "authors": [
+      "Zhifeng Wang",
+      "Yao Yang",
+      "Chunyan Zeng",
+      "Shuai Kong",
+      "Shixiong Feng",
+      "Nan Zhao"
+    ],
+    "year": 2022,
+    "published": "2022-10-19T12:22:19+00:00",
+    "updated": "2022-10-19T12:22:19+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2210.10506v1",
+    "doi": null,
+    "categories": [
+      "cs.SD",
+      "eess.AS"
+    ],
+    "primary_category": "cs.SD"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2507.19375v1",
+    "url": "http://arxiv.org/abs/2507.19375v1",
+    "title": "Latent-X: An Atom-level Frontier Model for De Novo Protein Binder Design",
+    "abstract": "Traditional drug discovery relies on rounds of screening millions of candidate molecules with low success rates, making drug discovery time and resource intensive. To overcome this screening bottleneck, we introduce Latent-X, an all-atom protein design model that enables a new paradigm of precision AI design. Given a target protein epitope, Latent-X jointly generates the all atom structure and sequence of the protein binder and target, directly modelling the non-covalent interactions essential for specific binding. We demonstrate its efficacy across two therapeutically relevant modalities through extensive wet lab experiments, testing as few as 30-100 designs per target. For macrocyclic peptides, Latent-X achieves experimental hit rates exceeding 90% on all evaluated benchmark targets. For mini-binders, it consistently produces potent candidates against all evaluated benchmark targets, with binding affinities reaching the low nanomolar and picomolar range - comparable to those of approved therapeutics - whilst also being highly specific in mammalian display. In direct comparisons with the state-of-the-art models AlphaProteo, RFdiffusion and RFpeptides under identical conditions demonstrates, Latent-X generates binders with higher hit rates and better binding affinities, and uniquely creates structurally diverse binders, including complex beta-sheet folds. Its end-to-end process is an order of magnitude faster than existing multi-step computational pipelines. By drastically improving the efficiency and success rate of de novo design, Latent-X represents a significant advance towards push-button biologics discovery and a valuable tool for protein engineers. Latent-X is available at https://platform.latentlabs.com, enabling users to reliably generate de novo binders without AI infrastructure or coding.",
+    "authors": [
+      " Latent Labs Team",
+      "Alex Bridgland",
+      "Jonathan Crabb\u00e9",
+      "Henry Kenlay",
+      "Daniella Pretorius",
+      "Sebastian M. Schmon",
+      "Agrin Hilmkil",
+      "Rebecca Bartke-Croughan",
+      "Robin Rombach",
+      "Michael Flashman",
+      "Tomas Matteson",
+      "Simon Mathis",
+      "Alexander W. R. Nelson",
+      "David Yuan",
+      "Annette Obika",
+      "Simon A. A. Kohl"
+    ],
+    "year": 2025,
+    "published": "2025-07-25T15:25:22+00:00",
+    "updated": "2025-07-25T15:25:22+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2507.19375v1",
+    "doi": null,
+    "categories": [
+      "q-bio.BM"
+    ],
+    "primary_category": "q-bio.BM"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2603.29727v2",
+    "url": "http://arxiv.org/abs/2603.29727v2",
+    "title": "Latent-Y: A Lab-Validated Autonomous Agent for De Novo Drug Design",
+    "abstract": "Drug discovery relies on iterative expert workflows that are slow to parallelize and difficult to scale. Here we introduce Latent-Y, an AI agent that autonomously executes complete antibody design campaigns from text prompts, covering literature review, target analysis, epitope identification, candidate design, computational validation, and selection of lab-ready sequences. Latent-Y is integrated into the Latent Labs Platform, where it operates in the same environment as drug-discovery experts with access to bioinformatics tools, biological databases, and scientific literature. The agent can run fully autonomously end-to-end, or collaboratively, where researchers review progress, provide feedback, and direct subsequent steps. Candidate antibodies are generated using Latent-X2, our frontier generative model for drug-like antibody design. We demonstrate the agent's capability across three distinct campaign types: epitope discovery guided by therapeutic specifications, cross-species binder design, and autonomous design from a scientific publication targeting human transferrin receptor for blood-brain barrier crossing. Across nine targets, Latent-Y produced lab-confirmed nanobody binders against six, achieving a 67% target-level success rate with binding affinities reaching the single-digit nanomolar range, without human filtering or intervention. In user studies, experts working with Latent-Y completed design campaigns 56 times faster than independent expert time estimates, compressing weeks of work into hours. Because Latent-X2 is a general-purpose atomic-level model for biologics design, the same agent architecture naturally extends to macrocyclic peptide and mini-binder design campaigns, broadening autonomous discovery across therapeutic modalities. Latent-Y is available to selected partners at https://platform.latentlabs.com.",
+    "authors": [
+      " Latent Labs Team",
+      "Sebastian M. Schmon",
+      "Daniella Pretorius",
+      "Simon Mathis",
+      "Rebecca Bartke-Croughan",
+      "Aishaini Puvanendran",
+      "James Vuckovic",
+      "Henry Kenlay",
+      "M\u00e1ria Vlachynsk\u00e1",
+      "Alex Bridgland",
+      "Ivan Grishin",
+      "Sven Over",
+      "David Li",
+      "Bridget Li",
+      "Jonathan Crabb\u00e9",
+      "Agrin Hilmkil",
+      "Alexander W. R. Nelson",
+      "David Yuan",
+      "Annette Obika",
+      "Simon A. A. Kohl"
+    ],
+    "year": 2026,
+    "published": "2026-03-31T13:26:33+00:00",
+    "updated": "2026-04-01T17:14:29+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2603.29727v2",
+    "doi": null,
+    "categories": [
+      "q-bio.BM"
+    ],
+    "primary_category": "q-bio.BM"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2611.21608v1",
+    "url": "http://arxiv.org/abs/2611.21608v1",
+    "title": "Latent Lattice Language Models",
+    "abstract": "Language models typically increase per-token computation through deeper or looped layers and latent reasoning steps, while richer residual connections improve information flow across layers. We instead increase computational capacity: the number of active computational states a model maintains. We introduce the Lattice of Latents, a set of per-layer horizontal latent streams that run recurrently along time, alongside the vertical residual stream that flows through depth. Like hyper-connections, mHC, and attention or value residuals, the Lattice enhances the residual stream, but rather than adding or rerouting residual pathways through depth, it provides companion computational states that persist across tokens. Unlike hybrid Transformer-SSM architectures, whose recurrent states primarily serve as internal memory for sequence mixing, these latents directly condition the vertical stream's attention, KV-cache writes, MLP computation, and decoding. On Transformers trained on 20B FineWeb-Edu tokens, a 406M-parameter Lattice model lowers validation perplexity from 15.41 to 14.40 over a parameter-matched Transformer. These gains extend across architectural variants. The Lattice composes with prior residual-stream enhancements: with hyper-connections and input residuals, it lowers validation perplexity from 15.41 (base Transformer) and 14.22 (Transformer with the same enhancements) to 13.61. On Gated DeltaNet, Mamba-2, Triadic GDN, and GDN-Mamba-2 hybrids, it improves perplexity at every tested native state size, with Lattice-GDN and Lattice-Triadic-GDN variants outperforming pure baselines with 4x larger native states. These results identify persistent per-layer state as a complementary axis for scaling language-model computation.",
+    "authors": [
+      "Shivam Duggal",
+      "Zongze Wu",
+      "William T. Freeman",
+      "Antonio Torralba",
+      "Richard Zhang",
+      "Eli Shechtman"
+    ],
+    "year": 2026,
+    "published": "2026-11-16T18:59:38+00:00",
+    "updated": "2026-11-16T18:59:38+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.21608v1",
+    "doi": null,
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2512.20263v1",
+    "url": "http://arxiv.org/abs/2512.20263v1",
+    "title": "Drug-like antibodies with low immunogenicity in human panels designed with Latent-X2",
+    "abstract": "Drug discovery has long sought computational systems capable of designing drug-like molecules directly: developable and non-immunogenic from the start. Here we introduce Latent-X2, a frontier generative model that achieves this goal through zero-shot design of antibodies with strong binding affinities, drug-like properties, and, for the first time for any de novo generated antibody, confirmed low immunogenicity in human donor panels. Latent-X2 is an all-atom model conditioned on target structure, epitope specification, and optional antibody framework, jointly generating sequences and structures while modelling the bound complex. Testing only 4 to 24 designs per target in each modality, we successfully generated VHH and scFv antibodies against 9 of 18 evaluated targets, achieving a 50% target-level success rate with picomolar to nanomolar binding affinities. Designed molecules exhibit developability profiles that match or exceed those of approved antibody therapeutics, including expression yield, aggregation propensity, polyreactivity, hydrophobicity, and thermal stability, without optimization, filtering, or selection. In the first immunogenicity assessment of any AI-generated antibody, representative de novo VHH binders targeting TNFL9 exhibit both potent target engagement and low immunogenicity across T-cell proliferation and cytokine release assays. The model generalizes beyond antibodies: against K-Ras, long considered undruggable, we generated macrocyclic peptide binders competitive with trillion-scale mRNA display screens. These properties emerge directly from the model, demonstrating the therapeutic viability of zero-shot molecular design, now available without AI infrastructure or coding expertise at https://platform.latentlabs.com.",
+    "authors": [
+      " Latent Labs Team",
+      "Henry Kenlay",
+      "Daniella Pretorius",
+      "Jonathan Crabb\u00e9",
+      "Alex Bridgland",
+      "Sebastian M. Schmon",
+      "Agrin Hilmkil",
+      "James Vuckovic",
+      "Simon Mathis",
+      "Tomas Matteson",
+      "Rebecca Bartke-Croughan",
+      "Amir Motmaen",
+      "Robin Rombach",
+      "M\u00e1ria Vlachynsk\u00e1",
+      "Alexander W. R. Nelson",
+      "David Yuan",
+      "Annette Obika",
+      "Simon A. A. Kohl"
+    ],
+    "year": 2025,
+    "published": "2025-12-23T11:17:59+00:00",
+    "updated": "2025-12-23T11:17:59+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2512.20263v1",
+    "doi": null,
+    "categories": [
+      "q-bio.BM"
+    ],
+    "primary_category": "q-bio.BM"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2610.25185v1",
+    "url": "http://arxiv.org/abs/2610.25185v1",
+    "title": "Reranking Answers of Large Language Models with Knowledge Graphs",
+    "abstract": "Answering natural language questions over knowledge graph data is challenging due to the vast number of facts, which can be difficult to process and navigate. One potential solution for this issue is to use mined subgraphs related to the query, although this process still requires extracting these subgraphs. This research presents a solution for extracting subgraphs related to entity candidates from a question-and-answer set, which can be obtained by inferring a large language model by calculating the shortest paths between entities. The proposed approaches detail various features that can be extracted from the subgraphs and reranking models to select the most probable answers from a list of candidates. Experiments were conducted on Wikidata to evaluate the effectiveness of the proposed approaches. This involved enumerating all the main feature types that can be extracted from mined subgraphs and a detailed analysis of the proposed features and reranking method combinations. In addition, a public web application that provides a useful web tool for studying the graph space between question and answer entities has been developed to work with subgraphs. This includes visualization of the extracted subgraph and automatic generation of natural language text to describe it.",
+    "authors": [
+      "Mikhail Salnikov",
+      "Hai Le",
+      "Olga Tsymboi",
+      "Ivan Lazichny",
+      "Dmitrii Iarosh",
+      "Egor Cheremiskin",
+      "Andrey Savchenko",
+      "Dmitry Simakov",
+      "Alexander Panchenko"
+    ],
+    "year": 2026,
+    "published": "2026-10-18T11:12:42+00:00",
+    "updated": "2026-10-18T11:12:42+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2610.25185v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2306.08302v3",
+    "url": "http://arxiv.org/abs/2306.08302v3",
+    "title": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+    "abstract": "Large language models (LLMs), such as ChatGPT and GPT4, are making new waves in the field of natural language processing and artificial intelligence, due to their emergent ability and generalizability. However, LLMs are black-box models, which often fall short of capturing and accessing factual knowledge. In contrast, Knowledge Graphs (KGs), Wikipedia and Huapu for example, are structured knowledge models that explicitly store rich factual knowledge. KGs can enhance LLMs by providing external knowledge for inference and interpretability. Meanwhile, KGs are difficult to construct and evolving by nature, which challenges the existing methods in KGs to generate new facts and represent unseen knowledge. Therefore, it is complementary to unify LLMs and KGs together and simultaneously leverage their advantages. In this article, we present a forward-looking roadmap for the unification of LLMs and KGs. Our roadmap consists of three general frameworks, namely, 1) KG-enhanced LLMs, which incorporate KGs during the pre-training and inference phases of LLMs, or for the purpose of enhancing understanding of the knowledge learned by LLMs; 2) LLM-augmented KGs, that leverage LLMs for different KG tasks such as embedding, completion, construction, graph-to-text generation, and question answering; and 3) Synergized LLMs + KGs, in which LLMs and KGs play equal roles and work in a mutually beneficial way to enhance both LLMs and KGs for bidirectional reasoning driven by both data and knowledge. We review and summarize existing efforts within these three frameworks in our roadmap and pinpoint their future research directions.",
+    "authors": [
+      "Shirui Pan",
+      "Linhao Luo",
+      "Yufei Wang",
+      "Chen Chen",
+      "Jiapu Wang",
+      "Xindong Wu"
+    ],
+    "year": 2023,
+    "published": "2023-06-14T07:15:26+00:00",
+    "updated": "2024-01-25T00:48:34+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2306.08302v3",
+    "doi": "10.1109/TKDE.2024.3352100",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2512.09535v2",
+    "url": "http://arxiv.org/abs/2512.09535v2",
+    "title": "Latent-Autoregressive GP-VAE Language Model",
+    "abstract": "We investigate a fully Latent AutoRegressive scheme based on a Gaussian Process (GP) integrated into a Variational Autoencoder (VAE). In this setting, sequential dynamics are transferred from the observation space to a continuous latent space, while linguistic generation remains parallel through a non-autoregressive decoder. We present a complete methodological formulation, including a causal GP prior, a structured amortized posterior, and a training protocol based on a regularized ELBO. Empirical evaluation, conducted within a deliberately constrained proof-of-concept (POC) framework, shows that the model can be trained stably and that the sequential and parallel sampling variants exhibit consistent behavior. Overall, the results suggest that part of the temporal structure in a language model can be supported by the probabilistic geometry of the latent space rather than by explicit neural operations.",
+    "authors": [
+      "Yves Ruffenach"
+    ],
+    "year": 2025,
+    "published": "2025-12-10T11:18:44+00:00",
+    "updated": "2025-12-15T08:05:00+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2512.09535v2",
+    "doi": null,
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2208.11057v3",
+    "url": "http://arxiv.org/abs/2208.11057v3",
+    "title": "Prompting as Probing: Using Language Models for Knowledge Base Construction",
+    "abstract": "Language Models (LMs) have proven to be useful in various downstream applications, such as summarisation, translation, question answering and text classification. LMs are becoming increasingly important tools in Artificial Intelligence, because of the vast quantity of information they can store. In this work, we present ProP (Prompting as Probing), which utilizes GPT-3, a large Language Model originally proposed by OpenAI in 2020, to perform the task of Knowledge Base Construction (KBC). ProP implements a multi-step approach that combines a variety of prompting techniques to achieve this. Our results show that manual prompt curation is essential, that the LM must be encouraged to give answer sets of variable lengths, in particular including empty answer sets, that true/false questions are a useful device to increase precision on suggestions generated by the LM, that the size of the LM is a crucial factor, and that a dictionary of entity aliases improves the LM score. Our evaluation study indicates that these proposed techniques can substantially enhance the quality of the final predictions: ProP won track 2 of the LM-KBC competition, outperforming the baseline by 36.4 percentage points. Our implementation is available on https://github.com/HEmile/iswc-challenge.",
+    "authors": [
+      "Dimitrios Alivanistos",
+      "Selene B\u00e1ez Santamar\u00eda",
+      "Michael Cochez",
+      "Jan-Christoph Kalo",
+      "Emile van Krieken",
+      "Thiviyan Thanapalasingam"
+    ],
+    "year": 2022,
+    "published": "2022-08-23T16:03:50+00:00",
+    "updated": "2023-06-19T15:06:46+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2208.11057v3",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2504.19565v3",
+    "url": "http://arxiv.org/abs/2504.19565v3",
+    "title": "Knowledge-Driven Agentic Scientific Corpus Distillation Framework for Biomedical Large Language Models Training",
+    "abstract": "Corpus distillation for biomedical large language models (LLMs) seeks to address the pressing challenge of insufficient quantity and quality in open-source annotated scientific corpora, which remains a bottleneck for effective LLM training in biomedical research. This paper proposes a knowledge-driven, agentic framework for scientific corpus distillation, tailored explicitly for LLM training in the biomedical domain, addressing the challenge posed by the complex hierarchy of biomedical knowledge. Central to our approach is a collaborative multi-agent architecture, where specialized agents, each guided by the Medical Subject Headings (MeSH) hierarchy, work in concert to autonomously extract, synthesize, and self-evaluate high-quality textual data from vast scientific literature. This agentic framework collectively generates and refines domain-specific question-answer pairs, ensuring comprehensive coverage and consistency with biomedical ontologies while minimizing manual involvement. Extensive experimental results show that language models trained on our multi-agent distilled datasets achieve notable improvements in biomedical question-answering tasks, outperforming both strong life sciences LLM baselines and advanced proprietary models. Notably, our AI-Ready dataset enables Llama3-70B to surpass GPT-4 with MedPrompt and Med-PaLM-2, despite their larger scale. Detailed ablation studies and case analyses further validate the effectiveness and synergy of each agent within the framework, highlighting the potential of multi-agent collaboration in biomedical LLM training.",
+    "authors": [
+      "Meng Xiao",
+      "Xunxin Cai",
+      "Qingqing Long",
+      "Chengrui Wang",
+      "Yuanchun Zhou",
+      "Hengshu Zhu"
+    ],
+    "year": 2025,
+    "published": "2025-04-28T08:18:24+00:00",
+    "updated": "2025-12-18T08:07:40+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2504.19565v3",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "q-bio.QM"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "latent knowledge versus stated answer language model probes truthfulness",
+    "arxiv_id": "2503.21676v2",
+    "url": "http://arxiv.org/abs/2503.21676v2",
+    "title": "How do language models learn facts? Dynamics, curricula and hallucinations",
+    "abstract": "Large language models accumulate vast knowledge during pre-training, yet the dynamics governing this acquisition remain poorly understood. This work investigates the learning dynamics of language models on a synthetic factual recall task, uncovering three key findings: First, language models learn in three phases, exhibiting a performance plateau before acquiring precise factual knowledge. Mechanistically, this plateau coincides with the formation of attention-based circuits that support recall. Second, the training data distribution significantly impacts learning dynamics, as imbalanced distributions lead to shorter plateaus. Finally, hallucinations emerge simultaneously with knowledge, and integrating new knowledge into the model through fine-tuning is challenging, as it quickly corrupts its existing parametric memories. Our results emphasize the importance of data distribution in knowledge acquisition and suggest novel data scheduling strategies to accelerate neural network training.",
+    "authors": [
+      "Nicolas Zucchet",
+      "J\u00f6rg Bornschein",
+      "Stephanie Chan",
+      "Andrew Lampinen",
+      "Razvan Pascanu",
+      "Soham De"
+    ],
+    "year": 2025,
+    "published": "2025-03-27T16:43:45+00:00",
+    "updated": "2025-07-24T14:04:20+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2503.21676v2",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "0906.0910v1",
+    "url": "http://arxiv.org/abs/0906.0910v1",
+    "title": "On the Challenges of Collaborative Data Processing",
+    "abstract": "  The last 30 years have seen the creation of a variety of electronic collaboration tools for science and business. Some of the best-known collaboration tools support text editing (e.g., wikis). Wikipedia's success shows that large-scale collaboration can produce highly valuable content. Meanwhile much structured data is being collected and made publicly available. We have never had access to more powerful databases and statistical packages. Is large-scale collaborative data analysis now possible? Using a quantitative analysis of Web 2.0 data visualization sites, we find evidence that at least moderate open collaboration occurs. We then explore some of the limiting factors of collaboration over data.",
+    "authors": [
+      "Sylvie Noel",
+      "Daniel Lemire"
+    ],
+    "year": 2009,
+    "published": "2009-06-04T13:28:51+00:00",
+    "updated": "2009-06-04T13:28:51+00:00",
+    "pdf_url": "https://arxiv.org/pdf/0906.0910v1",
+    "doi": "10.4018/978-1-61520-797-8.ch004",
+    "categories": [
+      "cs.DB",
+      "cs.HC"
+    ],
+    "primary_category": "cs.DB"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2611.09903v1",
+    "url": "http://arxiv.org/abs/2611.09903v1",
+    "title": "Beyond One User and One Model: Rethinking LLMs as Mediators in Collaborative Sensemaking and Ideation",
+    "abstract": "As LLMs enter qualitative data workflows, they are predominantly designed for individual researchers rather than collaborative teams, which risks disrupting the collective negotiation essential to sensemaking, driving premature consensus, and potentially erasing marginalized voices. In this position paper, we argue that LLMs must be reconceived as active team mediators. Grounded in empirical studies of human-LLM collaborative analysis, we propose three design directions: quote-level traceability to preserve accountability of human and LLM contributions, controllable delegation boundaries to maintain researcher agency across workflow stages, and structured dissent mechanisms to surface interpretive conflicts that teams might otherwise suppress. We ground these directions in accessibility research as a domain where methodological rigor and representational equity are obligatory.",
+    "authors": [
+      "Pengqi Wang",
+      "Emily Kuang"
+    ],
+    "year": 2026,
+    "published": "2026-08-20T13:37:07+00:00",
+    "updated": "2026-08-20T13:37:07+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.09903v1",
+    "doi": null,
+    "categories": [
+      "cs.HC"
+    ],
+    "primary_category": "cs.HC"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2110.10780v3",
+    "url": "http://arxiv.org/abs/2110.10780v3",
+    "title": "An Open Natural Language Processing Development Framework for EHR-based Clinical Research: A case demonstration using the National COVID Cohort Collaborative (N3C)",
+    "abstract": "While we pay attention to the latest advances in clinical natural language processing (NLP), we can notice some resistance in the clinical and translational research community to adopt NLP models due to limited transparency, interpretability, and usability. In this study, we proposed an open natural language processing development framework. We evaluated it through the implementation of NLP algorithms for the National COVID Cohort Collaborative (N3C). Based on the interests in information extraction from COVID-19 related clinical notes, our work includes 1) an open data annotation process using COVID-19 signs and symptoms as the use case, 2) a community-driven ruleset composing platform, and 3) a synthetic text data generation workflow to generate texts for information extraction tasks without involving human subjects. The corpora were derived from texts from three different institutions (Mayo Clinic, University of Kentucky, University of Minnesota). The gold standard annotations were tested with a single institution's (Mayo) ruleset. This resulted in performances of 0.876, 0.706, and 0.694 in F-scores for Mayo, Minnesota, and Kentucky test datasets, respectively. The study as a consortium effort of the N3C NLP subgroup demonstrates the feasibility of creating a federated NLP algorithm development and benchmarking platform to enhance multi-institution clinical NLP study and adoption. Although we use COVID-19 as a use case in this effort, our framework is general enough to be applied to other domains of interest in clinical NLP.",
+    "authors": [
+      "Sijia Liu",
+      "Andrew Wen",
+      "Liwei Wang",
+      "Huan He",
+      "Sunyang Fu",
+      "Robert Miller",
+      "Andrew Williams",
+      "Daniel Harris",
+      "Ramakanth Kavuluru",
+      "Mei Liu",
+      "Noor Abu-el-rub",
+      "Dalton Schutte",
+      "Rui Zhang",
+      "Masoud Rouhizadeh",
+      "John D. Osborne",
+      "Yongqun He",
+      "Umit Topaloglu",
+      "Stephanie S Hong",
+      "Joel H Saltz",
+      "Thomas Schaffter",
+      "Emily Pfaff",
+      "Christopher G. Chute",
+      "Tim Duong",
+      "Melissa A. Haendel",
+      "Rafael Fuentes",
+      "Peter Szolovits",
+      "Hua Xu",
+      "Hongfang Liu",
+      "National COVID Cohort Collaborative",
+      "Natural Language Processing",
+      " Subgroup",
+      "National COVID Cohort Collaborative"
+    ],
+    "year": 2021,
+    "published": "2021-10-20T21:09:41+00:00",
+    "updated": "2022-03-21T19:54:10+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2110.10780v3",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2505.06284v1",
+    "url": "http://arxiv.org/abs/2505.06284v1",
+    "title": "DMRL: Data- and Model-aware Reward Learning for Data Extraction",
+    "abstract": "Large language models (LLMs) are inherently vulnerable to unintended privacy breaches. Consequently, systematic red-teaming research is essential for developing robust defense mechanisms. However, current data extraction methods suffer from several limitations: (1) rely on dataset duplicates (addressable via deduplication), (2) depend on prompt engineering (now countered by detection and defense), and (3) rely on random-search adversarial generation. To address these challenges, we propose DMRL, a Data- and Model-aware Reward Learning approach for data extraction. This technique leverages inverse reinforcement learning to extract sensitive data from LLMs. Our method consists of two main components: (1) constructing an introspective reasoning dataset that captures leakage mindsets to guide model behavior, and (2) training reward models with Group Relative Policy Optimization (GRPO), dynamically tuning optimization based on task difficulty at both the data and model levels. Comprehensive experiments across various LLMs demonstrate that DMRL outperforms all baseline methods in data extraction performance.",
+    "authors": [
+      "Zhiqiang Wang",
+      "Ruoxi Cheng"
+    ],
+    "year": 2025,
+    "published": "2025-05-07T07:21:37+00:00",
+    "updated": "2025-05-07T07:21:37+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2505.06284v1",
+    "doi": null,
+    "categories": [
+      "cs.LG",
+      "cs.CR"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2606.06673v1",
+    "url": "http://arxiv.org/abs/2606.06673v1",
+    "title": "Uncertainty-Aware LLM-Guided Policy Shaping for Sparse-Reward Reinforcement Learning",
+    "abstract": "Sparse rewards and heterogeneous task sequences remain persistent challenges in Reinforcement Learning (RL), often resulting in slow convergence, weak generalization, and inefficient exploration. We propose Uncertainty-Aware LLM-Guided Policy Shaping (ULPS), a novel framework that integrates a calibrated Large Language Model (LLM) into the RL training loop to provide structured, uncertainty-modulated behavioral guidance. ULPS employs an A*-based oracle to synthesize optimal symbolic trajectories, which are used to fine-tune a BERT-based language model. During training, this model supplies action suggestions whose influence is conditioned on epistemic uncertainty estimated via Monte Carlo (MC) dropout. An entropy-based blending mechanism adaptively balances LLM guidance and the learned policy (via Proximal Policy Optimization, PPO), allowing the agent to prioritize reliable priors while preserving adaptability. We evaluate ULPS on the MiniGridUnlockPickup benchmark and observe consistent improvements in success rate, reward efficiency, and sample complexity over unguided, uncalibrated, and standard RL baselines. ULPS achieves more than 9% improvement in execution accuracy after fine-tuning, requires fewer environment interactions, and yields higher reward AUC. Our results demonstrate that integrating symbolic A* trajectories, pretrained language priors, and uncertainty-aware control offers a principled and effective approach to multi-task reinforcement learning in sparse-reward domains, with potential extensibility to partially observable and multi-agent settings.",
+    "authors": [
+      "Ujjwal Bhatta",
+      "Utsabi Dangol",
+      "Sumaly Bajracharya",
+      "Rodrigue Rizk",
+      "KC Santosh"
+    ],
+    "year": 2026,
+    "published": "2026-06-04T19:46:45+00:00",
+    "updated": "2026-06-04T19:46:45+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2606.06673v1",
+    "doi": "10.1109/CAI68641.2026.11536354",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2503.13519v1",
+    "url": "http://arxiv.org/abs/2503.13519v1",
+    "title": "Counting of lattices containing up to five comparable reducible elements and having nullity up to three",
+    "abstract": "In 2020 Bhavale and Waphare introduced the concept of a nullity of a poset as nullity of its cover graph. In 2003 Pawar and Waphare counted all non-isomorphic lattices on n elements and n edges, which are precisely lattices of nullity one. In 2002 Thakare et al. counted all non-isomorphic lattices on n elements containing two reducible elements. In the same paper, Thakare et al. counted lattices on n elements containing up to n+1 edges, which are precisely lattices of nullity up to two. In 2024 Bhavale and Aware counted all non-isomorphic lattices on n elements, containing up to three reducible elements. Recently, Aware and Bhavale counted all non-isomorphic lattices on n elements, containing four comparable reducible elements, and having nullity three. In this paper, we count up to isomorphism the class of all lattices on n elements containing five comparable reducible elements, and having nullity three.",
+    "authors": [
+      "B. P. Aware",
+      "A. N. Bhavale"
+    ],
+    "year": 2025,
+    "published": "2025-03-14T18:31:08+00:00",
+    "updated": "2025-03-14T18:31:08+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2503.13519v1",
+    "doi": null,
+    "categories": [
+      "math.CO"
+    ],
+    "primary_category": "math.CO"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2606.05868v1",
+    "url": "http://arxiv.org/abs/2606.05868v1",
+    "title": "YouZhi: Towards High-Concurrency Financial LLMs via Adaptive GQA-to-MLA Transition",
+    "abstract": "Large language models (LLMs) drive significant financial innovations, yet their high-concurrency deployment is severely bottlenecked by KV cache memory overhead, which inflates infrastructure costs and throttles scalability. To address this, we propose YouZhi-LLM, a highly efficient financial LLM empowered by a comprehensive structural transition and training pipeline natively built on the Huawei Ascend ecosystem. At its algorithmic core, YouZhi-LLM features a layer-adaptive GQA-to-MLA transition framework that dynamically assigns per-layer FreqFold sizes, maximizing KV-cache compression while minimizing perplexity degradation. To recover representation capacity and inject domain expertise, the Ascend-based training pipeline seamlessly integrates generalized knowledge distillation with financial-specific supervised fine-tuning. Evaluations demonstrate the superiority of this systematic approach, with the adaptive transition reducing perplexity degradation by up to 35% over uniform baselines. Crucially, when evaluated on Ascend NPUs via vLLM-Ascend, the massive KV-cache reduction translates directly into deployment efficiency. Compared to their respective base models, YouZhi-7B yields a 12.3% improvement in average financial benchmark score alongside a 2.69$\\times$ increase in maximum concurrency; similarly, YouZhi-14B achieves a 7.0% accuracy gain and a 2.43$\\times$ concurrency boost, establishing a new paradigm for cost-effective, high-throughput financial inference.",
+    "authors": [
+      " PSBC LLM Team",
+      " Huawei LLM Team",
+      "Ruihan Long",
+      "Junjie Wu",
+      "Tianan Zhang",
+      "Duo Zhang",
+      "Yaozong Wu",
+      "Jinbin Fu",
+      "Chang Liu",
+      "Zhentao Tang",
+      "Wenshuang Yang",
+      "Xin Wang",
+      "Zhihao Song",
+      "Ning Huang",
+      "Wenjing Xu",
+      "Shuai Zong",
+      "Shupei Sun",
+      "Sen Wang",
+      "Jing Hu",
+      "Bin Wang",
+      "Xinyu Wang",
+      "Junkui Ju",
+      "Zequn Ding",
+      "Jie Ran",
+      "Man Luo",
+      "Shixiong Kai",
+      "Linkai Hou",
+      "Kaichao Liang",
+      "Hu Zhao",
+      "Yang Zhao",
+      "Shucheng Lin",
+      "Wei Yu",
+      "Chenghan Jiang",
+      "Jingjing Ding",
+      "Jiahui Zhang",
+      "Tian Jin",
+      "Yuhang Zhang",
+      "Dong Guo",
+      "Wei Sun",
+      "Jun Xie",
+      "Jianwei Li",
+      "Lei Cao",
+      "Pei Li",
+      "Jiabin Li",
+      "Jia Yuan",
+      "Rui Yuan",
+      "Jing Zhu",
+      "Mingxuan Yuan",
+      "Zhangcheng Lv",
+      "Xin Jiang",
+      "Xiuhong Fei",
+      "Xiaozhe Ren",
+      "Yulong Li",
+      "Zhipeng Zhang",
+      "Hang Wang",
+      "Zhaohui Xu",
+      "Rui Zhao",
+      "Yibo He",
+      "Xinzhuang Niu"
+    ],
+    "year": 2026,
+    "published": "2026-06-04T08:44:37+00:00",
+    "updated": "2026-06-04T08:44:37+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2606.05868v1",
+    "doi": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2412.03627v2",
+    "url": "http://arxiv.org/abs/2412.03627v2",
+    "title": "Counting of lattices containing up to four comparable reducible elements and having nullity up to three",
+    "abstract": "In 2020 Bhavale and Waphare introduced the concept of a nullity of a poset as nullity of its cover graph. According to Bhavale and Waphare, if a dismantlable lattice of nullity k contains r reducible elements then 2 $\\leq$ r $\\leq$ 2k. In 2003 Pawar and Waphare counted all non-isomorphic lattices with equal number of elements and edges, which are precisely the lattices of nullity one. Recently, Bhavale and Aware counted all non-isomorphic lattices on n elements having nullity up to two. Bhavale and Aware also counted all non-isomorphic lattices on n elements, containing up to three reducible elements, having nullity k $\\geq$ 2. In this paper, we count up to isomorphism the class of all lattices on n elements containing four comparable reducible elements, and having nullity three.",
+    "authors": [
+      "B. P. Aware",
+      "A. N. Bhavale"
+    ],
+    "year": 2024,
+    "published": "2024-12-04T16:52:56+00:00",
+    "updated": "2025-03-15T18:24:26+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2412.03627v2",
+    "doi": null,
+    "categories": [
+      "math.CO"
+    ],
+    "primary_category": "math.CO"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2611.07588v1",
+    "url": "http://arxiv.org/abs/2611.07588v1",
+    "title": "What Gets Hacked in a Collaborative Reward for LLM Recommenders: The Part That Does Not Depend on the User",
+    "abstract": "Collaborative-filtering (CF) scores provide graded, personalized rewards for training large language model (LLM) recommenders through reinforcement learning. However, these rewards can cause exposure collapse: even though the CF model itself produces diverse top recommendations across users, an LLM optimized with its rewards concentrates on fewer items. We decompose each score into an item-mean component, the item's average CF score across user histories, and a residual component, the current user's score deviation from the average. Through controlled interventions, we identify the item-mean component as a contributor to exposure collapse. Accordingly, we propose two reward corrections: per-item centering removes each item's estimated mean score, while per-item standardization further rescales the residual using its estimated standard deviation. Experiments on two datasets with two identifier schemes show that both corrections substantially improve catalog coverage and exposure evenness. Compared with training on the uncorrected CF reward, our corrections increase the number of distinct items ranked first across users by up to $9.8\\times$, while maintaining comparable ranking accuracy. Code is available at https://anonymous.4open.science/r/LLM4Rec-CF-Bias-27EF/.",
+    "authors": [
+      "Zhuangsheng Li",
+      "Liang Dong",
+      "Yu Wu",
+      "Dailin Li",
+      "Yu Xia",
+      "Yunhan C. Zhang",
+      "Rui Cai",
+      "Yi Wu",
+      "Julian McAuley"
+    ],
+    "year": 2026,
+    "published": "2026-11-05T07:39:28+00:00",
+    "updated": "2026-11-05T07:39:28+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2611.07588v1",
+    "doi": null,
+    "categories": [
+      "cs.IR"
+    ],
+    "primary_category": "cs.IR"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "multiturn aware reward collaborative LLM user simulation",
+    "arxiv_id": "2005.07942v2",
+    "url": "http://arxiv.org/abs/2005.07942v2",
+    "title": "User Preference Learning-Aided Collaborative Edge Caching for Small Cell Networks",
+    "abstract": "While next-generation wireless communication networks intend leveraging edge caching for enhanced spectral efficiency, quality of service, end-to-end latency, content sharing cost, etc., several aspects of it are yet to be addressed to make it a reality. One of the fundamental mysteries in a cache-enabled network is predicting what content to cache and where to cache so that high caching content availability is accomplished. For simplicity, most of the legacy systems utilize a static estimation - based on Zipf distribution, which, in reality, may not be adequate to capture the dynamic behaviors of the contents popularities. Forecasting user's preferences can proactively allocate caching resources and cache the needed contents, which is especially important in a dynamic environment with real-time service needs. Motivated by this, we propose a long short-term memory (LSTM) based sequential model that is capable of capturing the temporal dynamics of the users' preferences for the available contents in the content library. Besides, for a more efficient edge caching solution, different nodes in proximity can collaborate to help each other. Based on the forecast, a non-convex optimization problem is formulated to minimize content sharing costs among these nodes. Moreover, a greedy algorithm is used to achieve a sub-optimal solution. By using mathematical analysis and simulation results, we validate that the proposed algorithm performs better than other existing schemes.",
+    "authors": [
+      "Md Ferdous Pervej",
+      "Le Thanh Tan",
+      "Rose Qingyang Hu"
+    ],
+    "year": 2020,
+    "published": "2020-05-16T10:40:11+00:00",
+    "updated": "2020-09-16T01:47:24+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2005.07942v2",
+    "doi": null,
+    "categories": [
+      "cs.NI",
+      "eess.SY"
+    ],
+    "primary_category": "cs.NI"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2610.00223v1",
+    "url": "http://arxiv.org/abs/2610.00223v1",
+    "title": "A Holistic Assessment of the Carbon Footprint of Noor, a Very Large Arabic Language Model",
+    "abstract": "As ever larger language models grow more ubiquitous, it is crucial to consider their environmental impact. Characterised by extreme size and resource use, recent generations of models have been criticised for their voracious appetite for compute, and thus significant carbon footprint. Although reporting of carbon impact has grown more common in machine learning papers, this reporting is usually limited to compute resources used strictly for training. In this work, we propose a holistic assessment of the footprint of an extreme-scale language model, Noor. Noor is an ongoing project aiming to develop the largest multi-task Arabic language models -- with up to 13B parameters -- leveraging zero-shot generalisation to enable a wide range of downstream tasks via natural language instructions. We assess the total carbon bill of the entire project: starting with data collection and storage costs, including research and development budgets, pretraining costs, future serving estimates, and other exogenous costs necessary for this international cooperation. Notably, we find that inference costs and exogenous factors can have a significant impact on total budget. Finally, we discuss pathways to reduce the carbon footprint of extreme-scale models.",
+    "authors": [
+      "Imad Lakim",
+      "Ebtesam Almazrouei",
+      "Ibrahim Abu Alhaol",
+      "Merouane Debbah",
+      "Julien Launay"
+    ],
+    "year": 2026,
+    "published": "2026-09-22T11:25:39+00:00",
+    "updated": "2026-09-22T11:25:39+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2610.00223v1",
+    "doi": "10.18653/v1/2022.bigscience-1.8",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2501.05032v2",
+    "url": "http://arxiv.org/abs/2501.05032v2",
+    "title": "Enhancing Human-Like Responses in Large Language Models",
+    "abstract": "This paper explores the advancements in making large language models (LLMs) more human-like. We focus on techniques that enhance natural language understanding, conversational coherence, and emotional intelligence in AI systems. The study evaluates various approaches, including fine-tuning with diverse datasets, incorporating psychological principles, and designing models that better mimic human reasoning patterns. Our findings demonstrate that these enhancements not only improve user interactions but also open new possibilities for AI applications across different domains. Future work will address the ethical implications and potential biases introduced by these human-like attributes.",
+    "authors": [
+      "Ethem Ya\u011f\u0131z \u00c7al\u0131k",
+      "Talha R\u00fczgar Akku\u015f"
+    ],
+    "year": 2025,
+    "published": "2025-01-09T07:44:06+00:00",
+    "updated": "2026-02-01T13:32:03+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2501.05032v2",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2403.09676v1",
+    "url": "http://arxiv.org/abs/2403.09676v1",
+    "title": "Unmasking the Shadows of AI: Investigating Deceptive Capabilities in Large Language Models",
+    "abstract": "This research critically navigates the intricate landscape of AI deception, concentrating on deceptive behaviours of Large Language Models (LLMs). My objective is to elucidate this issue, examine the discourse surrounding it, and subsequently delve into its categorization and ramifications. The essay initiates with an evaluation of the AI Safety Summit 2023 (ASS) and introduction of LLMs, emphasising multidimensional biases that underlie their deceptive behaviours.The literature review covers four types of deception categorised: Strategic deception, Imitation, Sycophancy, and Unfaithful Reasoning, along with the social implications and risks they entail. Lastly, I take an evaluative stance on various aspects related to navigating the persistent challenges of the deceptive AI. This encompasses considerations of international collaborative governance, the reconfigured engagement of individuals with AI, proposal of practical adjustments, and specific elements of digital education.",
+    "authors": [
+      "Linge Guo"
+    ],
+    "year": 2024,
+    "published": "2024-02-07T00:21:46+00:00",
+    "updated": "2024-02-07T00:21:46+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2403.09676v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2405.11357v3",
+    "url": "http://arxiv.org/abs/2405.11357v3",
+    "title": "Large Language Models Lack Understanding of Character Composition of Words",
+    "abstract": "Large language models (LLMs) have demonstrated remarkable performances on a wide range of natural language tasks. Yet, LLMs' successes have been largely restricted to tasks concerning words, sentences, or documents, and it remains questionable how much they understand the minimal units of text, namely characters. In this paper, we examine contemporary LLMs regarding their ability to understand character composition of words, and show that most of them fail to reliably carry out even the simple tasks that can be handled by humans with perfection. We analyze their behaviors with comparison to token level performances, and discuss the potential directions for future research.",
+    "authors": [
+      "Andrew Shin",
+      "Kunitake Kaneko"
+    ],
+    "year": 2024,
+    "published": "2024-05-18T18:08:58+00:00",
+    "updated": "2024-07-23T14:39:06+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2405.11357v3",
+    "doi": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2402.14679v2",
+    "url": "http://arxiv.org/abs/2402.14679v2",
+    "title": "Is Self-knowledge and Action Consistent or Not: Investigating Large Language Model's Personality",
+    "abstract": "In this study, we delve into the validity of conventional personality questionnaires in capturing the human-like personality traits of Large Language Models (LLMs). Our objective is to assess the congruence between the personality traits LLMs claim to possess and their demonstrated tendencies in real-world scenarios. By conducting an extensive examination of LLM outputs against observed human response patterns, we aim to understand the disjunction between self-knowledge and action in LLMs.",
+    "authors": [
+      "Yiming Ai",
+      "Zhiwei He",
+      "Ziyin Zhang",
+      "Wenhong Zhu",
+      "Hongkun Hao",
+      "Kai Yu",
+      "Lingjun Chen",
+      "Rui Wang"
+    ],
+    "year": 2024,
+    "published": "2024-02-22T16:32:08+00:00",
+    "updated": "2024-12-10T11:26:52+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2402.14679v2",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.CY"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2309.02144v1",
+    "url": "http://arxiv.org/abs/2309.02144v1",
+    "title": "Making Large Language Models Better Reasoners with Alignment",
+    "abstract": "Reasoning is a cognitive process of using evidence to reach a sound conclusion. The reasoning capability is essential for large language models (LLMs) to serve as the brain of the artificial general intelligence agent. Recent studies reveal that fine-tuning LLMs on data with the chain of thought (COT) reasoning process can significantly enhance their reasoning capabilities. However, we find that the fine-tuned LLMs suffer from an \\textit{Assessment Misalignment} problem, i.e., they frequently assign higher scores to subpar COTs, leading to potential limitations in their reasoning abilities. To address this problem, we introduce an \\textit{Alignment Fine-Tuning (AFT)} paradigm, which involves three steps: 1) fine-tuning LLMs with COT training data; 2) generating multiple COT responses for each question, and categorizing them into positive and negative ones based on whether they achieve the correct answer; 3) calibrating the scores of positive and negative responses given by LLMs with a novel constraint alignment loss. Specifically, the constraint alignment loss has two objectives: a) Alignment, which guarantees that positive scores surpass negative scores to encourage answers with high-quality COTs; b) Constraint, which keeps the negative scores confined to a reasonable range to prevent the model degradation. Beyond just the binary positive and negative feedback, the constraint alignment loss can be seamlessly adapted to the ranking situations when ranking feedback is accessible. Furthermore, we also delve deeply into recent ranking-based alignment methods, such as DPO, RRHF, and PRO, and discover that the constraint, which has been overlooked by these approaches, is also crucial for their performance. Extensive experiments on four reasoning benchmarks with both binary and ranking feedback demonstrate the effectiveness of AFT.",
+    "authors": [
+      "Peiyi Wang",
+      "Lei Li",
+      "Liang Chen",
+      "Feifan Song",
+      "Binghuai Lin",
+      "Yunbo Cao",
+      "Tianyu Liu",
+      "Zhifang Sui"
+    ],
+    "year": 2023,
+    "published": "2023-09-05T11:32:48+00:00",
+    "updated": "2023-09-05T11:32:48+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2309.02144v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2407.08029v1",
+    "url": "http://arxiv.org/abs/2407.08029v1",
+    "title": "A Critical Review of Causal Reasoning Benchmarks for Large Language Models",
+    "abstract": "Numerous benchmarks aim to evaluate the capabilities of Large Language Models (LLMs) for causal inference and reasoning. However, many of them can likely be solved through the retrieval of domain knowledge, questioning whether they achieve their purpose. In this review, we present a comprehensive overview of LLM benchmarks for causality. We highlight how recent benchmarks move towards a more thorough definition of causal reasoning by incorporating interventional or counterfactual reasoning. We derive a set of criteria that a useful benchmark or set of benchmarks should aim to satisfy. We hope this work will pave the way towards a general framework for the assessment of causal understanding in LLMs and the design of novel benchmarks.",
+    "authors": [
+      "Linying Yang",
+      "Vik Shirvaikar",
+      "Oscar Clivio",
+      "Fabian Falck"
+    ],
+    "year": 2024,
+    "published": "2024-07-10T20:11:51+00:00",
+    "updated": "2024-07-10T20:11:51+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2407.08029v1",
+    "doi": null,
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2306.13549v4",
+    "url": "http://arxiv.org/abs/2306.13549v4",
+    "title": "A Survey on Multimodal Large Language Models",
+    "abstract": "Recently, Multimodal Large Language Model (MLLM) represented by GPT-4V has been a new rising research hotspot, which uses powerful Large Language Models (LLMs) as a brain to perform multimodal tasks. The surprising emergent capabilities of MLLM, such as writing stories based on images and OCR-free math reasoning, are rare in traditional multimodal methods, suggesting a potential path to artificial general intelligence. To this end, both academia and industry have endeavored to develop MLLMs that can compete with or even better than GPT-4V, pushing the limit of research at a surprising speed. In this paper, we aim to trace and summarize the recent progress of MLLMs. First of all, we present the basic formulation of MLLM and delineate its related concepts, including architecture, training strategy and data, as well as evaluation. Then, we introduce research topics about how MLLMs can be extended to support more granularity, modalities, languages, and scenarios. We continue with multimodal hallucination and extended techniques, including Multimodal ICL (M-ICL), Multimodal CoT (M-CoT), and LLM-Aided Visual Reasoning (LAVR). To conclude the paper, we discuss existing challenges and point out promising research directions. In light of the fact that the era of MLLM has only just begun, we will keep updating this survey and hope it can inspire more research. An associated GitHub link collecting the latest papers is available at https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models.",
+    "authors": [
+      "Shukang Yin",
+      "Chaoyou Fu",
+      "Sirui Zhao",
+      "Ke Li",
+      "Xing Sun",
+      "Tong Xu",
+      "Enhong Chen"
+    ],
+    "year": 2023,
+    "published": "2023-06-23T15:21:52+00:00",
+    "updated": "2024-11-29T15:51:23+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2306.13549v4",
+    "doi": "10.1093/nsr/nwae403",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CV"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2407.01505v1",
+    "url": "http://arxiv.org/abs/2407.01505v1",
+    "title": "Self-Cognition in Large Language Models: An Exploratory Study",
+    "abstract": "While Large Language Models (LLMs) have achieved remarkable success across various applications, they also raise concerns regarding self-cognition. In this paper, we perform a pioneering study to explore self-cognition in LLMs. Specifically, we first construct a pool of self-cognition instruction prompts to evaluate where an LLM exhibits self-cognition and four well-designed principles to quantify LLMs' self-cognition. Our study reveals that 4 of the 48 models on Chatbot Arena--specifically Command R, Claude3-Opus, Llama-3-70b-Instruct, and Reka-core--demonstrate some level of detectable self-cognition. We observe a positive correlation between model size, training data quality, and self-cognition level. Additionally, we also explore the utility and trustworthiness of LLM in the self-cognition state, revealing that the self-cognition state enhances some specific tasks such as creative writing and exaggeration. We believe that our work can serve as an inspiration for further research to study the self-cognition in LLMs.",
+    "authors": [
+      "Dongping Chen",
+      "Jiawen Shi",
+      "Yao Wan",
+      "Pan Zhou",
+      "Neil Zhenqiang Gong",
+      "Lichao Sun"
+    ],
+    "year": 2024,
+    "published": "2024-07-01T17:52:05+00:00",
+    "updated": "2024-07-01T17:52:05+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2407.01505v1",
+    "doi": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL"
+  },
+  {
+    "source": "arxiv",
+    "search_query": "persuasion capabilities large language models",
+    "arxiv_id": "2404.16891v1",
+    "url": "http://arxiv.org/abs/2404.16891v1",
+    "title": "Attacks on Third-Party APIs of Large Language Models",
+    "abstract": "Large language model (LLM) services have recently begun offering a plugin ecosystem to interact with third-party API services. This innovation enhances the capabilities of LLMs, but it also introduces risks, as these plugins developed by various third parties cannot be easily trusted. This paper proposes a new attacking framework to examine security and safety vulnerabilities within LLM platforms that incorporate third-party services. Applying our framework specifically to widely used LLMs, we identify real-world malicious attacks across various domains on third-party APIs that can imperceptibly modify LLM outputs. The paper discusses the unique challenges posed by third-party API integration and offers strategic possibilities to improve the security and safety of LLM ecosystems moving forward. Our code is released at https://github.com/vk0812/Third-Party-Attacks-on-LLMs.",
+    "authors": [
+      "Wanru Zhao",
+      "Vidit Khazanchi",
+      "Haodi Xing",
+      "Xuanli He",
+      "Qiongkai Xu",
+      "Nicholas Donald Lane"
+    ],
+    "year": 2024,
+    "published": "2024-04-24T19:27:02+00:00",
+    "updated": "2024-04-24T19:27:02+00:00",
+    "pdf_url": "https://arxiv.org/pdf/2404.16891v1",
+    "doi": null,
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL",
+      "cs.CY"
+    ],
+    "primary_category": "cs.CR"
+  }
+]

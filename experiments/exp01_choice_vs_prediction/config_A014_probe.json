@@ -1,0 +1,5 @@
+{
+  "run_id": "A014",
+  "note": "Linear probes (probe.py) on the hidden states of the first OLMo-2 7B runs: A004 base, A002 SFT, A005 DPO, A003 Instruct.",
+  "probe_runs": ["A004", "A002", "A005", "A003"]
+}

@@ -1,0 +1,5 @@
+{"completed": "2026-11-20", "proposal": "research_proposal.md (CLAUDE.md downstream-action framing)",
+ "stage1": {"queries": 12, "sources": ["arxiv", "semantic_scholar", "lesswrong"], "google_scholar": "blocked"},
+ "stage2": {"queries": 15, "limit_per_source": 30},
+ "merged_unique": 556, "selected": 35, "ready_markdown": 32, "summarized": 39, "v2_extra": ["ELEPHANT", "2611.10045", "2406.10162", "2507.21919", "2605.05403", "2402.06627", "lw GPT-4o postmortem"],
+ "earlier_run_archived": ["research_proposal_v0_reaction_gaming.md", "raw_results_v0/", "search_terms_v0.json", "deduplicated_v0.json", "deduplicated_filtered_v0.json"]}

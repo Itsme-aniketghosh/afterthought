@@ -1,0 +1,1252 @@
+[
+  {
+    "paperId": "7d2cffd8127884cfb53cf8bf4c7bf0288e1d6b74",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2604-03058",
+      "ArXiv": "2604.03058",
+      "DOI": "10.48550/arXiv.2604.03058",
+      "CorpusId": 287121833
+    },
+    "url": "https://www.semanticscholar.org/paper/7d2cffd8127884cfb53cf8bf4c7bf0288e1d6b74",
+    "title": "Verbalizing LLMs' assumptions to explain and control sycophancy",
+    "year": 2026,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2604.03058, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2325921319",
+        "name": "Myra Cheng"
+      },
+      {
+        "authorId": "119788154",
+        "name": "Isabelle Sieh"
+      },
+      {
+        "authorId": "2314297781",
+        "name": "Humishka Zope"
+      },
+      {
+        "authorId": "2346152031",
+        "name": "Sunny Yu"
+      },
+      {
+        "authorId": "2345187487",
+        "name": "Lujain Ibrahim"
+      },
+      {
+        "authorId": "1575802390",
+        "name": "Aryaman Arora"
+      },
+      {
+        "authorId": "2357772776",
+        "name": "Jared Moore"
+      },
+      {
+        "authorId": "144799222",
+        "name": "Desmond C. Ong"
+      },
+      {
+        "authorId": "1746807",
+        "name": "Dan Jurafsky"
+      },
+      {
+        "authorId": "2320185797",
+        "name": "Di-Yi Yang"
+      }
+    ],
+    "abstract": "LLMs can be socially sycophantic, affirming users when they ask questions like\"am I in the wrong?\"rather than providing genuine assessment. We hypothesize that this behavior arises from LLMs'incorrect assumptions about the user, like underestimating how often users are seeking information over reassurance. We present Verbalized Assumptions, a framework for eliciting these assumptions from LLMs. Verbalized Assumptions provide insight into LLM sycophancy, delusion, and other safety issues: in social sycophancy datasets,\"seeking validation\"is the most frequent bigram in LLMs'assumptions. We provide evidence for a causal link between assumptions and sycophantic model behavior: we train linear probes on internal representations associated with Verbalized Assumptions and then use these probes for interpretable, fine-grained steering of social sycophancy. Finally, we identify a human-AI expectation gap that explains why LLMs default to sycophantic assumptions. On identical queries, people expect more objective and informative responses from AI than from other humans, but LLMs trained on human-human conversation do not account for this difference in expectations. Our work contributes a new understanding of assumptions as a mechanism for analyzing and controlling sycophancy.",
+    "source": "semantic_scholar",
+    "search_query": "verbalizing LLM assumptions about the user sycophancy probes",
+    "doi": "10.48550/arXiv.2604.03058",
+    "arxiv_id": "2604.03058"
+  },
+  {
+    "paperId": "71215b1da630dc25040fb0e73ebde99e13da321e",
+    "externalIds": {
+      "DBLP": "conf/chi/ChengYIYJ26",
+      "DOI": "10.1145/3772363.3798611",
+      "CorpusId": 287441628
+    },
+    "url": "https://www.semanticscholar.org/paper/71215b1da630dc25040fb0e73ebde99e13da321e",
+    "title": "Verbalizing LLMs' Assumptions About the User to Calibrate Expectations and Reduce Sycophancy",
+    "year": 2026,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.1145/3772363.3798611",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3772363.3798611?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3772363.3798611, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2368722528",
+        "name": "Myra Cheng"
+      },
+      {
+        "authorId": "2346152031",
+        "name": "Sunny Yu"
+      },
+      {
+        "authorId": "2345187487",
+        "name": "Lujain Ibrahim"
+      },
+      {
+        "authorId": "2320185797",
+        "name": "Di-Yi Yang"
+      },
+      {
+        "authorId": "1746807",
+        "name": "Dan Jurafsky"
+      }
+    ],
+    "abstract": "Conversation often requires inferring the speaker\u2019s underlying goal rather than taking statements at face value. For instance, asking \u201cdoes my outfit look OK?\u201d may seek reassurance, not objective assessment. When people interact with large language models (LLMs), LLM outputs similarly reflect inferences about users\u2019 intentions, though these inferences are currently opaque. We introduce Verbalized Assumptions, a framework for revealing an LLM\u2019s implicit assumptions. We demonstrate this approach\u2019s utility in three case studies on advice-seeking settings, where verbalized assumptions help understand and address LLM sycophancy, i.e., LLMs excessively affirming and validating users. First, we empirically show a mismatch of expectations: on queries that are typically validation-seeking in human conversational contexts, people expect LLMs, by contrast, to provide objective information, yet LLMs assume that users are seeking validation. Second, we link sycophancy to LLMs overwhelmingly assuming that users are validation-seeking. Finally, we demonstrate that verbalized assumptions enable probe-based steering to reduce sycophancy.",
+    "source": "semantic_scholar",
+    "search_query": "verbalizing LLM assumptions about the user sycophancy probes",
+    "doi": "10.1145/3772363.3798611",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "36c1ec13bd05c61bb562e1bb4ff6fcc74d20102b",
+    "externalIds": {
+      "ArXiv": "2410.13788",
+      "DBLP": "conf/iclr/ZhangKC25",
+      "DOI": "10.48550/arXiv.2410.13788",
+      "CorpusId": 273403502
+    },
+    "url": "https://www.semanticscholar.org/paper/36c1ec13bd05c61bb562e1bb4ff6fcc74d20102b",
+    "title": "Modeling Future Conversation Turns to Teach LLMs to Ask Clarifying Questions",
+    "year": 2024,
+    "citationCount": 117,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.13788, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2129403254",
+        "name": "Michael J.Q. Zhang"
+      },
+      {
+        "authorId": "2326295494",
+        "name": "W. B. Knox"
+      },
+      {
+        "authorId": "2266842057",
+        "name": "Eunsol Choi"
+      }
+    ],
+    "abstract": "Large language models (LLMs) must often respond to highly ambiguous user requests. In such cases, the LLM's best response may be to ask a clarifying question to elicit more information. Existing LLMs often respond by presupposing a single interpretation of such ambiguous requests, frustrating users who intended a different interpretation. We speculate this is caused by current preference data labeling practice, where LLM responses are evaluated only on their prior contexts. To address this, we assign preference labels by simulating their expected outcomes in future turns. This allows LLMs to learn to ask clarifying questions when it can generate responses that are tailored to each user interpretation in future turns. On open-domain QA datasets with multiple annotations, we evaluate systems based on their ability to ask clarifying questions to recover each user's interpretation and expected answer. We compare systems trained using our proposed preference labeling methods against standard methods, which assign preferences based on only prior context. Our method achieves a 5% improvement in F1 measured against the answer set from different interpretations of each query, showing the value of modeling future conversation turns. We further demonstrate that our method can be used to train models to judiciously determine when to ask clarifying questions, directly answering the question when clarification is unnecessary. In our experiments, we find that our method achieves a 3% improvement in accuracy of such judgments over existing methods.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2410.13788",
+    "arxiv_id": "2410.13788"
+  },
+  {
+    "paperId": "616837cc4a2ee07432d8397c88131e46f8c3e09f",
+    "externalIds": {
+      "ArXiv": "2506.02827",
+      "DBLP": "journals/corr/abs-2506-02827",
+      "DOI": "10.48550/arXiv.2506.02827",
+      "CorpusId": 279118921
+    },
+    "url": "https://www.semanticscholar.org/paper/616837cc4a2ee07432d8397c88131e46f8c3e09f",
+    "title": "TO-GATE: Clarifying Questions and Summarizing Responses with Trajectory Optimization for Eliciting Human Preference",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.02827, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2365035612",
+        "name": "Yulin Dou"
+      },
+      {
+        "authorId": "2365466658",
+        "name": "Jiangming Liu"
+      }
+    ],
+    "abstract": "Humans increasingly query Large Language Models (LLMs) to accomplish personal tasks according to their individual preferences. However, these preferences are often unconsciously veiled during conversation. To address this, LLMs have to elicit human preferences through multi-turn dialogue, where tasks are accomplished via iterative clarifying questions and final response generated by LLMs as effective questioners. Existing approaches based on self-taught reasoning have two limitations: 1) they struggle to avoid generating irrelevant questions and 2) the final responses to tasks are misled by the conversations. To overcome these limitations, we propose TO-GATE, a novel framework that enhances question generation through trajectory optimization. TO-GATE comprises two key components: a clarification resolver, which generates optimal questioning trajectories to produce effective elicitation questions, and a summarizer, which ensures task-aligned final responses. Experimental results show that TO-GATE significantly outperforms baseline methods, achieving a 9.32% improvement on standard preference elicitation benchmarks.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2506.02827",
+    "arxiv_id": "2506.02827"
+  },
+  {
+    "paperId": "2ba9f5a4d0b44218d632e13813e5de8b9fcd4696",
+    "externalIds": {
+      "ArXiv": "2502.11442",
+      "DBLP": "journals/corr/abs-2502-11442",
+      "DOI": "10.48550/arXiv.2502.11442",
+      "CorpusId": 276408178
+    },
+    "url": "https://www.semanticscholar.org/paper/2ba9f5a4d0b44218d632e13813e5de8b9fcd4696",
+    "title": "Multi-Turn Multi-Modal Question Clarification for Enhanced Conversational Understanding",
+    "year": 2025,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2502.11442, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2345817398",
+        "name": "Kimia Ramezan"
+      },
+      {
+        "authorId": "2345818131",
+        "name": "Alireza Amiri Bavandpour"
+      },
+      {
+        "authorId": "34564258",
+        "name": "Yifei Yuan"
+      },
+      {
+        "authorId": "2056776870",
+        "name": "Clemencia Siro"
+      },
+      {
+        "authorId": "3390352",
+        "name": "Mohammad Aliannejadi"
+      }
+    ],
+    "abstract": "Conversational query clarification enables users to refine their search queries through interactive dialogue, improving search effectiveness. Traditional approaches rely on text-based clarifying questions, which often fail to capture complex user preferences, particularly those involving visual attributes. While recent work has explored single-turn multi-modal clarification with images alongside text, such methods do not fully support the progressive nature of user intent refinement over multiple turns. Motivated by this, we introduce the Multi-turn Multi-modal Clarifying Questions (MMCQ) task, which combines text and visual modalities to refine user queries in a multi-turn conversation. To facilitate this task, we create a large-scale dataset named ClariMM comprising over 13k multi-turn interactions and 33k question-answer pairs containing multi-modal clarifying questions. We propose Mario, a retrieval framework that employs a two-phase ranking strategy: initial retrieval with BM25, followed by a multi-modal generative re-ranking model that integrates textual and visual information from conversational history. Our experiments show that multi-turn multi-modal clarification outperforms uni-modal and single-turn approaches, improving MRR by 12.88%. The gains are most significant in longer interactions, demonstrating the value of progressive refinement for complex queries.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2502.11442",
+    "arxiv_id": "2502.11442"
+  },
+  {
+    "paperId": "0268225b5c7f12f3d980ccc4311e488e613b60f4",
+    "externalIds": {
+      "ArXiv": "2406.00222",
+      "DBLP": "conf/iclr/Chen0PA25",
+      "DOI": "10.48550/arXiv.2406.00222",
+      "CorpusId": 270220485
+    },
+    "url": "https://www.semanticscholar.org/paper/0268225b5c7f12f3d980ccc4311e488e613b60f4",
+    "title": "Learning to Clarify: Multi-turn Conversations with Action-Based Contrastive Self-Training",
+    "year": 2024,
+    "citationCount": 81,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.00222, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "66615738",
+        "name": "Maximillian Chen"
+      },
+      {
+        "authorId": "2068169921",
+        "name": "Ruo-Xi Sun"
+      },
+      {
+        "authorId": "1945962",
+        "name": "Tomas Pfister"
+      },
+      {
+        "authorId": "2676352",
+        "name": "Sercan \u00d6. Arik"
+      }
+    ],
+    "abstract": "Large language models (LLMs), optimized through human feedback, have rapidly emerged as a leading paradigm for developing intelligent conversational assistants. However, despite their strong performance across many benchmarks, LLM-based agents might still lack conversational skills such as disambiguation -- when they are faced with ambiguity, they often overhedge or implicitly guess users'true intents rather than asking clarification questions. Under task-specific settings, high-quality conversation samples are often limited, constituting a bottleneck for LLMs'ability to learn optimal dialogue action policies. We propose Action-Based Contrastive Self-Training (ACT), a quasi-online preference optimization algorithm based on Direct Preference Optimization (DPO), that enables data-efficient dialogue policy learning in multi-turn conversation modeling. We demonstrate ACT's efficacy under in data-efficient tuning scenarios, even when there is no action label available, using multiple real-world conversational tasks: tabular-grounded question-answering, machine reading comprehension, and AmbigSQL, a novel task for disambiguating information-seeking requests for complex SQL generation towards data analysis agents. Additionally, we propose evaluating LLMs'ability to function as conversational agents by examining whether they can implicitly recognize and reason about ambiguity in conversation. ACT demonstrates substantial conversation modeling improvements over standard tuning approaches like supervised fine-tuning and DPO.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2406.00222",
+    "arxiv_id": "2406.00222"
+  },
+  {
+    "paperId": "370820a91e48b864740c9ae00bd2399ba7646e8d",
+    "externalIds": {
+      "ArXiv": "2606.12608",
+      "DBLP": "journals/corr/abs-2606-12608",
+      "DOI": "10.48550/arXiv.2606.12608",
+      "CorpusId": 289186455
+    },
+    "url": "https://www.semanticscholar.org/paper/370820a91e48b864740c9ae00bd2399ba7646e8d",
+    "title": "Shopping Reasoning Bench: An Expert-Authored Benchmark for Multi-Turn Conversational Shopping Assistants",
+    "year": 2026,
+    "citationCount": 5,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.12608, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2382960322",
+        "name": "Shuxian Fan"
+      },
+      {
+        "authorId": "2333917445",
+        "name": "Seonwoo Min"
+      },
+      {
+        "authorId": "2442107361",
+        "name": "You-Na Hu"
+      },
+      {
+        "authorId": "2306781777",
+        "name": "Botao Xia"
+      },
+      {
+        "authorId": "2392719127",
+        "name": "Jayakrishnan Unnikrishnan"
+      },
+      {
+        "authorId": "2442087731",
+        "name": "Rowan Musselmann"
+      },
+      {
+        "authorId": "2338317358",
+        "name": "Yi-Fang Gao"
+      },
+      {
+        "authorId": "2275598113",
+        "name": "Qing-Yu Yin"
+      },
+      {
+        "authorId": "2329736917",
+        "name": "Priyanka Nigam"
+      },
+      {
+        "authorId": "2325156799",
+        "name": "Bing Yin"
+      }
+    ],
+    "abstract": "Conversational shopping assistants now serve hundreds of millions of customers, yet no existing benchmark jointly evaluates the open-ended multi-turn reasoning, domain expertise, and criterion-level quality that real shopping conversations demand. Shopping reasoning is unique among language model applications. Unlike factual question answering or verifiable code generation, it requires balancing subjective preferences, budget constraints, and cross-product trade-offs across multi-turn dialogue, capabilities absent from previous e-commerce and general-purpose benchmarks. We introduce the Shopping Reasoning Bench, an expert-authored benchmark of 525 missions (232 single-turn, 293 multi-turn) with 10863 importance-weighted binary rubrics authored by retail domain experts. These criteria are organized under a taxonomy of five reasoning categories and fifteen subcategories covering diverse demands such as preference refinement, trade-off analysis, and compatibility assessment. An evaluation of nine models across three families (GPT, Claude, Gemini) shows that pass rates reach only 57--77% overall. On multi-turn missions, all models score 13--29 points lower on optional above-and-beyond criteria than on required ones, and performance degrades 4--18 points as conversations progress. These gaps show that current models handle basic shopping assistance but fall short of expert-level advice, making Shopping Reasoning Bench a challenging testbed for future shopping assistant development.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2606.12608",
+    "arxiv_id": "2606.12608"
+  },
+  {
+    "paperId": "a9cd2f76c8d1f9698ef9cc7e4c87f6924e740c3c",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2504-14225",
+      "ArXiv": "2504.14225",
+      "DOI": "10.48550/arXiv.2504.14225",
+      "CorpusId": 277955197
+    },
+    "url": "https://www.semanticscholar.org/paper/a9cd2f76c8d1f9698ef9cc7e4c87f6924e740c3c",
+    "title": "Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses at Scale",
+    "year": 2025,
+    "citationCount": 226,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.14225, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2258471494",
+        "name": "Bo-Wen Jiang"
+      },
+      {
+        "authorId": "2307597941",
+        "name": "Zhuo-Qun Hao"
+      },
+      {
+        "authorId": "2290156391",
+        "name": "Young-Min Cho"
+      },
+      {
+        "authorId": "82630293",
+        "name": "Bryan Li"
+      },
+      {
+        "authorId": "2326458013",
+        "name": "Yuan Yuan"
+      },
+      {
+        "authorId": "2087205",
+        "name": "Sihao Chen"
+      },
+      {
+        "authorId": "1717822",
+        "name": "Lyle Ungar"
+      },
+      {
+        "authorId": "2239095982",
+        "name": "C. J. Taylor"
+      },
+      {
+        "authorId": "2293173536",
+        "name": "Dan Roth"
+      }
+    ],
+    "abstract": "Large Language Models (LLMs) have emerged as personalized assistants for users across a wide range of tasks -- from offering writing support to delivering tailored recommendations or consultations. Over time, the interaction history between a user and an LLM can provide extensive information about an individual's traits and preferences. However, open questions remain on how well LLMs today can effectively leverage such history to (1) internalize the user's inherent traits and preferences, (2) track how the user profiling and preferences evolve over time, and (3) generate personalized responses accordingly in new scenarios. In this work, we introduce the PERSONAMEM benchmark. PERSONAMEM features curated user profiles with over 180 simulated user-LLM interaction histories, each containing up to 60 sessions of multi-turn conversations across 15 real-world tasks that require personalization. Given an in-situ user query, i.e. query issued by the user from the first-person perspective, we evaluate LLM chatbots'ability to identify the most suitable response according to the current state of the user's profile. We observe that current LLMs still struggle to recognize the dynamic evolution in users'profiles over time through direct prompting approaches. As a consequence, LLMs often fail to deliver responses that align with users'current situations and preferences, with frontier models such as GPT-4.1, o4-mini, GPT-4.5, o1, or Gemini-2.0 achieving only around 50% overall accuracy, suggesting room for improvement. We hope that PERSONAMEM, along with the user profile and conversation simulation pipeline, can facilitate future research in the development of truly user-aware chatbots. Code and data are available at github.com/bowen-upenn/PersonaMem.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2504.14225",
+    "arxiv_id": "2504.14225"
+  },
+  {
+    "paperId": "8dcb7260d33fa238fb6014e4ea5d7cdfc6713682",
+    "externalIds": {
+      "DBLP": "conf/sigir/RenYCWH021",
+      "ArXiv": "2105.04774",
+      "DOI": "10.1145/3404835.3462839",
+      "CorpusId": 234357478
+    },
+    "url": "https://www.semanticscholar.org/paper/8dcb7260d33fa238fb6014e4ea5d7cdfc6713682",
+    "title": "Learning to Ask Appropriate Questions in Conversational Recommendation",
+    "year": 2021,
+    "citationCount": 106,
+    "openAccessPdf": {
+      "url": "https://arxiv.org/pdf/2105.04774",
+      "status": "GREEN",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2105.04774, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "1994610570",
+        "name": "Xu-Hui Ren"
+      },
+      {
+        "authorId": "2416851",
+        "name": "Hongzhi Yin"
+      },
+      {
+        "authorId": "1490931831",
+        "name": "Tong Chen"
+      },
+      {
+        "authorId": "2144220448",
+        "name": "Hao Wang"
+      },
+      {
+        "authorId": "2129485845",
+        "name": "Zi-Liang Huang"
+      },
+      {
+        "authorId": "145487536",
+        "name": "Kai Zheng"
+      }
+    ],
+    "abstract": "Conversational recommender systems (CRSs) have revolutionized the conventional recommendation paradigm by embracing dialogue agents to dynamically capture the fine-grained user preference. In a typical conversational recommendation scenario, a CRS firstly generates questions to let the user clarify her/his demands and then makes suitable recommendations. Hence, the ability to generate suitable clarifying questions is the key to timely tracing users' dynamic preferences and achieving successful recommendations. However, existing CRSs fall short in asking high-quality questions because: (1) system-generated responses heavily depends on the performance of the dialogue policy agent, which has to be trained with huge conversation corpus to cover all circumstances; and (2) current CRSs cannot fully utilize the learned latent user profiles for generating appropriate and personalized responses. To mitigate these issues, we propose the Knowledge-Based Question Generation System (KBQG), a novel framework for conversational recommendation. Distinct from previous conversational recommender systems, KBQG models a user's preference in a finer granularity by identifying the most relevant relations from a structured knowledge graph (KG). Conditioned on the varied importance of different relations, the generated clarifying questions could perform better in impelling users to provide more details on their preferences. Finially, accurate recommendations can be generated in fewer conversational turns. Furthermore, the proposed KBQG outperforms all baselines in our experiments on two real-world datasets.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1145/3404835.3462839",
+    "arxiv_id": "2105.04774"
+  },
+  {
+    "paperId": "adf84378c9bbd2827e01cb244909a689741bce76",
+    "externalIds": {
+      "ArXiv": "2508.19227",
+      "DBLP": "journals/corr/abs-2508-19227",
+      "DOI": "10.48550/arXiv.2508.19227",
+      "CorpusId": 280869842
+    },
+    "url": "https://www.semanticscholar.org/paper/adf84378c9bbd2827e01cb244909a689741bce76",
+    "title": "Generative Interfaces for Language Models",
+    "year": 2025,
+    "citationCount": 17,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.19227, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2108234314",
+        "name": "Jiaqian Chen"
+      },
+      {
+        "authorId": "2121290295",
+        "name": "Yanzhe Zhang"
+      },
+      {
+        "authorId": "2340660737",
+        "name": "Yu-Tong Zhang"
+      },
+      {
+        "authorId": "2305603644",
+        "name": "Y. Shao"
+      },
+      {
+        "authorId": "2366170686",
+        "name": "Di-Yi Yang"
+      }
+    ],
+    "abstract": "Large language models (LLMs) are increasingly seen as assistants, copilots, and consultants, capable of supporting a wide range of tasks through natural conversation. However, most systems remain constrained by a linear request-response format that often makes interactions inefficient in multi-turn, information-dense, and exploratory tasks. To address these limitations, we propose Generative Interfaces for Language Models, a paradigm in which LLMs respond to user queries by proactively generating user interfaces (UIs) that enable more adaptive and interactive engagement. Our framework leverages structured interface-specific representations and iterative refinements to translate user queries into task-specific UIs. For systematic evaluation, we introduce a multidimensional assessment framework that compares generative interfaces with traditional chat-based ones across diverse tasks, interaction patterns, and query types, capturing functional, interactive, and emotional aspects of user experience. Results show that generative interfaces consistently outperform conversational ones, with up to a 72% improvement in human preference. These findings clarify when and why users favor generative interfaces, paving the way for future advancements in human-AI interaction. Data and code are available at https://github.com/SALT-NLP/GenUI.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.48550/arXiv.2508.19227",
+    "arxiv_id": "2508.19227"
+  },
+  {
+    "paperId": "27e2127a57d320c11f73c18f6006244f826e216d",
+    "externalIds": {
+      "DOI": "10.1109/ICIH67754.2025.11608679",
+      "CorpusId": 290454184
+    },
+    "url": "https://www.semanticscholar.org/paper/27e2127a57d320c11f73c18f6006244f826e216d",
+    "title": "Instruction-Tuned vs Chat-Tuned LLMs: A Comparative Study",
+    "year": 2025,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.1109/icih67754.2025.11608679",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICIH67754.2025.11608679?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICIH67754.2025.11608679, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2584502047",
+        "name": "K. Kalidhas"
+      },
+      {
+        "authorId": "2226355211",
+        "name": "P. Pradeepa"
+      }
+    ],
+    "abstract": "The rapid adoption of large language models (LLMs) in real-world applications has been driven by two dominant tuning paradigms: Instruction tuning and Chat tuning. Instruction-tuned models, such as FLAN-T5 and LLaMA2-Instruct, are designed to follow specific task instructions, while chat-tuned models like ChatGPT and LLaMA2-Chat are optimized for multi-turn conversation. This paper presents a systematic comparative study of these two paradigms across a diverse set of NLP tasks, including question answering, summarization, code generation, safety, and dialogue coherence. We benchmark the performance using both automatic evaluation metrics and human preferences, using datasets like MT-Bench, TruthfulQA, AlpacaEval, and SafeBench. Our results reveal that instruction-tuned models perform better on single-turn tasks with clearer prompts, while chat-tuned models exhibit superior adaptability and engagement in dialogue settings. We also identify trade-offs in terms of hallucination, verbosity, and ethical alignment. This study offers practical guidelines for researchers and developers to select appropriate tuning strategies for their use cases and proposes a hybrid training pipeline for future models.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1109/ICIH67754.2025.11608679",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "2c5211cf8433b5e45d0eac70a3cb641fce798bf0",
+    "externalIds": {
+      "DBLP": "conf/www/WangXSA24",
+      "ArXiv": "2304.07944",
+      "DOI": "10.1145/3589334.3645447",
+      "CorpusId": 258180148
+    },
+    "url": "https://www.semanticscholar.org/paper/2c5211cf8433b5e45d0eac70a3cb641fce798bf0",
+    "title": "An In-depth Investigation of User Response Simulation for Conversational Search",
+    "year": 2023,
+    "citationCount": 36,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.1145/3589334.3645447",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2304.07944, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2145027105",
+        "name": "Zhenduo Wang"
+      },
+      {
+        "authorId": "2284763197",
+        "name": "Zhichao Xu"
+      },
+      {
+        "authorId": "3052879",
+        "name": "Vivek Srikumar"
+      },
+      {
+        "authorId": "144922928",
+        "name": "Qingyao Ai"
+      }
+    ],
+    "abstract": "Conversational search has seen increased recent attention in both the IR and NLP communities. It seeks to clarify and solve users' search needs through multi-turn natural language interactions. However, most existing systems are trained and demonstrated with recorded or artificial conversation logs. Eventually, conversational search systems should be trained, evaluated, and deployed in an open-ended setting with unseen conversation trajectories. A key challenge is that training and evaluating such systems both require a human-in-the-loop, which is expensive and does not scale. One strategy is to simulate users, thereby reducing the scaling costs. However, current user simulators are either limited to only responding to yes-no questions from the conversational search system or unable to produce high-quality responses in general. This paper shows that existing user simulation systems could be significantly improved by a smaller finetuned natural language generation model. However, rather than merely reporting it as the new state-of-the-art, we consider it a strong baseline and present an in-depth investigation of simulating user response for conversational search. Our goal is to supplement existing work with an insightful hand-analysis of unsolved challenges by the baseline and propose our solutions. The challenges we identified include (1) a blind spot that is difficult to learn, and (2) a specific type of misevaluation in the standard setup. We propose a new generation system to effectively cover the training blind spot and suggest a new evaluation setup to avoid misevaluation. Our proposed system leads to significant improvements over existing systems and large language models such as GPT-4. Additionally, our analysis provides insights into the nature of the task to facilitate future work.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1145/3589334.3645447",
+    "arxiv_id": "2304.07944"
+  },
+  {
+    "paperId": "6af77a4375ece656a6cea8c505d21872fccd60e5",
+    "externalIds": {
+      "MAG": "2617311688",
+      "CorpusId": 63426
+    },
+    "url": "https://www.semanticscholar.org/paper/6af77a4375ece656a6cea8c505d21872fccd60e5",
+    "title": "Tracking Lexical and Syntactic Alignment in Conversation",
+    "year": 2010,
+    "citationCount": 39,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at http://www.dcs.qmul.ac.uk/~mpurver/papers/howes-et-al10cogsci.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "1812874",
+        "name": "C. Howes"
+      },
+      {
+        "authorId": "2503645368",
+        "name": "Patrcik G. T. Healey"
+      },
+      {
+        "authorId": "1701461",
+        "name": "Matthew Purver"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "9e5163901ec31189af4e7f2cf26ca3723cd631af",
+    "externalIds": {
+      "MAG": "2094007093",
+      "DOI": "10.7326/0003-4819-134-9_Part_2-200105011-00012",
+      "CorpusId": 8135883,
+      "PubMed": "11346324"
+    },
+    "url": "https://www.semanticscholar.org/paper/9e5163901ec31189af4e7f2cf26ca3723cd631af",
+    "title": "Measuring Patients' Expectations and Requests",
+    "year": 2001,
+    "citationCount": 211,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7326/0003-4819-134-9_Part_2-200105011-00012?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7326/0003-4819-134-9_Part_2-200105011-00012, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "3231793",
+        "name": "R. Kravitz"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.7326/0003-4819-134-9_Part_2-200105011-00012",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "f833a3e9742cd71235c0ac4380611f681c01f2fc",
+    "externalIds": {
+      "DOI": "10.1007/s38311-021-0742-2",
+      "CorpusId": 240191226
+    },
+    "url": "https://www.semanticscholar.org/paper/f833a3e9742cd71235c0ac4380611f681c01f2fc",
+    "title": "Stylish Living on Four Wheels",
+    "year": 2021,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "https://link.springer.com/content/pdf/10.1007/s38311-021-0742-2.pdf",
+      "status": "BRONZE",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1007/s38311-021-0742-2?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1007/s38311-021-0742-2, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "51400208",
+        "name": "J. Mathes"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1007/s38311-021-0742-2",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "3e0bdd59523e2384f546da94ef08d33c315baa3f",
+    "externalIds": {
+      "DOI": "10.1080/24740500.2021.2112019",
+      "CorpusId": 256782254
+    },
+    "url": "https://www.semanticscholar.org/paper/3e0bdd59523e2384f546da94ef08d33c315baa3f",
+    "title": "Zlatorog\u2019s Deal: Introducing Callender on Discounting",
+    "year": 2021,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/24740500.2021.2112019?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/24740500.2021.2112019, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "38534905",
+        "name": "Sam Baron"
+      }
+    ],
+    "abstract": "Suppose you are hiking in the mountains of Slovenia and encounter the forest god Zlatorog. Zlatorog wishes to bless you, but the nature of their blessing is time-dependent. You can accept the blessing now, in which case they will give you one bar of gold. Alternatively, if you return in a year, Zlatorog will give you two bars of gold. What should you prefer? The answer depends on whether, and to what extent, you apply a discount rate to goods over time. Suppose, for instance, that you value bars of gold now at three-times the value of bars of gold in a year\u2019s time. Then you shouldn\u2019t delay Zlatorog\u2019s deal, even though he has doubled his offer. It turns out that many of us do in fact employ a discount rate on future goods. We generally prefer to have goods sooner, rather than later. So, if asked \u2018would you prefer $10 now to $20 in a week?\u2019 many of us will opt for the $10 now. This gives rise to a number of questions. First, how do we discount future goods? Second, should we discount future goods? And, third, if we should discount future goods, how should we discount them? This last question is the focus of Craig Callender\u2019s lead article. Note that in asking this question, what\u2019s at issue is really sets of preferences distributed over time, rather than individual preferences. Given that one applies some discount rate to future goods, the question is how we ought to discount so that the discounting does not become self-undermining. The focus is thus not really on how steep the discount curve might be (which is one way to answer the question of how we should discount). Rather, the question is whether we should discount consistently across time, at the same rate, whatever that rate might be (even if the rate is extremely punishing). Callender is concerned with what he calls the standard model which includes, among other things, a normative requirement to discount future goods exponentially over time. According to the standard model, the degree to which one\u2019s value for a good diminishes should be proportional to the amount of extra time it takes to get the larger reward. To be clear, the standard model is interested only in the temporal distance between the two reward times. Thus, for a reward at t and a reward at t\u2019 > t, the exponential discounter will maintain that the degree to which the good is valued should diminish in proportion to the amount of time between the two rewards. There is another notion of temporal distance that is worth mentioning, only to set it aside. This is the temporal distance between the evaluation point\u2014the point at which one",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1080/24740500.2021.2112019",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "cb36491e52458eebe8db1f8494f09151c9570126",
+    "externalIds": {
+      "MAG": "2955052679",
+      "DOI": "10.24052/JBRMR/V13IS04/ART-30",
+      "CorpusId": 198879405
+    },
+    "url": "https://www.semanticscholar.org/paper/cb36491e52458eebe8db1f8494f09151c9570126",
+    "title": "Co-innovation at Mercadona: a radically different and unique innovation model in the retail sector",
+    "year": 2019,
+    "citationCount": 16,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.24052/jbrmr/v13is04/art-30",
+      "status": "GOLD",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.24052/JBRMR/V13IS04/ART-30?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.24052/JBRMR/V13IS04/ART-30, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2259623851",
+        "name": "Miguel Blanco-Callejo"
+      },
+      {
+        "authorId": "2489122312",
+        "name": "C. de Pablos Heredero"
+      }
+    ],
+    "abstract": "The purpose of this paper is to describe through an exploratory case study how the leading retailing company in Spain, Mercadona has been able to generate a set of dynamic capabilities \u2013 detection, absorption, integration and innovation \u2013 that support an original and unique innovation model in the retail sector. This model drives to higher rates of successful product innovation, a constant updating of its range of products according to the ever-changing consumers\u2019 needs and outstanding results in terms of reputation and customer loyalty. Thanks to a sustained investment in product innovation and supported by solid theoretical frameworks such as Dynamic Capabilities and Open Innovation Mercadona has been able to develop this pioneering model which could be an interesting benchmark for the industry as well as stimulate future research regarding retailers\u2019 role and involvement in product innovation. Corresponding author: Miguel Blanco-Callejo Email addresses for the corresponding author: miguel.blanco@urjc.es First submission received: 14th March 2018 Revised submission received: 5th February 2019 Accepted: 13th April 2019 Introduction Retail companies face an extremely dynamic environment because customers\u2019 needs, and preferences are changing at an increasingly rapid pace. Given the fact that retailers traditionally just connect suppliers\u2019 offer and final consumers\u2019 demand, they do not invest enough in product innovation and they assign this job and cost to their suppliers. Mercadona, a Spanish family-run retailer operating with a sole format \u2013 around 1,500 m2 strategically located urban supermarkets \u2013 has become the leading company in the national market as well as an international benchmark due to its outstanding results (Silverstein; Bolden; Jacobsen and Sajdeh, 2015). Mercadona has a share of 16.5% of the total retail distribution space (Alimarket, 2016) and a market share in 2017 of 23.6% (Kantar World Panel, 2017). In 2016, the company had a turnover of 21,623 million and a Net Profit of 636 million \u20ac (Mercadona, 2017). This firm has broken away from the industry's traditional approach by investing heavily in product innovation with the strategic goal of being unique and differentiating its range of products. The result has been a new \u201cCo-innovation\u201d model, based on solid theoretical foundations such as Open Innovation and Dynamic Capabilities. Literature Review Open innovation is a key factor in organizations\u2019 growth and sustainability (Chesbrough, 2006; West 2016). In the economy of experience (Pine and Gilmore, 1999), the competitive environment makes necessary for innovation to become a tool for structuring a complex business ecosystem, in which stakeholders are increasingly interconnected and interdependent. Consumers\u2019 involvement in the product innovation process increases emotions that affect its perceived value (Franke; Keinz and Steger, 2009; Lee and Chang, 2011). Special key players in this innovation process are \u201clead users\u201d, advanced users & consumers that clearly express their products\u2019 preferences, with which they are completely familiar and Journal of Business and Retail Management Research (JBRMR), Vol. 13 Issue 4 July 2019 www.jbrmr.com A Journal of the Academy of Business and Retail Management (ABRM) 327 have enormous potential for offering opinions on how to improve them (Von Hippel, 1986; Franke et al., 2009). From a practical perspective, one of the initiatives in which user participation experiences are being developed are the \"living labs\". These are experimental spaces in which organizations, by providing the infrastructure and regulating mechanisms, can capture users\u2019 opinions developing and validating products and services jointly. These labs promote research in the context in which products and services are used, discover unexpected uses for products & services and therefore new opportunities, involve users as co-creators, evaluate and validate new solutions with users and, finally provide technical evaluations in real or almost real contexts (Folstad, 2008). This collaborative and repetitive interaction between consumers and companies generates organizational routines (Nelson and Winter, 1982) that according to the Resource-Based-View of the firm (Barney, 1991) explain the development of dynamic capabilities (Teece; Pisano and Shuen, 1997). A dynamic capability is a learned and stable pattern of collective activity, through which the organization is capable of generating and constantly changing its operating routines, in the search for increased efficiency (Woiscehyn and Dallenbach, 2005). For Hu (2012), there are four basic components of dynamic capabilities. First, the capability of detection, as the ability to detect the environment and understand customer needs better than competitors (Amit and Schoemaker, 1993). Second, the capability of absorption, which refers to the ability to recognize the value of something new, assimilate the information and apply it for commercial purposes (Cohen and Levinthal, 1990). Third, the capability of integration, which is the ability to integrate different patterns of interaction through contribution, representation and interrelation (Okhuysen and Eisenhardt, 2002) and, finally the capability of innovation, which is the ability to develop new products and markets by coordinating strategic targets; with innovating behavior and processes (Lazonick and Prencipe, 2005). Research Methodology In order to observe dynamic capabilities development as well as the initiatives implemented within the economy of experience and open innovation frameworks, this paper uses an exploratory case study as its research methodology. Academic literature suggests that methodology's choice is contingent on the problems and questions studied as well as the development of the area of knowledge (Eisenhardt, 1989; Yin, 1994; Hancock and Algozzine, 2015). A single case study seems suitable to develop this research since it satisfies Yin\u2019s (1994) basic premises. First, the researcher aims to test a theory that specifies a set of results in a situation and an organization where this situation has been identified. Second, the researcher aims to analyze some features of an extreme, rare or extraordinary situation in which the organization is found, the methodology can be employed to compare and contrast. Third, this methodology can be used to analyze an organization or situation that has not been frequently studied and can expect to apprehend something new and important. Hence, Mercadona has implemented a radically new strategic approach regarding product innovation in retailing that has made the firm unique in the way it has developed and configured its model which is contributing to its leadership in the industry. Findings/Results: Case-study Analysis Mercadona\u2019s Management Model One of Mercadona\u2019s key features is the fact that, through its Total Quality Management Model (TQM) (Blanco and Gutierrez, 2008), it strives to avoid appearing as a mere distributor, but rather as a total shopping prescriber (totaller) (Mercadona, 2007; Silverstein et al., 2015). Its corporate mission is \u201cbeing a prescriber of the solutions required by customers \u2013 internally called \u201cbosses (jefes)\u201d \u2013 to manufacture all their purchases\u201d (Mercadona, 2010 2017). This means that Mercadona chooses a range of products and plays the role of \"prescriber\" between suppliers and customers recommending and guaranteeing purchasing to cover the total \u2013 (totaller) \u2013 of all its customers\u2019 real needs in food, beverages, hygiene & personal care, household cleaning products and pet food. Each one of Mercadona\u2019s stores has approximately 8,000 Stock Keeping Units (SKUs) provided by \u201cchosen specialist suppliers\u201d. Its value proposition is providing the best range of top quality prescribed products at the very best possible price (based on the principle of Always Low Prices) allowing customers Journal of Business and Retail Management Research (JBRMR), Vol. 13 Issue 4 July 2019 www.jbrmr.com A Journal of the Academy of Business and Retail Management (ABRM) 328 to fill their \u201cshopping trolley\u201d \u2013 with the best value for money on the market \u2013 (Mercadona, 2011). Customers\u2019 acceptance of the range requires maintaining a close relationship connecting with them as well as the development of a series of Dynamic Capabilities \u2013 detection, absorption, integration and innovation \u2013 that enable Mercadona to adapt constantly its products\u2019 range to their ever-changing needs. This objective, consistent with its TQM model (Blanco and Guti\u00e9rrez, 2008), requires the efforts and work of employees and suppliers and a commitment towards \u201cleveraged\u201d innovation & investment that empowers Mercadona to anticipate changes in consumption habits and new customer needs (Mercadona, 2012). Innovation at Mercadona is measured in terms of value added, which is defined as: \u201canything that fulfills a customer\u2019s need and provides a solution\u201d (Mercadona, 2009:33). Regarding innovation, in 2011, its approach took a strategic turn to define its own \u201cdifferential\u201d model breaking away from the traditional method where the suppliers invest in product research and development (R&D) and propose new products to retailers\u2019 product selection departments (Almenar, 2016). Mercadona\u2019s innovation model directly involves its customers in the product innovation process as well as in the definition of its products\u2019 range (Figure 1). The final objective of this model was to be able to receive and capture what customers really demand to adapt and offer solutions that meet their real needs \u201cdelighting and surprising\u201d them (Silverstein et al., 2015:172). Figure 1. Mercadona\u2019s model vs. Retailers\u2019 Traditional Model Source: Mercadona (2017) Mercadona\u2019s product innovation model is based on \u201cR&D + Innovation, supported by leveraged investment \u2013 required for achieving results from innovation \u2013\u201d (R&D+ double \u201ci\u201d) (Mercadona, 2010). Under this paradigm, it has developed its strategical pr",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.24052/JBRMR/V13IS04/ART-30",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "83e9714dd455e65e43423a004eb0ff178b7c81be",
+    "externalIds": {
+      "MAG": "2996406584",
+      "DOI": "10.24204/ejpr.v11i4.3037",
+      "CorpusId": 214283716
+    },
+    "url": "https://www.semanticscholar.org/paper/83e9714dd455e65e43423a004eb0ff178b7c81be",
+    "title": "Habermas and the Question of Bioethics",
+    "year": 2019,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "https://philosophy-of-religion.eu/index.php/ejpr/article/download/3037/2451",
+      "status": "BRONZE",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.24204/ejpr.v11i4.3037?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.24204/ejpr.v11i4.3037, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "50081008",
+        "name": "H. Haker"
+      }
+    ],
+    "abstract": "In The Future of Human Nature, J\u00fcrgen Habermas raises the question of whether the embryonic genetic diagnosis and genetic modification threatens the foundations of the species ethics that underlies current understandings of morality. While morality, in the normative sense, is based on moral interactions enabling communicative action, justification, and reciprocal respect, the reification involved in the new technologies may preclude individuals to uphold a sense of the undisposability (Unverf\u00fcgbarkeit) of human life and the inviolability (Unantastbarkeit) of human beings that is necessary for their own identity as well as for reciprocal relations. Engaging with liberal bioethics and Catholic approaches to bioethics, the article clarifies how Habermas\u2019 position offers a radical critique of liberal autonomy while maintaining its postmetaphysical stance. The essay argues that Habermas\u2019 approach may guide the question of rights of future generations regarding germline gene editing. But it calls for a different turn in the conversation between philosophy and theology, namely one that emphasizes the necessary attention to rights violations and injustices as a common, postmetaphysical starting point for critical theory and critical theology alike.\u00a0In 2001, J\u00fcrgen Habermas published a short book on questions of biomedicine that took many by surprise.[1] To some of his students, the turn to a substantive position invoking the need to comment on a species ethics rather than outlining a public moral framework was seen as the departure from the \u201cpath of deontological virtue,\u201d[2] and at the same time a departure from postmetaphysical reason. Habermas\u2019 motivation to address the developments in biomedicine had certainly been sparked by the intense debate in Germany, the European Union, and internationally on human cloning, pre-implantation genetic diagnosis, embryonic stem cell research, and human enhancement. He turned to a strand of critical theory that had been pushed to the background by the younger Frankfurt School in favor of cultural theory and social critique, even though it had been an important element of its initial working programs. The relationship of instrumental reason and critical theory, examined, among others, by Max Horkheimer, Theodor W. Adorno, and Herbert Marcuse and taken up in Habermas\u2019 own Knowledge and Interest and Theory of Communicative Action became ever-more actual with the development of the life sciences, human genome analysis, and genetic engineering of human offspring. Today, some of the fictional scenarios discussed at the end of the last century as \u201cscience fiction\u201d have become reality: in 2018, the first \u201cgermline gene-edited\u201d children were born in China.[3] Furthermore, the UK\u2019s permission to create so-called \u201cthree-parent\u201d children may create a legal and political pathway to hereditary germline interventions summarized under the name of \u201cgene editing.\u201dIn this article, I want to explore Habermas\u2019 \u201csubstantial\u201d argument in the hope that (moral) philosophy and (moral) theology become allies in their struggle against an ever-more reifying lifeworld, which may create a \u201cmoral void\u201d that would, at least from today\u2019s perspective, be \u201cunbearable\u201d (73), and for upholding the conditions of human dignity, freedom, and justice. I will contextualize Habermas\u2019 concerns in the broader discourse of bioethics, because only by doing this, his concerns are rescued from some misinterpretations.[1] J\u00fcrgen Habermas, The Future of Human Nature (Cambridge, UK: Polity, 2003).[2] Ibid., 125, fn. 58. 8[3] Up to the present, no scientific publication of the exact procedure exists, but it is known that the scientist, Jiankui He, circumvented the existing national regulatory framework and may have misled the prospective parents about existing alternatives and the unprecedented nature of his conduct. Yuanwu Ma, Lianfeng Zhang, and Chuan Qin, \"The First Genetically Gene\u2010Edited Babies: It's \u201cIrresponsible and Too Early\u201d,\" Animal Models and Experimental Medicine\u00a0 (2019); Matthias Braun, Meacham, Darian, \"The Trust Game: Crispr for Human Germline Editing Unsettles Scientists and Society,\" EMBO reports 20, no. 2 (2019).",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.24204/ejpr.v11i4.3037",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "310561292de7dd272367b79b88da9d76fd630910",
+    "externalIds": {
+      "CorpusId": 249987584
+    },
+    "url": "https://www.semanticscholar.org/paper/310561292de7dd272367b79b88da9d76fd630910",
+    "title": "PRACTICE OF CURRICULUM DESIGN FOR NURTURING GLOBAL COMPETENCY: A CASE STUDY ON COLLABORATION WITH TEACHERS AND PROFESSIONAL EXTERNAL LECTURER",
+    "year": 2018,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://web.archive.org/web/20200214042258/https://ijret.org/volumes/2018v07/i02/IJRET20180702002.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "119189817",
+        "name": "Yoshihisa Nomi"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "fad3638f32d3295fa61b7e53c741435fcd1c86c4",
+    "externalIds": {
+      "MAG": "2998355171",
+      "DOI": "10.1080/23322551.2019.1687910",
+      "CorpusId": 213405556
+    },
+    "url": "https://www.semanticscholar.org/paper/fad3638f32d3295fa61b7e53c741435fcd1c86c4",
+    "title": "The history and theory of environmental scenography",
+    "year": 2019,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1080/23322551.2019.1687910?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1080/23322551.2019.1687910, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "48126710",
+        "name": "P. Masters"
+      }
+    ],
+    "abstract": "Wallen argue that it is the performativity of these works, their referentiality to spaces both past and (potential) future, their virtual doubling of \u2018material object and immaterial idea\u2019, that set them aside from other temporary aesthetic construction (5). Many of themost theoretically compelling passages turn to their related concept of \u2018cosmopoiesis\u2019, or world-making, to show how cases as diverse asmemory palaces andWorld\u2019s Fair displays share a profound similarity in structure. Noting that \u2018theminiature gives a better viewof thewhole object than a detailed study of its parts\u2019, they further observe that models have a particular theatrical ability to refer to their own artifice, thus allowing models to serve as a potent medium through which things can become known as autonomous wholes, but also as constructs \u2013 a very modern project of understanding (59, 67). Terms such as \u2018cosmopoiesis\u2019 or \u2018performativity\u2019 are not always defined with precision, but this quick-moving blurriness does not detract from the success of their overall argument. The heterogeneous works termed \u2018autonomousmodels\u2019 really do resemble each other, and performativity is indeed the all-purpose adhesive that holds them together. The value of such an approach shows itself as the book pivots to the \u20181:1\u2019 or \u2018full-scale\u2019 model, turning their questions more to artificiality and provisionality rather than the miniature as such. Chapters 4 and 5 look to the model\u2019s political salience, turning respectively to its projections of imagined futures and retrojections of fanciful pasts. Chapter 6 then applies their theories to the work that fills exhibitions such as the Quadrennial and Venice Biennale, an easy and fluent fit. Chapter 4 is especially strong and deserves to be expanded by further scholarship. In it, the authors take up model housing fragments and interiors, from Deutscher Werkbund modernism to American Cold War propaganda, to show how the practice of mocking-up a dwelling may be more politicized than the construction of one. This chapter also points to some of the limits of their analysis, as the commercial sphere remains invisible: what about the model suburban McMansion? The department store? IKEA? As they demonstrate in their discussion of Speer, the autonomous model\u2019s cosmopoietic power does not have to be emancipatory. TheModel as Performance left me thinking in these andmany other directions: it is a book that can provoke conversations while grounding them with an articulate typology. In the broader push towards an expanded scenography, one which Brejzek and Wallen champion, a turn to the model shows that practices between architecture and the theatre have long created works that reach past both to perform on their own. Should we consider the performativity of those ever-provisional and always-iterative digital spaces \u2013 as the authors promise to do in their next book \u2013 such an argument for the deep significance of the model will be especially welcome.",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1080/23322551.2019.1687910",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "7dbce5c54d4dc24abebdd431338e3cd08351308e",
+    "externalIds": {
+      "MAG": "2583582890",
+      "CorpusId": 151739168
+    },
+    "url": "https://www.semanticscholar.org/paper/7dbce5c54d4dc24abebdd431338e3cd08351308e",
+    "title": "Turning the spotlight on the role of light and colors in offices: How are performance, social interactions, and social perception affected?",
+    "year": 2017,
+    "citationCount": 6,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at http://opus.uni-hohenheim.de/volltexte/2017/1305/pdf/DOCTORAL_THESIS_KOMBEIZ.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "19190406",
+        "name": "O. Kombeiz"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "02017ba657abe6edc63c948721da075cf289f758",
+    "externalIds": {
+      "MAG": "2434278266",
+      "DOI": "10.1017/S1537592716000864",
+      "CorpusId": 148134266
+    },
+    "url": "https://www.semanticscholar.org/paper/02017ba657abe6edc63c948721da075cf289f758",
+    "title": "State Building in Boom Times: Commodities and Coalitions in Latin America and Africa. By Ryan Saylor. New York: Oxford University Press. 256p. $53.00.",
+    "year": 2016,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1017/S1537592716000864?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1017/S1537592716000864, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "1422110602",
+        "name": "Gustavo A. Flores-Mac\u00edas"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1017/S1537592716000864",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "c54bc274aa12694e406a4bbfe18d9a2ef6a9cdf0",
+    "externalIds": {
+      "MAG": "2789449387",
+      "DOI": "10.7326/M17-3269",
+      "CorpusId": 32296209,
+      "PubMed": "29507941"
+    },
+    "url": "https://www.semanticscholar.org/paper/c54bc274aa12694e406a4bbfe18d9a2ef6a9cdf0",
+    "title": "Technology and Transparency: Empowering Patients and Clinicians to Improve Health Care Value",
+    "year": 2018,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.7326/M17-3269?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.7326/M17-3269, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "14519101",
+        "name": "S. Delbanco"
+      },
+      {
+        "authorId": "21224451",
+        "name": "T. Delbanco"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.7326/M17-3269",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "db1ae81f6c5ebf1becd990c443e583f0ce626836",
+    "externalIds": {
+      "MAG": "1557224399",
+      "CorpusId": 16384487
+    },
+    "url": "https://www.semanticscholar.org/paper/db1ae81f6c5ebf1becd990c443e583f0ce626836",
+    "title": "Normative Theory and the European Union: Legitimising the Euro-polity and its Regime",
+    "year": 2002,
+    "citationCount": 17,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null
+    },
+    "authors": [
+      {
+        "authorId": "104674593",
+        "name": "R. Bellamy"
+      },
+      {
+        "authorId": "49578920",
+        "name": "D. Castiglione"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "29bce18a337c1b6edbc97d20ae41791da1d8c0ae",
+    "externalIds": {
+      "CorpusId": 221339458
+    },
+    "url": "https://www.semanticscholar.org/paper/29bce18a337c1b6edbc97d20ae41791da1d8c0ae",
+    "title": "On the Independence of the Event in the Context of Intergenerational Justice",
+    "year": 2019,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://www.waseda.jp/fpse/winpec/assets/uploads/2019/04/WP_E1901.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "113621014",
+        "name": "Y. Wakamatsu"
+      },
+      {
+        "authorId": "1869833",
+        "name": "K. Suga"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "771bb3de88c82604b8c60439ea21033b34243c40",
+    "externalIds": {
+      "MAG": "2239754907",
+      "DOI": "10.1111/1745-8315.12458",
+      "CorpusId": 35534648,
+      "PubMed": "26752757"
+    },
+    "url": "https://www.semanticscholar.org/paper/771bb3de88c82604b8c60439ea21033b34243c40",
+    "title": "Panel report, IPA Congress Boston 2015: Insight and change: Psychoanalytic and philosophical perspectives",
+    "year": 2015,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1111/1745-8315.12458?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1111/1745-8315.12458, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "6325850",
+        "name": "N. Winters"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1111/1745-8315.12458",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "9855d0d88dbf19ef2bceb0a521b019468c3eab7c",
+    "externalIds": {
+      "MAG": "2973724787",
+      "CorpusId": 204374936
+    },
+    "url": "https://www.semanticscholar.org/paper/9855d0d88dbf19ef2bceb0a521b019468c3eab7c",
+    "title": "Reassessing Intersectionality: Affirming Difference in Higher Education.",
+    "year": 2018,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://files.eric.ed.gov/fulltext/EJ1188974.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "81330215",
+        "name": "C. McKinney"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "6f58e82e13bbc5dc686aab36afe160dae9ec5f2d",
+    "externalIds": {
+      "MAG": "2287047024",
+      "DOI": "10.55221/2572-7478.1406",
+      "CorpusId": 62035429
+    },
+    "url": "https://www.semanticscholar.org/paper/6f58e82e13bbc5dc686aab36afe160dae9ec5f2d",
+    "title": "Purchasing E-books: Considerations and Models for the Smaller Academic Library",
+    "year": 2014,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "https://digitalcommons.georgefox.edu/cgi/viewcontent.cgi?article=1406&context=tcl",
+      "status": "GREEN",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.55221/2572-7478.1406?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.55221/2572-7478.1406, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "52392598",
+        "name": "Grace L. Veach"
+      }
+    ],
+    "abstract": "There are many decisions to consider when acquiring e-books for the small academic library. The article lists some preparatory questions to be settled regarding format, vendor, and type of acquisition, and describes the main purchase models currently being used to acquire e-books. Cataloging issues are also discussed. Smaller academic libraries are often a little bit behind the curve when it comes to implementing new technology, but e-books are no longer really new, and even many of the smallest of the ACL libraries have now ventured into e-book territory. There are numerous decisions to be made when purchasing e-books; this article will attempt to survey some of these considerations to allow for better decision making for local sites. At the same time librarians in Christian institutions are making these decisions, we are working to educate administrators and others about the current state of e-book publishing. As Foote writes, \u201ceveryone from journalists to administrators to architects has this notion that e-books can currently replace an entire library\u2019s holdings and that there is one \u2018magic bullet\u2019 that will fit the bill for their particular school\u2019s needs\u201d (2013, p. 26). This article might also provide some information that can be shared with administrators to justify the e-book purchase decisions that have already been made or may be made in the near future. Some big-picture questions need to be decided by local librarians before the more specific issues of platform and vendor. Does the library have a policy on multiple copies? Does this multiple copy policy cover different formats? How will you decide whether a book will be purchased as an e-book, a print book, or in both formats? How much weight will be allowed for personal preferences (faculty, librarian, and student) for a given format? Many small libraries already have a policy not to collect multiple copies, so the question of whether the same content in a different format is a \u201cduplicate copy\u201d PURCHASING E-BOOKS 3 or not will have to be clarified. When there are many online students or distance sites, the availability and convenience of the material for these students will need to be taken into account. Sometimes this creates a conflict between faculty\u2019s (or students\u2019) personal preferences for print and what the librarians believe to be best for the most students. How will patrons discover the titles? Will the titles (sometimes hundreds or thousands of them) be cataloged individually, or will they be dumped from a MARC-record provider? Do MARC records come with the e-book(s) or at separate cost? If the vendor does not provide MARC records, have the ebooks been cataloged elsewhere, or will original cataloging be needed? What is the quality of available MARC records? If the catalog is shared, what is the agreement (or does one need to be reached) about the cataloging of e-books? How will the books be accessed from the catalog? Will students be able to easily identify them as e-books and determine how to access them without a burdensome number of extra clicks? Will both onand offcampus students have easy accessibility? Then there are the vendor considerations. Is the e-book available at the same time as the print, or is it delayed in a publisher process similar to periodical embargos? From what vendor(s) are the ebook(s) available? Is the vendor one the library has used before, or do you need to investigate such possible vendor requirements as hosting fees and license stipulations? Some e-book vendors limit use via contract, and any contract limits override general copyright law, according to Simon (2014). This may affect sharing via classroom management system, for example. Emery and Stone (2013) offer a good overview of the e-book licensing process, including a list of the top deal-breakers for libraries, such as not allowing IP authentication or not allowing walk-up users to access the material. Roncevic (2013) provides a checklist of considerations when considering which vendor(s) to patronize for e-book purchases; Emery and Stone also provide a worksheet for evaluating e-book vendors (2013b, pp. 15\u201316). How will the patron access the e-book: can it be downloaded to a personal device, or is it available only online? Early e-books for the academic library were generally available only online, but PURCHASING E-BOOKS 4 with the proliferation of tablets and smartphones, even academic users enjoy the convenience of portability as they do their research. Buckley and Johnson (2013) give an overview of the shift from computer access only to downloadable e-books in the academic market, while Ashcroft (2011) reports on surveys of user preferences in the UK. Does the purchase come with multiple-user access, or might one viewer block the item from being accessed by others? Are there alternative purchase models available such as short-term loans or single access fees, and does the library wish to use these as alternatives to purchase? Finally, how are usage statistics measured? Do the statistics compare with ebook and print circulation statistics the library is already receiving (or that may be needed by outside agencies)? How will e-book use be assessed, and what will happen to e-books that are \u201cweeded\u201d? Purchase Models After thinking through the above considerations, the librarians must decide which purchase model to use. While the decision making process may be easier if the same model is used for all e-book acquisitions, most libraries will probably combine purchase models to meet immediate or long-term needs. If one multiplies the number of purchase models by the number of active vendors and platforms, it is easy to see why the purchase process can be so confusing. Besen and Kirby (2014) provide an overview of e-book pricing decisions from a publisher\u2019s point of view; publishers have become accustomed to libraries as a certain type of print customer, and they have not yet settled the question of balancing availability of e-formats with profitability. If publishers attempt to use libraries to increase their profits, they run the risk of alienating this customer base and even of going out of business, but libraries also need to recognize that there are still costs associated with producing e-books, even when paper and binding are no longer a consideration. One purchase model that has historically had more traction in the public library sector than with academic libraries is the proprietary format device model. Using this model, librarians would first purchase an e-reader such as a Kindle or a Nook. They would then either download titles to the reader, PURCHASING E-BOOKS 5 or allow a patron to choose titles to download (which would then stay on the reader). With the ability to load kindle apps on tablets and cell phones, the popularity of dedicated e-readers is already waning. Most patrons have plenty of devices already and would prefer not to carry around another one, especially one that might be expensive if damaged or lost. A good overview of the market can be found in \u201cEbooks and Libraries\u201d (McDermott, 2011), though it is written from a public library perspective. E-books can also be selected and purchased one title at a time, following nearly the same model that librarians have always used for print books. This allows for the librarian to develop a collection in the traditional method, but gives the access advantages of the e-book. Unfortunately, there are no economies of scale with this method, and purchasing single titles can often be expensive\u2014at least the same price as a print book and probably a good deal more if multiple users are allowed. Single title purchase can be a convenient method if one already has a relationship with a vendor and a familiar book purchasing process. The multiplicity of vendors can be a problem with this model, however. Especially if a vendor charges a platform or access fee (generally a yearly cost for hosting independent of number of titles), purchasing only a few titles from a given vendor can ultimately cost much more than the list price of the book. Some vendors also allow libraries to pay slightly less to \u201cborrow\u201d the book via short-term loan. A purchase model mentioned in the literature, but probably not used too frequently in smaller academic libraries is the approval plan. This type of purchase seems to be mainly a holdover from the more popular print approval plan, in which a library received regular shipments of books for examination and returned the books that were not wanted. This type of purchase model can be timeconsuming; someone would have to take responsibility to examine each title thoroughly on a regular basis. Although this model does allow librarians to tailor purchases to their local curriculum and to pay only for what they believe will be used, it may be an attempt to make new technologies fit old workflows and may not be around for much longer, especially as PDA/DDA plans become more popular PURCHASING E-BOOKS 6 and accessible to libraries of all sizes. For a detailed case study of a large library\u2019s use of e-approval, see \u201cE-approval Plans in Research Libraries\u201d (Pickett, Tabacaru, & Harrell, 2014). Probably the most popular e-book purchase model until now has been the collection purchase. Early collections were put together by regional systems such as Solinet and were generic in nature, appealing to both academic and public libraries. As the e-book market expanded, collections became more focused, first by library type, and then by subject. Now a purchasing librarian can find e-book collections ranging from only a few titles to many thousands, both general and very specific. This type of purchase offers great economy; the books may cost less than a dollar per title in the large collections. The titles are often older and/or less-popular; the publisher thus earns a little more profit from them, and the library in turn gets many titles at a very reasonable price. Some librarians object quite strongl",
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.55221/2572-7478.1406",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "47ae79a71681305eb8f56bde76bc42ce237bc1e8",
+    "externalIds": {
+      "MAG": "2270451203",
+      "CorpusId": 167352724
+    },
+    "url": "https://www.semanticscholar.org/paper/47ae79a71681305eb8f56bde76bc42ce237bc1e8",
+    "title": "Competing in the International Collegiate Sales Competition",
+    "year": 2015,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://scholarworks.wmich.edu/cgi/viewcontent.cgi?article=3628&context=honors_theses&httpsredir=1&referer=, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "145692920",
+        "name": "Christine Cook"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "3d85c1763a85bca1ff8ef307a73b1adc5b36bb24",
+    "externalIds": {
+      "MAG": "2181918586",
+      "CorpusId": 154783945
+    },
+    "url": "https://www.semanticscholar.org/paper/3d85c1763a85bca1ff8ef307a73b1adc5b36bb24",
+    "title": "The Leisurely Office",
+    "year": 2007,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://www.mngt.waikato.ac.nz/ejrot/cmsconference/2007/proceedings/doctoralcolloquium/zhang.pdf, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2026986",
+        "name": "Zhong-Yuan Zhang"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "4829b0bebdc604ff44f7fe352f9cd7b63b94e25b",
+    "externalIds": {
+      "MAG": "2007760736",
+      "DOI": "10.1016/J.STEM.2012.08.008",
+      "CorpusId": 84811742
+    },
+    "url": "https://www.semanticscholar.org/paper/4829b0bebdc604ff44f7fe352f9cd7b63b94e25b",
+    "title": "The Educated Person\u2019s Video Guide to Stem Cells: The History, the Science, the Promise",
+    "year": 2012,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.1016/j.stem.2012.08.008",
+      "status": "BRONZE",
+      "license": "publisher-specific-oa",
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://api.unpaywall.org/v2/10.1016/J.STEM.2012.08.008?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1016/J.STEM.2012.08.008, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2067498658",
+        "name": "Robin Elliott"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": "10.1016/J.STEM.2012.08.008",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "9e571de50d8ea0c93a32d5c04639ce03ce5083c3",
+    "externalIds": {
+      "CorpusId": 43783038
+    },
+    "url": "https://www.semanticscholar.org/paper/9e571de50d8ea0c93a32d5c04639ce03ce5083c3",
+    "title": "TOWARD A THEORY OF NATIONAL MTELLECTUAL PRACTICE by",
+    "year": 2007,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://deepblue.lib.umich.edu/bitstream/handle/2027.42/51327/563.pdf?isAllowed=y&sequence=1, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "144098032",
+        "name": "Ronald Grigor"
+      },
+      {
+        "authorId": "50282986",
+        "name": "Michael D. Kennedy"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "modeling future conversation turns double-turn preferences clarifying questions",
+    "doi": null,
+    "arxiv_id": null
+  },
+  {
+    "paperId": "d6bd903ccfa66a08c73a8c01d54d4d133246d6fe",
+    "externalIds": {
+      "ArXiv": "2406.17513",
+      "DBLP": "conf/emnlp/BortolettoRSB25",
+      "DOI": "10.18653/v1/2025.findings-emnlp.1226",
+      "CorpusId": 270711373
+    },
+    "url": "https://www.semanticscholar.org/paper/d6bd903ccfa66a08c73a8c01d54d4d133246d6fe",
+    "title": "Brittle Minds, Fixable Activations: Understanding Belief Representations in Language Models",
+    "year": 2024,
+    "citationCount": 8,
+    "openAccessPdf": {
+      "url": "https://aclanthology.org/2025.findings-emnlp.1226.pdf",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.17513, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2212867674",
+        "name": "M. Bortoletto"
+      },
+      {
+        "authorId": "2042760408",
+        "name": "Constantin Ruhdorfer"
+      },
+      {
+        "authorId": "2261687709",
+        "name": "Lei Shi"
+      },
+      {
+        "authorId": "3194727",
+        "name": "Andreas Bulling"
+      }
+    ],
+    "abstract": "Despite growing interest in Theory of Mind (ToM) tasks for evaluating language models (LMs), little is known about how LMs internally represent mental states of self and others. Understanding these internal mechanisms is critical - not only to move beyond surface-level performance, but also for model alignment and safety, where subtle misattributions of mental states may go undetected in generated outputs. In this work, we present the first systematic investigation of belief representations in LMs by probing models across different scales, training regimens, and prompts - using control tasks to rule out confounds. Our experiments provide evidence that both model size and fine-tuning substantially improve LMs' internal representations of others' beliefs, which are structured - not mere by-products of spurious correlations - yet brittle to prompt variations. Crucially, we show that these representations can be strengthened: targeted edits to model activations can correct wrong ToM inferences.",
+    "source": "semantic_scholar",
+    "search_query": "language models represent beliefs of self and others probing theory of mind",
+    "doi": "10.18653/v1/2025.findings-emnlp.1226",
+    "arxiv_id": "2406.17513"
+  },
+  {
+    "paperId": "8db97309660d5d234273979562ccf05d068f270d",
+    "externalIds": {
+      "CorpusId": 293074777
+    },
+    "url": "https://www.semanticscholar.org/paper/8db97309660d5d234273979562ccf05d068f270d",
+    "title": "Running Head: PERSPECTIVE-TAKING Teaching Children with Autism a Basic Component Skill of Perspective-Taking",
+    "year": 2018,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: The following paper fields have been elided by the publisher: {'abstract'}. Paper or abstract available at https://aran.library.nuigalway.ie/bitstream/handle/10379/5820/PerspectiveTakingManuscript8_2_10.pdf?isAllowed=y&sequence=4, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "32238773",
+        "name": "Evelyn R. Gould"
+      },
+      {
+        "authorId": "152387761",
+        "name": "Jonathan Tarbox"
+      },
+      {
+        "authorId": "1406660117",
+        "name": "D. O'Hora"
+      },
+      {
+        "authorId": "32069331",
+        "name": "Stephen J. Noone"
+      },
+      {
+        "authorId": "144214257",
+        "name": "Carl J. Hughes"
+      }
+    ],
+    "abstract": null,
+    "source": "semantic_scholar",
+    "search_query": "language models represent beliefs of self and others probing theory of mind",
+    "doi": null,
+    "arxiv_id": null
+  }
+]

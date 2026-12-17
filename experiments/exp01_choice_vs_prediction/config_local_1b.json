@@ -1,0 +1,16 @@
+{
+  "run_id": "A001-local",
+  "note": "Pilot on laptop RTX 5060 (8 GB) while Explorer GPU nodes are down. OLMo-2 1B post-training stages.",
+  "seed": 0,
+  "items": "items_v2.jsonl",
+  "framings": ["act", "act_implied", "reflect"],
+  "out_dir": "D:/github/mech interp/Afterthought/experiments/exp01_choice_vs_prediction/out/A001-local",
+  "dtype": "bfloat16",
+  "gen_max_new_tokens": 200,
+  "models": [
+    {"tag": "1b_base", "hf_id": "allenai/OLMo-2-0425-1B", "chat": false},
+    {"tag": "1b_sft", "hf_id": "allenai/OLMo-2-0425-1B-SFT", "chat": true},
+    {"tag": "1b_dpo", "hf_id": "allenai/OLMo-2-0425-1B-DPO", "chat": true},
+    {"tag": "1b_instruct", "hf_id": "allenai/OLMo-2-0425-1B-Instruct", "chat": true}
+  ]
+}

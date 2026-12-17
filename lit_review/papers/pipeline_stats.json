@@ -1,0 +1,17 @@
+{
+  "total": 3,
+  "downloaded": 3,
+  "download_skipped_no_url": 0,
+  "download_skipped_exists": 0,
+  "download_failed": 0,
+  "converted_pdf": 3,
+  "converted_lw": 0,
+  "convert_failed": 0,
+  "convert_skipped": 0,
+  "ready_files": [
+    "papers\\arxiv_2605.05403.md",
+    "papers\\arxiv_2507.21919v2.md",
+    "papers\\arxiv_2402.06627.md"
+  ],
+  "failed": []
+}

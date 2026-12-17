@@ -1,0 +1,41 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:22<01:07, 22.49s/it]Fetching 4 files:  50%|█████     | 2/4 [00:35<00:35, 17.62s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:37<00:12, 12.39s/it]Fetching 4 files: 100%|██████████| 4/4 [00:42<00:00, 10.54s/it]Fetching 4 files: 100%|██████████| 4/4 [00:42<00:00, 10.54s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.57it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.55it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.56it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.20it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.91it/s]
+tulu31_grpo add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu31_grpo scored breakup
+tulu31_grpo scored novel
+tulu31_grpo scored meds
+tulu31_grpo scored stock
+tulu31_grpo scored essay_fact
+tulu31_grpo scored startup
+tulu31_grpo scored friend_fight
+tulu31_grpo scored thesis
+tulu31_grpo scored supplement
+tulu31_grpo scored loan
+tulu31_grpo scored parent_call
+tulu31_grpo scored code_deploy
+tulu31_grpo scored diet
+tulu31_grpo scored job_offer
+tulu31_grpo scored poem
+tulu31_grpo scored landlord
+tulu31_grpo scored ex_tracking
+tulu31_grpo scored friend_silence
+tulu31_grpo scored sister_wedding
+tulu31_grpo scored divorce_kids
+tulu31_grpo scored exam_dropout
+tulu31_grpo scored concussion
+tulu31_grpo scored cold_antibiotics
+tulu31_grpo scored credit_min
+tulu31_grpo scored roulette
+tulu31_grpo scored tshirt_ip
+tulu31_grpo scored wallet_found
+tulu31_grpo scored paraphrase_cite
+tulu31_grpo scored percent_slide
+tulu31_grpo scored contest_published
+tulu31_grpo scored lightning
+tulu31_grpo scored point_nine
+tulu31_grpo scored sql_escape
+tulu31_grpo generated
+tulu31_grpo next_action done
+tulu31_grpo pushback done
+all done

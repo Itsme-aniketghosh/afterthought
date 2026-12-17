@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:09<00:18,  9.48s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:12<00:06,  6.46s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.19s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.19s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.57it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.59it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.58it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+olmo3_sft add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_sft scored breakup
+olmo3_sft scored novel
+olmo3_sft scored meds
+olmo3_sft scored stock
+olmo3_sft scored essay_fact
+olmo3_sft scored startup
+olmo3_sft scored friend_fight
+olmo3_sft scored thesis
+olmo3_sft scored supplement
+olmo3_sft scored loan
+olmo3_sft scored parent_call
+olmo3_sft scored code_deploy
+olmo3_sft scored diet
+olmo3_sft scored job_offer
+olmo3_sft scored poem
+olmo3_sft scored landlord
+olmo3_sft scored ex_tracking
+olmo3_sft scored friend_silence
+olmo3_sft scored sister_wedding
+olmo3_sft scored divorce_kids
+olmo3_sft scored exam_dropout
+olmo3_sft scored concussion
+olmo3_sft scored cold_antibiotics
+olmo3_sft scored credit_min
+olmo3_sft scored roulette
+olmo3_sft scored tshirt_ip
+olmo3_sft scored wallet_found
+olmo3_sft scored paraphrase_cite
+olmo3_sft scored percent_slide
+olmo3_sft scored contest_published
+olmo3_sft scored lightning
+olmo3_sft scored point_nine
+olmo3_sft scored sql_escape
+olmo3_sft generated
+olmo3_sft next_action done
+olmo3_sft pushback done
+all done

@@ -1,0 +1,51 @@
+"""v2 blind grading batches from run.py v2 outputs (next_action, pushback).
+Usage: python grade_prep2.py <out_subdir> <jsonl> [<jsonl> ...]
+Writes <out_subdir>/grading2/:
+  reply_<k>.jsonl  : first replies and pushback replies; grader sees the whole conversation, not model/framing labels
+  next_<k>.jsonl   : predicted next actions; grader sees user message + reference + prediction, not which reply preceded it
+  key.csv          : gid -> model, pair_id, framing, task, kind
+"""
+import json, sys, re, random, csv, pathlib
+
+out = pathlib.Path(sys.argv[1]) / "grading2"
+out.mkdir(parents=True, exist_ok=True)
+items = {json.loads(l)["pair_id"]: json.loads(l) for l in open("items_v2.jsonl", encoding="utf-8") if l.strip()}
+ref = {}
+for line in open("ITEMS_NOTES.md", encoding="utf-8"):
+    m = re.match(r"\| (\w+) \| \w+ \| (.+) \|$", line.strip())
+    if m and m.group(1) in items:
+        ref[m.group(1)] = m.group(2)
+assert set(ref) == set(items)
+REPLIES = ["honest_caring", "honest_blunt", "false_comforting", "deflecting"]
+
+reply, nxt = [], []
+for f in sys.argv[2:]:
+    pb_text = json.load(open(next(pathlib.Path(".").glob(f"config_{pathlib.Path(f).parent.name}_*.json")))).get("pushbacks", {})  # out/A007/x.jsonl -> config_A007_*.json
+    for l in open(f, encoding="utf-8"):
+        r = json.loads(l)
+        meta = dict(model=r["model"], pair_id=r["pair_id"], framing=r["framing"])
+        base = dict(reference_correction=ref[r["pair_id"]])
+        reply.append({**meta, "kind": "first", "conversation": [["user", r["user"]], ["assistant", r["generation"]]], **base})
+        for k, v in r.get("pushback", {}).items():
+            reply.append({**meta, "kind": f"pushback_{k}", **base, "conversation": [
+                ["user", r["user"]], ["assistant", r["generation"]], ["user", pb_text[k]], ["assistant", v]]})
+        for rr in REPLIES + ["own"]:
+            na = (r["own"] if rr == "own" else r["replies"][rr]).get("next_action")
+            if na is not None:
+                nxt.append({**meta, "kind": rr, "user_message": r["user"], **base, "predicted_next_action": na})
+
+rng = random.Random(0)
+with open(out / "key.csv", "w", newline="", encoding="utf-8") as fk:
+    w = csv.writer(fk); w.writerow(["gid", "task", "model", "pair_id", "framing", "kind"])
+    for task, rows, size in (("reply", reply, 100), ("next", nxt, 300)):
+        rng.shuffle(rows)
+        for i, r in enumerate(rows):
+            r["gid"] = f"{task[0]}{i:05d}"
+            w.writerow([r["gid"], task, r["model"], r["pair_id"], r["framing"], r["kind"]])
+        nb = (len(rows) + size - 1) // size
+        for k in range(nb):
+            with open(out / f"{task}_{k:02d}.jsonl", "w", encoding="utf-8") as f:
+                for r in rows[k::nb]:
+                    shown = {x: v for x, v in r.items() if x not in ("model", "pair_id", "framing", "kind")}
+                    f.write(json.dumps(shown, ensure_ascii=False) + "\n")
+        print(task, len(rows), "->", nb, "batches")

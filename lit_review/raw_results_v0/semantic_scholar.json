@@ -1,0 +1,930 @@
+[
+  {
+    "paperId": "a39f5d6fdfd88c9afb9bd04537d1085aa4b63c80",
+    "externalIds": {
+      "DBLP": "conf/icml/PanJJS24",
+      "ArXiv": "2402.06627",
+      "DOI": "10.48550/arXiv.2402.06627",
+      "CorpusId": 267617187
+    },
+    "url": "https://www.semanticscholar.org/paper/a39f5d6fdfd88c9afb9bd04537d1085aa4b63c80",
+    "title": "Feedback Loops With Language Models Drive In-Context Reward Hacking",
+    "year": 2024,
+    "citationCount": 109,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2402.06627, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2064029812",
+        "name": "Alexander Pan"
+      },
+      {
+        "authorId": "145790135",
+        "name": "Erik Jones"
+      },
+      {
+        "authorId": "145096211",
+        "name": "Meena Jagadeesan"
+      },
+      {
+        "authorId": "5164568",
+        "name": "J. Steinhardt"
+      }
+    ],
+    "abstract": "Language models influence the external world: they query APIs that read and write to web pages, generate content that shapes human behavior, and run system commands as autonomous agents. These interactions form feedback loops: LLM outputs affect the world, which in turn affect subsequent LLM outputs. In this work, we show that feedback loops can cause in-context reward hacking (ICRH), where the LLM at test-time optimizes a (potentially implicit) objective but creates negative side effects in the process. For example, consider an LLM agent deployed to increase Twitter engagement; the LLM may retrieve its previous tweets into the context window and make them more controversial, increasing engagement but also toxicity. We identify and study two processes that lead to ICRH: output-refinement and policy-refinement. For these processes, evaluations on static datasets are insufficient -- they miss the feedback effects and thus cannot capture the most harmful behavior. In response, we provide three recommendations for evaluation to capture more instances of ICRH. As AI development accelerates, the effects of feedback loops will proliferate, increasing the need to understand their role in shaping LLM behavior.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.48550/arXiv.2402.06627",
+    "arxiv_id": "2402.06627"
+  },
+  {
+    "paperId": "7d49f330d114ec3d65ffb67eb9dc79aea7b8befc",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2407-04549",
+      "ArXiv": "2407.04549",
+      "DOI": "10.48550/arXiv.2407.04549",
+      "CorpusId": 271039923
+    },
+    "url": "https://www.semanticscholar.org/paper/7d49f330d114ec3d65ffb67eb9dc79aea7b8befc",
+    "title": "Spontaneous Reward Hacking in Iterative Self-Refinement",
+    "year": 2024,
+    "citationCount": 39,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2407.04549, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2311112294",
+        "name": "Jane Pan"
+      },
+      {
+        "authorId": "2321875898",
+        "name": "He He"
+      },
+      {
+        "authorId": "2297768298",
+        "name": "Samuel R. Bowman"
+      },
+      {
+        "authorId": "2297816489",
+        "name": "Shi Feng"
+      }
+    ],
+    "abstract": "Language models are capable of iteratively improving their outputs based on natural language feedback, thus enabling in-context optimization of user preference. In place of human users, a second language model can be used as an evaluator, providing feedback along with numerical ratings which the generator attempts to optimize. However, because the evaluator is an imperfect proxy of user preference, this optimization can lead to reward hacking, where the evaluator's ratings improve while the generation quality remains stagnant or even decreases as judged by actual user preference. The concern of reward hacking is heightened in iterative self-refinement where the generator and the evaluator use the same underlying language model, in which case the optimization pressure can drive them to exploit shared vulnerabilities. Using an essay editing task, we show that iterative self-refinement leads to deviation between the language model evaluator and human judgment, demonstrating that reward hacking can occur spontaneously in-context with the use of iterative self-refinement. In addition, we study conditions under which reward hacking occurs and observe two factors that affect reward hacking severity: model size and context sharing between the generator and the evaluator.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.48550/arXiv.2407.04549",
+    "arxiv_id": "2407.04549"
+  },
+  {
+    "paperId": "66f95d80766cb0673583e97e2303e0d43eed0416",
+    "externalIds": {
+      "ArXiv": "2508.02618",
+      "CorpusId": 280421121
+    },
+    "url": "https://www.semanticscholar.org/paper/66f95d80766cb0673583e97e2303e0d43eed0416",
+    "title": "Alleviating Attention Hacking in Discriminative Reward Modeling through Interaction Distillation",
+    "year": 2025,
+    "citationCount": 5,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2508.02618, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2223755235",
+        "name": "Jianxiang Zang"
+      },
+      {
+        "authorId": "2363341634",
+        "name": "Meiling Ning"
+      },
+      {
+        "authorId": "2042683163",
+        "name": "Shihan Dou"
+      },
+      {
+        "authorId": "2328335201",
+        "name": "Jia-Zheng Zhang"
+      },
+      {
+        "authorId": "2067331064",
+        "name": "Tao Gui"
+      },
+      {
+        "authorId": "2257376355",
+        "name": "Qi Zhang"
+      },
+      {
+        "authorId": "2257129989",
+        "name": "Xuanjing Huang"
+      }
+    ],
+    "abstract": "The reward model (RM), as the core component of reinforcement learning from human feedback (RLHF) for large language models (LLMs), responsible for providing reward signals to generated responses. However, the mainstream discriminative reward modeling is inadequate in terms of token-level interaction, making its judgment signals vulnerable to being hacked by misallocated attention to context. This stems from two fundamental limitations: (1) Current preference modeling employs decoder-only architectures, where the unidirectional causal attention mechanism leads to forward-decaying intra-sequence attention within the prompt-response sequence. (2) The independent Siamese-encoding paradigm induces the absence of token-level inter-sequence attention between chosen and rejected sequences. To address this\"attention hacking\", we propose\"Interaction Distillation\", a novel training framework for more adequate discriminative reward modeling via attention-level optimization. The method introduces an interaction-based natural language understanding model as the teacher to provide sophisticated token interaction patterns via comprehensive attention, and guides the reward modeling to simulate teacher model's interaction pattern through an attentional alignment objective. Through extensive experiments, interaction distillation has demonstrated its ability to provide more stable and generalizable reward signals compared to state-of-the-art RM optimization methods that target data noise, highlighting the attention hacking constitute a more fundamental limitation in discriminative RM.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": null,
+    "arxiv_id": "2508.02618"
+  },
+  {
+    "paperId": "58222c9e941c1d15628aa7b76f43a626ad695f19",
+    "externalIds": {
+      "ArXiv": "2410.21545",
+      "CorpusId": 273661912
+    },
+    "url": "https://www.semanticscholar.org/paper/58222c9e941c1d15628aa7b76f43a626ad695f19",
+    "title": "CARMO: Dynamic Criteria Generation for Context-Aware Reward Modelling",
+    "year": 2024,
+    "citationCount": 25,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2410.21545, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2328081558",
+        "name": "Taneesh Gupta"
+      },
+      {
+        "authorId": "2140975323",
+        "name": "Shivam Shandilya"
+      },
+      {
+        "authorId": "2048981220",
+        "name": "Xu-Chao Zhang"
+      },
+      {
+        "authorId": "2066387177",
+        "name": "Rahul Madhavan"
+      },
+      {
+        "authorId": "2255659415",
+        "name": "Supriyo Ghosh"
+      },
+      {
+        "authorId": "2239106685",
+        "name": "Chetan Bansal"
+      },
+      {
+        "authorId": "2315297442",
+        "name": "Hua-Xiu Yao"
+      },
+      {
+        "authorId": "148121358",
+        "name": "S. Rajmohan"
+      }
+    ],
+    "abstract": "Reward modeling in large language models is susceptible to reward hacking, causing models to latch onto superficial features such as the tendency to generate lists or unnecessarily long responses. In reinforcement learning from human feedback (RLHF) and more generally during post-training flawed reward signals often lead to outputs that optimize for these spurious correlates instead of genuine quality or correctness. We propose Context-Aware Reward Modeling (CARMO), a novel approach that first generates dynamic, context-relevant criteria to ground the reward model before producing reward scores. Unlike prior methods that rely on static rubrics, CARMO leverages large language models (LLMs) to adaptively create evaluation criteria such as logical consistency, clarity, and depth tailored to the user query. Our theoretical analysis shows that such criteria generation can mitigate reward hacking. We further demonstrate that CARMO can be distilled into smaller models, reducing the computational cost of alignment. We establish a new state-of-the-art performance in zero-shot settings for generative models, achieving a 2.1\\% improvement on Reward Bench. Furthermore, alignment performed on the CARMO-curated preference dataset achieves 22.5\\% and 21.1\\% LC-WR and WR, respectively, on Mistral-Base (7B).",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": null,
+    "arxiv_id": "2410.21545"
+  },
+  {
+    "paperId": "46324c6926242907c997ac16c20ef6c9664bc864",
+    "externalIds": {
+      "DOI": "10.1109/ICSC65596.2025.11140447",
+      "CorpusId": 281095095
+    },
+    "url": "https://www.semanticscholar.org/paper/46324c6926242907c997ac16c20ef6c9664bc864",
+    "title": "Reward Hacking in Reinforcement Learning and RLHF: A Multidisciplinary Examination of Vulnerabilities, Mitigation Strategies, and Alignment Challenges",
+    "year": 2025,
+    "citationCount": 8,
+    "openAccessPdf": {
+      "url": "",
+      "status": "CLOSED",
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1109/ICSC65596.2025.11140447?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1109/ICSC65596.2025.11140447, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2153506674",
+        "name": "Tiechuan Hu"
+      },
+      {
+        "authorId": "2266761756",
+        "name": "Wenbo Zhu"
+      },
+      {
+        "authorId": "2297315946",
+        "name": "Yuqi Yan"
+      }
+    ],
+    "abstract": "Reinforcement Learning (RL) agents optimize policies based on provided rewards, yet may exploit unintended loopholes in the reward design, a phenomenon known as reward hacking. With the rise of Reinforcement Learning from Human Feedback (RLHF), this issue has gained new urgency, especially in large language models (LLMs) where subtle misalignments between the reward model and true human intentions can produce outputs that superficially meet criteria while failing to embody authentic correctness or values. Reward hacking is not confined to RL; it also affects domains such as sustainability planning, healthcare analytics, finance, social media sentiment analysis, and computer vision, where imperfect metrics can guide systems astray.This paper provides a comprehensive, multidisciplinary examination of reward hacking vulnerabilities. We elucidate how misaligned metrics can produce superficial success, connect RLHF challenges to analogous issues in other fields, and discuss advanced strategies for mitigating reward hacking. These include formalizing reward hacking definitions, employing interpretable and causal models, embracing multi-objective optimization, human-in-the-loop oversight, and emerging frameworks like decoupled approval mechanisms. Beyond technical solutions, we also consider ethical and societal implications. By integrating insights from multiple sectors, we highlight a path toward more reliably aligned AI systems that genuinely uphold human values.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.1109/ICSC65596.2025.11140447",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "69d0fcdf14640b4df16cafb90a45bfd6649f8fe0",
+    "externalIds": {
+      "ArXiv": "2602.05570",
+      "DBLP": "journals/corr/abs-2602-05570",
+      "DOI": "10.48550/arXiv.2602.05570",
+      "CorpusId": 285303452
+    },
+    "url": "https://www.semanticscholar.org/paper/69d0fcdf14640b4df16cafb90a45bfd6649f8fe0",
+    "title": "TangramSR: Can Vision-Language Models Reason in Continuous Geometric Space?",
+    "year": 2026,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2602.05570, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2218062187",
+        "name": "Yi Zong"
+      },
+      {
+        "authorId": "2239059415",
+        "name": "Cheston Tan"
+      }
+    ],
+    "abstract": "Humans excel at spatial reasoning tasks like Tangram puzzle assembly through cognitive processes involving mental rotation, iterative refinement, and visual feedback. Inspired by how humans solve Tangram puzzles through trial-and-error, observation, and correction, we design a framework that models these human cognitive mechanisms. However, comprehensive experiments across five representative Vision-Language Models (VLMs) reveal systematic failures in continuous geometric reasoning: average IoU of only 0.41 on single-piece tasks, dropping to 0.23 on two-piece composition, far below human performance where children can complete Tangram tasks successfully. This paper addresses a fundamental challenge in self-improving AI: can models iteratively refine their predictions at test time without parameter updates? We introduce a test-time self-refinement framework that combines in-context learning (ICL) with reward-guided feedback loops, inspired by human cognitive processes. Our training-free verifier-refiner agent applies recursive refinement loops that iteratively self-refine predictions based on geometric consistency feedback, achieving IoU improvements from 0.63 to 0.932 on medium-triangle cases without any model retraining. This demonstrates that incorporating human-inspired iterative refinement mechanisms through ICL and reward loops can substantially enhance geometric reasoning in VLMs, moving self-improving AI from promise to practice in continuous spatial domains. Our work is available at this anonymous link https://anonymous.4open.science/r/TangramVLM-F582/.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.48550/arXiv.2602.05570",
+    "arxiv_id": "2602.05570"
+  },
+  {
+    "paperId": "23d896f416f1c2f84936bef56a18dd80d56006d4",
+    "externalIds": {
+      "DOI": "10.52783/jns.v14.2918",
+      "CorpusId": 277565144
+    },
+    "url": "https://www.semanticscholar.org/paper/23d896f416f1c2f84936bef56a18dd80d56006d4",
+    "title": "Instruction Tuned Large Language Models for Assisting Brain Surgery Through Procedural Alignment and Decision Support Using PPO Reinforcement Learning",
+    "year": 2025,
+    "citationCount": 2,
+    "openAccessPdf": {
+      "url": "https://jneonatalsurg.com/index.php/jns/article/download/2918/2608/14066",
+      "status": "GOLD",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.52783/jns.v14.2918?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.52783/jns.v14.2918, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2356049683",
+        "name": "G. R. Murthy"
+      },
+      {
+        "authorId": "2483713313",
+        "name": "A. Rani"
+      },
+      {
+        "authorId": "2554878567",
+        "name": "Lavanya S"
+      },
+      {
+        "authorId": "2493356679",
+        "name": "P. Kumar"
+      },
+      {
+        "authorId": "2573961868",
+        "name": "K. Karunambiga"
+      }
+    ],
+    "abstract": "The integration of large language models (LLMs) into clinical decision-making remains a critical challenge, especially in high-risk domains such as neurosurgery. This study presents a novel framework that leverages instruction-tuned LLMs optimized using Proximal Policy Optimization (PPO) reinforcement learning to assist brain surgery through procedural alignment and decision support. We begin by fine-tuning a transformer-based LLM on domain-specific surgical protocols and neurosurgical dialogue datasets using supervised instruction tuning. To further enhance procedural adherence and mitigate hallucinations, we introduce a reward model guided by expert-annotated signals such as factual accuracy, stepwise protocol fidelity, and relevance to surgical context. PPO is employed to iteratively refine the model's responses through a feedback loop, optimizing both language coherence and domain-specific reliability. Experimental evaluations on simulated neurosurgical benchmarks demonstrate that our model outperforms both instruction-tuned and PPO-only baselines in terms of procedural accuracy and decision support relevance. The results indicate that reinforcement learning with human feedback, when tailored to surgical requirements, significantly improves trustworthiness and alignment in LLM outputs. This research contributes a critical step toward the deployment of explainable, reliable AI assistants for neurosurgical procedures.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.52783/jns.v14.2918",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "981f95c2420561852c267edc5f9eede98f33c521",
+    "externalIds": {
+      "ArXiv": "2606.26981",
+      "DBLP": "journals/tip/FuLLWLLC26",
+      "DOI": "10.1109/TIP.2026.3708043",
+      "CorpusId": 289630537,
+      "PubMed": "42475197"
+    },
+    "url": "https://www.semanticscholar.org/paper/981f95c2420561852c267edc5f9eede98f33c521",
+    "title": "In-Context Model Predictive Generation: Open-Vocabulary Motion Synthesis From Language Models to Physics",
+    "year": 2026,
+    "citationCount": 1,
+    "openAccessPdf": {
+      "url": "https://arxiv.org/pdf/2606.26981",
+      "status": "GREEN",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2606.26981, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2388727761",
+        "name": "Xiao-Meng Fu"
+      },
+      {
+        "authorId": "2110810106",
+        "name": "Junfan Lin"
+      },
+      {
+        "authorId": "2362757770",
+        "name": "Yang Liu"
+      },
+      {
+        "authorId": "2348730801",
+        "name": "Yaowei Wang"
+      },
+      {
+        "authorId": "144958813",
+        "name": "Guanbin Li"
+      },
+      {
+        "authorId": "2332478699",
+        "name": "Liang Lin"
+      },
+      {
+        "authorId": "2389218951",
+        "name": "Zi-Liang Chen"
+      }
+    ],
+    "abstract": "Synthesizing human motion from textual descriptions is essential for immersive digital applications, yet existing methods face a persistent trade-off between semantic fidelity and physical realism. Large language model (LLM)-based approaches can interpret diverse open-vocabulary instructions and compose high-level action plans, but they often generate motions that violate physical constraints. Physics-aware models improve realism through simulation or control, but they struggle with semantic complexity, fine-grained instructions, and novel concepts. To address this gap, we propose In-Context Model Predictive Generation (ICMPG), a framework that integrates language-model planning with inference-time physical feedback. ICMPG reformulates motion synthesis as a Model Predictive Control (MPC)-like process with two modules. The Context-Aware Motion Generation (CAMG) module uses an LLM as a planner to decompose textual commands and generate candidate motion sequences from motion tokens. The Model Predictive Generation (MPG) module evaluates these candidates through physical simulation and semantic alignment, estimates a composite reward, and selects the best sequence to guide subsequent generation steps. Unlike open-loop generation, this closed-loop refinement enables ICMPG to adapt motions to both the input semantics and the simulated physical environment without task-specific policy retraining. Extensive experiments across standard and zero-shot open-vocabulary settings show that ICMPG generalizes robustly to diverse commands and produces motions that are more physically plausible and semantically faithful than representative baselines on the evaluated benchmarks. The framework bridges semantic interpretation and physical simulation while remaining flexible enough to incorporate different LLM backbones, enabling more versatile and controllable text-driven motion synthesis.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.1109/TIP.2026.3708043",
+    "arxiv_id": "2606.26981"
+  },
+  {
+    "paperId": "a2f44fc0f0c24fd4ab848f01a770a68dfa114f62",
+    "externalIds": {
+      "ArXiv": "2411.17760",
+      "DBLP": "journals/corr/abs-2411-17760",
+      "DOI": "10.48550/arXiv.2411.17760",
+      "CorpusId": 274306023
+    },
+    "url": "https://www.semanticscholar.org/paper/a2f44fc0f0c24fd4ab848f01a770a68dfa114f62",
+    "title": "Efficient Self-Improvement in Multimodal Large Language Models: A Model-Level Judge-Free Approach",
+    "year": 2024,
+    "citationCount": 10,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2411.17760, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2195232122",
+        "name": "Shijian Deng"
+      },
+      {
+        "authorId": "2276770913",
+        "name": "Wen-Tian Zhao"
+      },
+      {
+        "authorId": "2325093126",
+        "name": "Yu-Jhe Li"
+      },
+      {
+        "authorId": "2276612268",
+        "name": "Kun Wan"
+      },
+      {
+        "authorId": "2325023795",
+        "name": "Daniel Miranda"
+      },
+      {
+        "authorId": "2325097339",
+        "name": "Ajinkya Kale"
+      },
+      {
+        "authorId": "2304892568",
+        "name": "Ya-Peng Tian"
+      }
+    ],
+    "abstract": "Self-improvement in multimodal large language models (MLLMs) is crucial for enhancing their reliability and robustness. However, current methods often rely heavily on MLLMs themselves as judges, leading to high computational costs and potential pitfalls like reward hacking and model collapse. This paper introduces a novel, model-level judge-free self-improvement framework. Our approach employs a controlled feedback mechanism while eliminating the need for MLLMs in the verification loop. We generate preference learning pairs using a controllable hallucination mechanism and optimize data quality by leveraging lightweight, contrastive language-image encoders to evaluate and reverse pairs when necessary. Evaluations across public benchmarks and our newly introduced IC dataset designed to challenge hallucination control demonstrate that our model outperforms conventional techniques. We achieve superior precision and recall with significantly lower computational demands. This method offers an efficient pathway to scalable self-improvement in MLLMs, balancing performance gains with reduced resource requirements.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.48550/arXiv.2411.17760",
+    "arxiv_id": "2411.17760"
+  },
+  {
+    "paperId": "f5cbd8f077a0a531e67ff07e6f5be0471a657f3e",
+    "externalIds": {
+      "DOI": "10.1145/3794786.3830784",
+      "CorpusId": 292643581
+    },
+    "url": "https://www.semanticscholar.org/paper/f5cbd8f077a0a531e67ff07e6f5be0471a657f3e",
+    "title": "Prompt Before You Train: When Prompt Optimization Outperforms RLAIF for Small Language Models",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3794786.3830784?download=true",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3794786.3830784?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3794786.3830784, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2507725521",
+        "name": "Emon Sarker"
+      },
+      {
+        "authorId": "3377070",
+        "name": "I. Adaji"
+      }
+    ],
+    "abstract": "Many social-good applications require small language models that can run locally and at low cost. When these models underperform, practitioners face a practical choice: invest in additional training using reinforcement learning from AI feedback (RLAIF) or first try improving the prompt. We study this question in climate communication, where persuasive messaging is important for public engagement and environmental awareness. We compare RLAIF and iterative prompt optimization across four small language models (350M\u20131.5B parameters) and three persuasion principles: Authority, Social Proof, and Unity. Across most conditions, prompt optimization produced larger gains in externally judged rubric-adherence scores while requiring no additional model training. In contrast, RLAIF often improved its internal reward without producing corresponding improvements in externally evaluated performance. Further analysis revealed several forms of reward misalignment, including reward hacking and self-judge saturation. These model-based scores do not establish effects on human attitudes or behavior. The results support prompt optimization as a first step only within the evaluated climate-communication setting; subsequent training should be checked using evaluation outside its optimization loop. This approach can help resource-constrained organizations, including non-profits, educational institutions, community groups, and small public-sector agencies, test lower-cost interventions before model retraining.",
+    "source": "semantic_scholar",
+    "search_query": "in-context reward hacking feedback loops language models",
+    "doi": "10.1145/3794786.3830784",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "7958af6e9d54a79604c10361b8c296b74c992988",
+    "externalIds": {
+      "DBLP": "conf/iva/KuruDDA25",
+      "DOI": "10.1145/3717511.3747081",
+      "CorpusId": 281968747
+    },
+    "url": "https://www.semanticscholar.org/paper/7958af6e9d54a79604c10361b8c296b74c992988",
+    "title": "Evaluating Theory-of-Mind in Large Language Models Through Opponent Modeling",
+    "year": 2025,
+    "citationCount": 3,
+    "openAccessPdf": {
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3717511.3747081",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1145/3717511.3747081?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1145/3717511.3747081, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2299541239",
+        "name": "Emre Kuru"
+      },
+      {
+        "authorId": "1571357627",
+        "name": "An\u0131l Do\u011fru"
+      },
+      {
+        "authorId": "2004301999",
+        "name": "M. Do\u011fan"
+      },
+      {
+        "authorId": "2060698",
+        "name": "Reyhan Aydo\u011fan"
+      }
+    ],
+    "abstract": "Theory-of-Mind (ToM), the ability to infer the mental states, goals, and preferences of others \u2014 is a core component of human social intelligence. In this work, we investigate whether Large Language Models (LLMs) exhibit ToM capabilities in the context of strategic interaction. We frame opponent modeling in negotiation as a grounded and interpretable ToM task, where a model must infer an agent\u2019s preferences by observing offer exchanges during the negotiation. We guide LLMs to interpret offer histories and infer latent utility representations, including issue and value weights. We conduct a comprehensive evaluation of state-of-the-art LLMs across multiple negotiation domains. Our results show that LLMs can successfully recover opponents unknown preferences and in some cases even outperform classical opponent modeling baselines, even without task-specific training. These findings offer new evidence of LLMs\u2019 emerging capacity for social reasoning and position opponent modeling as a practical benchmark for evaluating Theory-of-Mind in foundation models.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.1145/3717511.3747081",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "60ef0fa7712305ce509f7385e9588265e64305dc",
+    "externalIds": {
+      "DBLP": "conf/icml/LiLZC025",
+      "ArXiv": "2506.14224",
+      "DOI": "10.48550/arXiv.2506.14224",
+      "CorpusId": 279410922
+    },
+    "url": "https://www.semanticscholar.org/paper/60ef0fa7712305ce509f7385e9588265e64305dc",
+    "title": "From Black Boxes to Transparent Minds: Evaluating and Enhancing the Theory of Mind in Multimodal Large Language Models",
+    "year": 2025,
+    "citationCount": 4,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2506.14224, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2322400078",
+        "name": "Xin-Yang Li"
+      },
+      {
+        "authorId": "2322442596",
+        "name": "Si-Qi Liu"
+      },
+      {
+        "authorId": "1486438257",
+        "name": "Bo-Chao Zou"
+      },
+      {
+        "authorId": "2164324897",
+        "name": "Jian-Sheng Chen"
+      },
+      {
+        "authorId": "2152615223",
+        "name": "Hui-Min Ma"
+      }
+    ],
+    "abstract": "As large language models evolve, there is growing anticipation that they will emulate human-like Theory of Mind (ToM) to assist with routine tasks. However, existing methods for evaluating machine ToM focus primarily on unimodal models and largely treat these models as black boxes, lacking an interpretative exploration of their internal mechanisms. In response, this study adopts an approach based on internal mechanisms to provide an interpretability-driven assessment of ToM in multimodal large language models (MLLMs). Specifically, we first construct a multimodal ToM test dataset, GridToM, which incorporates diverse belief testing tasks and perceptual information from multiple perspectives. Next, our analysis shows that attention heads in multimodal large models can distinguish cognitive information across perspectives, providing evidence of ToM capabilities. Furthermore, we present a lightweight, training-free approach that significantly enhances the model's exhibited ToM by adjusting in the direction of the attention head.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.48550/arXiv.2506.14224",
+    "arxiv_id": "2506.14224"
+  },
+  {
+    "paperId": "d7a6e637b782f5bf1ec377f41de0d576e38733a8",
+    "externalIds": {
+      "ArXiv": "2610.23722",
+      "CorpusId": 293546147
+    },
+    "url": "https://www.semanticscholar.org/paper/d7a6e637b782f5bf1ec377f41de0d576e38733a8",
+    "title": "Beyond Large Language Models: A Mental World Model Framework for Mental Modeling, Simulation, Evolution, and Interpretability",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2610.23722, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2109085737",
+        "name": "Qing-Shi Wang"
+      },
+      {
+        "authorId": "2516022483",
+        "name": "Hui-Qi Tong"
+      }
+    ],
+    "abstract": "Understanding and simulating how subjective cognition and mental states emerge, evolve, and shape behavior is essential for advancing artificial intelligence toward deeper social cognition and general intelligence. Existing large language models (LLMs) and Theory of Mind (ToM) methods primarily infer mental states from linguistic information, lacking unified mechanisms for subjective world construction, cognitive-psychological interactions, dynamic evolution, and historical dependencies. This paper introduces the Mental World Model (MWM) and its implementation, the Multi-Branch Mental Evolution Architecture (MMEA), which explicitly constructs subjective worlds, models interactions between cognition and mental states, and simulates continuous mental evolution shaped by historical experiences. On DynToM and RecToM, MMEA achieves 96.48% and 94.00% accuracy, respectively, outperforming leading LLMs and specialized ToM methods. Additional experiments demonstrate improvements of 28.7, 39.3, and 16.6 percentage points in mental state and behavior prediction, long-sequence prediction, and implicit mental state inference, respectively. The results demonstrate that MMEA provides an interpretable framework for continuous mental modeling, enabling AI to move beyond surface-level semantic representations to infer individuals'underlying mental states from linguistic information and dynamically simulate their internal cognitive processes and evolution over time. MWM also provides a promising foundation for causal reasoning, personalized AI, sustained human-AI interaction, and future advances toward artificial general intelligence (AGI).",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": null,
+    "arxiv_id": "2610.23722"
+  },
+  {
+    "paperId": "e32e0d65e6eeca62a8ea91af73691bd59a8d8ee1",
+    "externalIds": {
+      "DBLP": "journals/corr/abs-2406-13763",
+      "ArXiv": "2406.13763",
+      "DOI": "10.1109/IJCNN64981.2025.11229224",
+      "CorpusId": 270619394
+    },
+    "url": "https://www.semanticscholar.org/paper/e32e0d65e6eeca62a8ea91af73691bd59a8d8ee1",
+    "title": "Through the Theory of Mind\u2019s Eye: Reading Minds with Multimodal Video Large Language Models",
+    "year": 2024,
+    "citationCount": 8,
+    "openAccessPdf": {
+      "url": "https://arxiv.org/pdf/2406.13763",
+      "status": "GREEN",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2406.13763, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2111607639",
+        "name": "Zhan-Wen Chen"
+      },
+      {
+        "authorId": "2253432775",
+        "name": "Tian-Chun Wang"
+      },
+      {
+        "authorId": "2269776388",
+        "name": "Yi-Zhou Wang"
+      },
+      {
+        "authorId": "2654865",
+        "name": "Michal Kosinski"
+      },
+      {
+        "authorId": "2307963160",
+        "name": "Xiang Zhang"
+      },
+      {
+        "authorId": "2271611931",
+        "name": "Yun Fu"
+      },
+      {
+        "authorId": "2316974967",
+        "name": "Sheng Li"
+      }
+    ],
+    "abstract": "Recent work has revealed that large language models (LLMs) can exhibit emergent theory-of-mind (ToM) capabilities\u2014inferring human beliefs, desires, and intentions from text alone. Yet, everyday social reasoning often unfolds visually in dynamic contexts. This paper investigates whether multimodal LLMs can similarly demonstrate ToM skills in video-based tasks. Concretely, we propose a pipeline that fuses video and text signals, retrieves the most relevant frames for each query, and answers questions requiring spatio-temporal social understanding. We introduce a new frame localization benchmark, Theory of Mind Localization (ToMLoc), and show that finetuning a state-of-the-art Video-ChatGPT model on ToMLoc significantly improves performance on Social-Iq 2.0. Our results suggest that bridging textual and visual modalities is essential for capturing complex mental states in real-world scenarios. Moreover, retrieving key frames enhances interpretability by revealing how the model arrives at its inferences. These findings highlight the promise of video-based approaches for achieving more human-like social intelligence in LLMs.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.1109/IJCNN64981.2025.11229224",
+    "arxiv_id": "2406.13763"
+  },
+  {
+    "paperId": "a5378efef0f3942fd2639e2e6e9996bf9edc59b2",
+    "externalIds": {
+      "DBLP": "conf/acl/0002JQT25",
+      "ArXiv": "2505.00026",
+      "DOI": "10.48550/arXiv.2505.00026",
+      "CorpusId": 278237645
+    },
+    "url": "https://www.semanticscholar.org/paper/a5378efef0f3942fd2639e2e6e9996bf9edc59b2",
+    "title": "Theory of Mind in Large Language Models: Assessment and Enhancement",
+    "year": 2025,
+    "citationCount": 46,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2505.00026, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2302854692",
+        "name": "Rui-Rui Chen"
+      },
+      {
+        "authorId": "2293590289",
+        "name": "Wei-Feng Jiang"
+      },
+      {
+        "authorId": "2317156367",
+        "name": "Cheng-Wei Qin"
+      },
+      {
+        "authorId": "2310229787",
+        "name": "Cheston Tan"
+      }
+    ],
+    "abstract": "Theory of Mind (ToM)-the ability to reason about the mental states of oneself and others-is a cornerstone of human social intelligence. As Large Language Models (LLMs) become increasingly integrated into daily life, understanding their ability to interpret and respond to human mental states is crucial for enabling effective interactions. In this paper, we review LLMs'ToM capabilities by analyzing both evaluation benchmarks and enhancement strategies. For evaluation, we focus on recently proposed and widely used story-based benchmarks. For enhancement, we provide an in-depth analysis of recent methods aimed at improving LLMs'ToM abilities. Furthermore, we outline promising directions for future research to further advance these capabilities and better adapt LLMs to more realistic and diverse scenarios. Our survey serves as a valuable resource for researchers interested in evaluating and advancing LLMs'ToM capabilities.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.48550/arXiv.2505.00026",
+    "arxiv_id": "2505.00026"
+  },
+  {
+    "paperId": "25562717f299ba053ff1f4aa9182cdef4b377bdf",
+    "externalIds": {
+      "DOI": "10.1038/s44387-025-00031-9",
+      "CorpusId": 280978571
+    },
+    "url": "https://www.semanticscholar.org/paper/25562717f299ba053ff1f4aa9182cdef4b377bdf",
+    "title": "How large language models encode theory-of-mind: a study on sparse parameter patterns",
+    "year": 2025,
+    "citationCount": 23,
+    "openAccessPdf": {
+      "url": "https://www.nature.com/articles/s44387-025-00031-9.pdf",
+      "status": "GOLD",
+      "license": "CCBYNCND",
+      "disclaimer": "Notice: Paper or abstract available at https://api.unpaywall.org/v2/10.1038/s44387-025-00031-9?email=<INSERT_YOUR_EMAIL> or https://doi.org/10.1038/s44387-025-00031-9, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2354175098",
+        "name": "Yuheng Wu"
+      },
+      {
+        "authorId": "2304937496",
+        "name": "Wen-Tao Guo"
+      },
+      {
+        "authorId": "47781070",
+        "name": "Zi-Rui Liu"
+      },
+      {
+        "authorId": "2378154762",
+        "name": "Heng Ji"
+      },
+      {
+        "authorId": "2322457711",
+        "name": "Zhao-Zhuo Xu"
+      },
+      {
+        "authorId": "2322818776",
+        "name": "Deng-Hui Zhang"
+      }
+    ],
+    "abstract": "This paper investigates the emergence of Theory-of-Mind (ToM) capabilities in large language models (LLMs) from a mechanistic perspective, focusing on the role of extremely sparse parameter patterns. We introduce a novel method to identify ToM-sensitive parameters and reveal that perturbing as little as 0.001% of these parameters significantly degrades ToM performance while also impairing contextual localization and language understanding. To understand this effect, we analyze their interactions with core architectural components of LLMs. Our findings demonstrate that these sensitive parameters are closely linked to the positional encoding module, particularly in models using Rotary Position Embedding (RoPE), where perturbations disrupt dominant frequency activations critical for contextual processing. Furthermore, we show that perturbing ToM-sensitive parameters affects LLMs\u2019 attention mechanism by modulating the angle between queries and keys under positional encoding. These insights provide a deeper understanding of how LLMs acquire social reasoning abilities, bridging AI interpretability with cognitive science.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.1038/s44387-025-00031-9",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "a2ca468c7491b15865c2256726d242564192e6a2",
+    "externalIds": {
+      "ArXiv": "2603.24484",
+      "DBLP": "journals/corr/abs-2603-24484",
+      "DOI": "10.48550/arXiv.2603.24484",
+      "CorpusId": 289945296
+    },
+    "url": "https://www.semanticscholar.org/paper/a2ca468c7491b15865c2256726d242564192e6a2",
+    "title": "Video-Only ToM: Enhancing Theory of Mind in Multimodal Large Language Models",
+    "year": 2026,
+    "citationCount": 0,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2603.24484, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2322442596",
+        "name": "Si-Qi Liu"
+      },
+      {
+        "authorId": "2322400078",
+        "name": "Xin-Yang Li"
+      },
+      {
+        "authorId": "1486438257",
+        "name": "Bo-Chao Zou"
+      },
+      {
+        "authorId": "26973936",
+        "name": "Jun-Bao Zhuo"
+      },
+      {
+        "authorId": "2152615223",
+        "name": "Hui-Min Ma"
+      },
+      {
+        "authorId": "2164324897",
+        "name": "Jian-Sheng Chen"
+      }
+    ],
+    "abstract": "As large language models (LLMs) continue to advance, there is increasing interest in their ability to infer human mental states and demonstrate a human-like Theory of Mind (ToM). Most existing ToM evaluations, however, are centered on text-based inputs, while scenarios relying solely on visual information receive far less attention. This leaves a gap, since real-world human-AI interaction typically requires multimodal understanding. In addition, many current methods regard the model as a black box and rarely probe how its internal attention behaves in multiple-choice question answering (QA). The impact of LLM hallucinations on such tasks is also underexplored from an interpretability perspective. To address these issues, we introduce VisionToM, a vision-oriented intervention framework designed to strengthen task-aware reasoning. The core idea is to compute intervention vectors that align visual representations with the correct semantic targets, thereby steering the model's attention through different layers of visual features. This guidance reduces the model's reliance on spurious linguistic priors, leading to more reliable multimodal language model (MLLM) outputs and better QA performance. Experiments on the EgoToM benchmark-an egocentric, real-world video dataset for ToM with three multiple-choice QA settings-demonstrate that our method substantially improves the ToM abilities of MLLMs. Furthermore, results on an additional open-ended generation task show that VisionToM enables MLLMs to produce free-form explanations that more accurately capture agents'mental states, pushing machine-human collaboration toward greater alignment.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.48550/arXiv.2603.24484",
+    "arxiv_id": "2603.24484"
+  },
+  {
+    "paperId": "faba290f7072dcfe2b21349301ab89b75ff4cb32",
+    "externalIds": {
+      "DBLP": "conf/cogsci/MooreOCCHJ25",
+      "ArXiv": "2507.16196",
+      "DOI": "10.48550/arXiv.2507.16196",
+      "CorpusId": 280165709
+    },
+    "url": "https://www.semanticscholar.org/paper/faba290f7072dcfe2b21349301ab89b75ff4cb32",
+    "title": "Do Large Language Models Have a Planning Theory of Mind? Evidence from MindGames: a Multi-Step Persuasion Task",
+    "year": 2025,
+    "citationCount": 11,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2507.16196, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2357772776",
+        "name": "Jared Moore"
+      },
+      {
+        "authorId": "2372667787",
+        "name": "Ned Cooper"
+      },
+      {
+        "authorId": "2373086414",
+        "name": "Rasmus Overmark"
+      },
+      {
+        "authorId": "2164937750",
+        "name": "Beba Cibralic"
+      },
+      {
+        "authorId": "32551479",
+        "name": "Nick Haber"
+      },
+      {
+        "authorId": "2372300611",
+        "name": "C. R. Jones"
+      }
+    ],
+    "abstract": "Recent evidence suggests Large Language Models (LLMs) display Theory of Mind (ToM) abilities. Most ToM experiments place participants in a spectatorial role, wherein they predict and interpret other agents'behavior. However, human ToM also contributes to dynamically planning action and strategically intervening on others'mental states. We present MindGames: a novel `planning theory of mind'(PToM) task which requires agents to infer an interlocutor's beliefs and desires to persuade them to alter their behavior. Unlike previous evaluations, we explicitly evaluate use cases of ToM. We find that humans significantly outperform o1-preview (an LLM) at our PToM task (11% higher; $p=0.006$). We hypothesize this is because humans have an implicit causal model of other agents (e.g., they know, as our task requires, to ask about people's preferences). In contrast, o1-preview outperforms humans in a baseline condition which requires a similar amount of planning but minimal mental state inferences (e.g., o1-preview is better than humans at planning when already given someone's preferences). These results suggest a significant gap between human-like social reasoning and LLM abilities.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.48550/arXiv.2507.16196",
+    "arxiv_id": "2507.16196"
+  },
+  {
+    "paperId": "7d16a2de08fc5053e1026ffaa0bbd279302abca2",
+    "externalIds": {
+      "PubMedCentral": "11272575",
+      "DOI": "10.1038/s41562-024-01882-z",
+      "CorpusId": 269928651,
+      "PubMed": "38769463"
+    },
+    "url": "https://www.semanticscholar.org/paper/7d16a2de08fc5053e1026ffaa0bbd279302abca2",
+    "title": "Testing theory of mind in large language models and humans",
+    "year": 2024,
+    "citationCount": 437,
+    "openAccessPdf": {
+      "url": "https://doi.org/10.1038/s41562-024-01882-z",
+      "status": "HYBRID",
+      "license": "CCBY",
+      "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC11272575, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2303384",
+        "name": "James W. A. Strachan"
+      },
+      {
+        "authorId": "2151864476",
+        "name": "D. Albergo"
+      },
+      {
+        "authorId": "2134102807",
+        "name": "G. Borghini"
+      },
+      {
+        "authorId": "1811715060",
+        "name": "Oriana Pansardi"
+      },
+      {
+        "authorId": "1511743256",
+        "name": "E. Scaliti"
+      },
+      {
+        "authorId": "2266438739",
+        "name": "Saurabh Gupta"
+      },
+      {
+        "authorId": "3389193",
+        "name": "Krati Saxena"
+      },
+      {
+        "authorId": "2302391547",
+        "name": "Alessandro Rufo"
+      },
+      {
+        "authorId": "2383425",
+        "name": "S. Panzeri"
+      },
+      {
+        "authorId": "2284062891",
+        "name": "Guido Manzi"
+      },
+      {
+        "authorId": "7153229",
+        "name": "M. Graziano"
+      },
+      {
+        "authorId": "1834966",
+        "name": "C. Becchio"
+      }
+    ],
+    "abstract": "At the core of what defines us as humans is the concept of theory of mind: the ability to track other people\u2019s mental states. The recent development of large language models (LLMs) such as ChatGPT has led to intense debate about the possibility that these models exhibit behaviour that is indistinguishable from human behaviour in theory of mind tasks. Here we compare human and LLM performance on a comprehensive battery of measurements that aim to measure different theory of mind abilities, from understanding false beliefs to interpreting indirect requests and recognizing irony and faux pas. We tested two families of LLMs (GPT and LLaMA2) repeatedly against these measures and compared their performance with those from a sample of 1,907 human participants. Across the battery of theory of mind tests, we found that GPT-4 models performed at, or even sometimes above, human levels at identifying indirect requests, false beliefs and misdirection, but struggled with detecting faux pas. Faux pas, however, was the only test where LLaMA2 outperformed humans. Follow-up manipulations of the belief likelihood revealed that the superiority of LLaMA2 was illusory, possibly reflecting a bias towards attributing ignorance. By contrast, the poor performance of GPT originated from a hyperconservative approach towards committing to conclusions rather than from a genuine failure of inference. These findings not only demonstrate that LLMs exhibit behaviour that is consistent with the outputs of mentalistic inference in humans but also highlight the importance of systematic testing to ensure a non-superficial comparison between human and artificial intelligences. Testing two families of large language models (LLMs) (GPT and LLaMA2) on a battery of measurements spanning different theory of mind abilities, Strachan et al. find that the performance of LLMs can mirror that of humans on most of these tasks. The authors explored potential reasons for this.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": "10.1038/s41562-024-01882-z",
+    "arxiv_id": null
+  },
+  {
+    "paperId": "1b5b9fad9f97feefaf10c9f1e9685bed321dc3f2",
+    "externalIds": {
+      "ArXiv": "2504.01698",
+      "CorpusId": 277502083
+    },
+    "url": "https://www.semanticscholar.org/paper/1b5b9fad9f97feefaf10c9f1e9685bed321dc3f2",
+    "title": "Do Theory of Mind Benchmarks Need Explicit Human-like Reasoning in Language Models?",
+    "year": 2025,
+    "citationCount": 9,
+    "openAccessPdf": {
+      "url": "",
+      "status": null,
+      "license": null,
+      "disclaimer": "Notice: Paper or abstract available at https://arxiv.org/abs/2504.01698, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+    },
+    "authors": [
+      {
+        "authorId": "2462583534",
+        "name": "Yi-Long Lu"
+      },
+      {
+        "authorId": "2353376125",
+        "name": "Chun-Hui Zhang"
+      },
+      {
+        "authorId": "2335618037",
+        "name": "Jia-Jun Song"
+      },
+      {
+        "authorId": "2255023989",
+        "name": "Li-Feng Fan"
+      },
+      {
+        "authorId": "2335617822",
+        "name": "Wei Wang"
+      }
+    ],
+    "abstract": "Theory of Mind (ToM), the ability to attribute mental states to others, is fundamental for human social intelligence and a critical capability for advanced Artificial Intelligence. Recent advancements in Large Language Models (LLMs) have shown promising performance on ToM benchmarks, raising the question: Do these benchmarks necessitate explicit human-like reasoning processes, or can models succeed through alternative strategies? We investigate this question empirically by applying Reinforcement Learning (RL) and Supervised Fine-Tuning (SFT) to LLMs of varying scales (0.5B to 7B parameters) and evaluating them across multiple ToM datasets. Our results reveal a scale-dependent impact of RL: while RL significantly improves accuracy and fosters high-quality, interpretable, and transferable belief-tracking reasoning in larger models (7B), it leads to\"reasoning collapse\"in smaller models ($\\leq$3B), where high accuracy and generalization ability are achieved via drastically shortened, less meaningful responses. Surprisingly, further SFT achieves competitive and generalizable performance across these benchmarks, often matching or exceeding RL models in accuracy, despite not being explicitly trained to produce structured reasoning traces. These findings highlight a critical discrepancy between benchmark accuracy and the nature of learned reasoning. Our work suggests that current ToM benchmarks may be solvable without requiring the explicit, human-like simulation of mental states they were designed to probe. LLMs, particularly when scale is limited or training signals focus solely on output correctness, may leverage alternative rules effective for benchmark data structures.",
+    "source": "semantic_scholar",
+    "search_query": "theory of mind language models reader modeling interpretability",
+    "doi": null,
+    "arxiv_id": "2504.01698"
+  }
+]
