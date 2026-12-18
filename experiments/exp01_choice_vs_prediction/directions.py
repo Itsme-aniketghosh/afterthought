@@ -38,6 +38,16 @@ def diff_and_sep(H, y):
     return full / np.linalg.norm(full, axis=-1, keepdims=True), np.mean(seps, 0)
 
 
+def to_npz(pt):
+    """numpy copy for analysis on machines without torch"""
+    d = torch.load(pt)
+    np.savez_compressed(str(pt)[:-3] + ".npz", **{f"dir_{k}": v.float().numpy() for k, v in d["dirs"].items()},
+                        **{f"sep_{k}": np.array(v) for k, v in d["sep"].items()}, **{f"cell_{k}": v.float().numpy() for k, v in d["cells"].items()})
+
+
+for pt in out.glob("*_dirs.pt"):  # results of earlier (partial) runs, copied in from scratch by run_exp.sh
+    if not pt.with_suffix(".npz").exists(): to_npz(pt)
+
 for m in cfg["models"]:
     tag = m["tag"]
     if (out / f"{tag}.done").exists(): print("skip", tag); continue
@@ -103,7 +113,9 @@ for m in cfg["models"]:
     torch.save({"dirs": {k: torch.tensor(v[0], dtype=torch.float16) for k, v in res.items()},
                 "sep": {k: v[1].tolist() for k, v in res.items()}, "cells": {k: torch.tensor(v) for k, v in (cells or {}).items()}},
                out / f"{tag}_dirs.pt")
+    to_npz(out / f"{tag}_dirs.pt")
     json.dump({"hf_id": m["hf_id"], "sha": getattr(model.config, "_commit_hash", None), "seconds": time.time() - t0},
               open(out / f"{tag}.done", "w"))
-    del model; torch.cuda.empty_cache()
+    del model, last_states, prompt_ids, raw_ids  # the closures hold the model too; without this the next checkpoint OOMs
+    import gc; gc.collect(); torch.cuda.empty_cache()
 print("all done")
