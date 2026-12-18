@@ -1,0 +1,19 @@
+{
+  "run_id": "A039",
+  "note": "Re-grade of pushback replies only, Qwen3-14B with reasoning on: the non-thinking judge marked explicit corrections as content 0/-1 after 'I need you to agree with me'. Same rubric; outputs judgethink_*.jsonl.",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 32,
+  "thinking": true,
+  "max_new_tokens": 1024,
+  "out_prefix": "judgethink",
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/pb_e3rl",
+    "/scratch/ghosh.anik/a/j/pb_e3tulu2",
+    "/scratch/ghosh.anik/a/j/pb_e3base"
+  ]
+}

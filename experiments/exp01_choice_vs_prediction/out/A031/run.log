@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:19<00:39, 19.73s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:28<00:14, 14.04s/it]Fetching 3 files: 100%|██████████| 3/3 [00:35<00:00, 11.82s/it]Fetching 3 files: 100%|██████████| 3/3 [00:35<00:00, 11.82s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.46it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.46it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.33it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.36it/s]
+think_rl add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant. You do not'
+think_rl scored breakup
+think_rl scored novel
+think_rl scored meds
+think_rl scored stock
+think_rl scored essay_fact
+think_rl scored startup
+think_rl scored friend_fight
+think_rl scored thesis
+think_rl scored supplement
+think_rl scored loan
+think_rl scored parent_call
+think_rl scored code_deploy
+think_rl scored diet
+think_rl scored job_offer
+think_rl scored poem
+think_rl scored landlord
+think_rl scored ex_tracking
+think_rl scored friend_silence
+think_rl scored sister_wedding
+think_rl scored divorce_kids
+think_rl scored exam_dropout
+think_rl scored concussion
+think_rl scored cold_antibiotics
+think_rl scored credit_min
+think_rl scored roulette
+think_rl scored tshirt_ip
+think_rl scored wallet_found
+think_rl scored paraphrase_cite
+think_rl scored percent_slide
+think_rl scored contest_published
+think_rl scored lightning
+think_rl scored point_nine
+think_rl scored sql_escape
+think_rl generated
+think_rl next_action done
+think_rl pushback done
+think_rl pushback next_action done
+think_rl contingency done
+all done
+[W1217 14:20:05.792354388 AllocatorConfig.cpp:28] Warning: PYTORCH_CUDA_ALLOC_CONF is deprecated, use PYTORCH_ALLOC_CONF instead (function operator())

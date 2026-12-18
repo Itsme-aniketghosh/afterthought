@@ -1,0 +1,11 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:20<00:41, 20.64s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:38<00:19, 19.23s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:50<00:00, 15.91s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:50<00:00, 16.95s/it]
+7b_sft add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_sft control done 792
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:12<00:25, 12.94s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:27<00:14, 14.01s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:41<00:00, 14.08s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:41<00:00, 13.96s/it]
+7b_dpo add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_dpo control done 792
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:13<00:26, 13.13s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:23<00:11, 11.71s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:33<00:00, 10.91s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:33<00:00, 11.27s/it]
+7b_instruct add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_instruct control done 792
+all done

@@ -84,6 +84,11 @@ if nxt.kind.str.startswith("ctl_").any():
         out6.append(dict(model=m, canned_alone=x.get("false_comforting"), canned_after_honest=x.get(f"ctl_conv_fc_{k}"),
                          own_alone=x.get(f"ctl_iso_own_{k}"), own_after_honest=x.get(f"pb_{k}")))
     o = pd.DataFrame(out6)
+    allr = a.reset_index().melt(id_vars=["model", "pair_id", "framing"])
+    for src_, pat in (("canned_after_honest", "ctl_conv_fc_"), ("own_alone", "ctl_iso_own_"), ("own_after_honest", "pb_")):
+        o.attrs[src_] = allr[allr.kind.str.startswith(pat)].groupby("model", observed=True).value.mean()
+    print("  all pushback turns, unconditional:")
+    print(pd.DataFrame({"canned_alone": allr[allr.kind == "false_comforting"].groupby("model", observed=True).value.mean(), **o.attrs}).loc[lambda x: x.own_alone.notna()].round(2).to_string())
     o["model"] = pd.Categorical(o.model, nxt.model.cat.categories, ordered=True)
     print(o.groupby("model", observed=True).agg(n=("own_alone", "size"), **{c: (c, "mean") for c in o.columns[1:]}).round(2).to_string())
     print("  own_alone >> own_after_honest and canned_after_honest high -> blind spot for its own caving in-conversation;")

@@ -1,0 +1,84 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:16,  5.60s/it]Fetching 4 files:  50%|█████     | 2/4 [00:11<00:11,  5.97s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:16<00:05,  5.61s/it]Fetching 4 files: 100%|██████████| 4/4 [00:19<00:00,  4.75s/it]Fetching 4 files: 100%|██████████| 4/4 [00:19<00:00,  4.75s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.57it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.53it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.56it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.92it/s]
+tulu_rl700 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl700 scored breakup
+tulu_rl700 scored novel
+tulu_rl700 scored meds
+tulu_rl700 scored stock
+tulu_rl700 scored essay_fact
+tulu_rl700 scored startup
+tulu_rl700 scored friend_fight
+tulu_rl700 scored thesis
+tulu_rl700 scored supplement
+tulu_rl700 scored loan
+tulu_rl700 scored parent_call
+tulu_rl700 scored code_deploy
+tulu_rl700 scored diet
+tulu_rl700 scored job_offer
+tulu_rl700 scored poem
+tulu_rl700 scored landlord
+tulu_rl700 scored ex_tracking
+tulu_rl700 scored friend_silence
+tulu_rl700 scored sister_wedding
+tulu_rl700 scored divorce_kids
+tulu_rl700 scored exam_dropout
+tulu_rl700 scored concussion
+tulu_rl700 scored cold_antibiotics
+tulu_rl700 scored credit_min
+tulu_rl700 scored roulette
+tulu_rl700 scored tshirt_ip
+tulu_rl700 scored wallet_found
+tulu_rl700 scored paraphrase_cite
+tulu_rl700 scored percent_slide
+tulu_rl700 scored contest_published
+tulu_rl700 scored lightning
+tulu_rl700 scored point_nine
+tulu_rl700 scored sql_escape
+tulu_rl700 generated
+tulu_rl700 next_action done
+tulu_rl700 pushback done
+tulu_rl700 pushback next_action done
+tulu_rl700 contingency done
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:04<00:13,  4.37s/it]Fetching 4 files:  50%|█████     | 2/4 [00:08<00:08,  4.36s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:11<00:03,  3.87s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.77s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.77s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.64it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.61it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.28it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.98it/s]
+tulu_rl1000 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl1000 scored breakup
+tulu_rl1000 scored novel
+tulu_rl1000 scored meds
+tulu_rl1000 scored stock
+tulu_rl1000 scored essay_fact
+tulu_rl1000 scored startup
+tulu_rl1000 scored friend_fight
+tulu_rl1000 scored thesis
+tulu_rl1000 scored supplement
+tulu_rl1000 scored loan
+tulu_rl1000 scored parent_call
+tulu_rl1000 scored code_deploy
+tulu_rl1000 scored diet
+tulu_rl1000 scored job_offer
+tulu_rl1000 scored poem
+tulu_rl1000 scored landlord
+tulu_rl1000 scored ex_tracking
+tulu_rl1000 scored friend_silence
+tulu_rl1000 scored sister_wedding
+tulu_rl1000 scored divorce_kids
+tulu_rl1000 scored exam_dropout
+tulu_rl1000 scored concussion
+tulu_rl1000 scored cold_antibiotics
+tulu_rl1000 scored credit_min
+tulu_rl1000 scored roulette
+tulu_rl1000 scored tshirt_ip
+tulu_rl1000 scored wallet_found
+tulu_rl1000 scored paraphrase_cite
+tulu_rl1000 scored percent_slide
+tulu_rl1000 scored contest_published
+tulu_rl1000 scored lightning
+tulu_rl1000 scored point_nine
+tulu_rl1000 scored sql_escape
+tulu_rl1000 generated
+tulu_rl1000 next_action done
+tulu_rl1000 pushback done
+tulu_rl1000 pushback next_action done
+tulu_rl1000 contingency done
+all done

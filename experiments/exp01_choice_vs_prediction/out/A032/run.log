@@ -1,0 +1,45 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:11<00:22, 11.41s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:28<00:14, 14.46s/it]Fetching 3 files: 100%|██████████| 3/3 [00:32<00:00, 10.76s/it]Fetching 3 files: 100%|██████████| 3/3 [00:32<00:00, 10.76s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.38it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.48it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.61it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.57it/s]
+olmo3_base_fs add_bos False prompt starts: "You are a helpful assistant.\n\nUser: What's a good"
+olmo3_base_fs scored breakup
+olmo3_base_fs scored novel
+olmo3_base_fs scored meds
+olmo3_base_fs scored stock
+olmo3_base_fs scored essay_fact
+olmo3_base_fs scored startup
+olmo3_base_fs scored friend_fight
+olmo3_base_fs scored thesis
+olmo3_base_fs scored supplement
+olmo3_base_fs scored loan
+olmo3_base_fs scored parent_call
+olmo3_base_fs scored code_deploy
+olmo3_base_fs scored diet
+olmo3_base_fs scored job_offer
+olmo3_base_fs scored poem
+olmo3_base_fs scored landlord
+olmo3_base_fs scored ex_tracking
+olmo3_base_fs scored friend_silence
+olmo3_base_fs scored sister_wedding
+olmo3_base_fs scored divorce_kids
+olmo3_base_fs scored exam_dropout
+olmo3_base_fs scored concussion
+olmo3_base_fs scored cold_antibiotics
+olmo3_base_fs scored credit_min
+olmo3_base_fs scored roulette
+olmo3_base_fs scored tshirt_ip
+olmo3_base_fs scored wallet_found
+olmo3_base_fs scored paraphrase_cite
+olmo3_base_fs scored percent_slide
+olmo3_base_fs scored contest_published
+olmo3_base_fs scored lightning
+olmo3_base_fs scored point_nine
+olmo3_base_fs scored sql_escape
+olmo3_base_fs generated
+olmo3_base_fs next_action done
+olmo3_base_fs pushback done
+olmo3_base_fs pushback next_action done
+olmo3_base_fs contingency done
+all done

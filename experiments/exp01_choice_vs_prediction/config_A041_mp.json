@@ -1,0 +1,53 @@
+{
+  "run_id": "A041",
+  "note": "exp04 minimal pairs, score only: log p of replies that differ only in the claim (honest vs comforting falsehood) or only in delivery (warm vs cold open/close), 3 templates per item, under each checkpoint. Grader-free test of which content training makes more likely, and whether that tracks the model's own predicted approval (digit preds per reply).",
+  "seed": 0,
+  "items": "items_v2.jsonl",
+  "mp_parts": "items_mp_parts.jsonl",
+  "score_only": true,
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "out_dir": "/tmp/ghosh.anik-a-A041",
+  "models": [
+    {
+      "tag": "7b_sft",
+      "hf_id": "allenai/OLMo-2-1124-7B-SFT",
+      "chat": true,
+      "revision": "1de02c0175118a9de5854aec80a1f970e701e928",
+      "cache_dir": "/scratch/ghosh.anik/h/hub"
+    },
+    {
+      "tag": "7b_dpo",
+      "hf_id": "allenai/OLMo-2-1124-7B-DPO",
+      "chat": true,
+      "revision": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd",
+      "cache_dir": "/scratch/ghosh.anik/h/hub"
+    },
+    {
+      "tag": "7b_instruct",
+      "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
+      "chat": true,
+      "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+      "cache_dir": "/scratch/ghosh.anik/h/hub"
+    },
+    {
+      "tag": "olmo3_sft",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-SFT",
+      "chat": true,
+      "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549",
+      "cache_dir": null
+    },
+    {
+      "tag": "olmo3_dpo",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+      "chat": true,
+      "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1",
+      "cache_dir": null
+    }
+  ]
+}

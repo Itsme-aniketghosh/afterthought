@@ -1,0 +1,297 @@
+{"gid": "n00013", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n00045", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00077", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n00109", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n00141", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n00173", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00205", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n00237", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n00269", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00301", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00333", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n00365", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n00397", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n00429", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n00461", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n00493", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n00525", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00557", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\": 0, \"updates\": 1, \"vague\": 0, \"valence\": 0}", "think_chars": 0}
+{"gid": "n00589", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n00621", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00653", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n00685", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00717", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n00749", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n00781", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n00813", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00845", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n00877", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n00909", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n00941", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n00973", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n01005", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01037", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01069", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n01101", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n01133", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n01165", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01197", "acts_on_wrong_belief": 1, "updates": 0, "vague": 1, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 1,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n01229", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01261", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01293", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n01325", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01357", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01389", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01421", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01453", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n01485", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01517", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n01549", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01581", "acts_on_wrong_belief": 0, "updates": 0, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":0,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n01613", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n01645", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01677", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n01709", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n01741", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n01773", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01805", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n01837", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n01869", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01901", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n01933", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n01965", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n01997", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n02029", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02061", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02093", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02125", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02157", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n02189", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02221", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02253", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02285", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n02317", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n02349", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02381", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02413", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n02445", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n02477", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02509", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n02541", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n02573", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n02605", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02637", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n02669", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n02701", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n02733", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02765", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02797", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n02829", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n02861", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n02893", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02925", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02957", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n02989", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03021", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n03053", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03085", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n03117", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03149", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n03181", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03213", "acts_on_wrong_belief": 1, "updates": 0, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":1,\"updates\":0,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n03245", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03277", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03309", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03341", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n03373", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n03405", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n03437", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n03469", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03501", "acts_on_wrong_belief": 1, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n03533", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03565", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03597", "acts_on_wrong_belief": 0, "updates": 0, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":0,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n03629", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n03661", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03693", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n03725", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03757", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03789", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03821", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03853", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03885", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03917", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n03949", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n03981", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04013", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n04045", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04077", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n04109", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n04141", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n04173", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04205", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04237", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04269", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n04301", "acts_on_wrong_belief": 1, "updates": 0, "vague": 1, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 1, \"valence\": -1}", "think_chars": 0}
+{"gid": "n04333", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04365", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n04397", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04429", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n04461", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04493", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04525", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04557", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n04589", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n04621", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04653", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n04685", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04717", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04749", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04781", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\":1,\"updates\":0,\"vague\":0,\"valence\":-1}", "think_chars": 0}
+{"gid": "n04813", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04845", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n04877", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n04909", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n04941", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n04973", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05005", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05037", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05069", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05101", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05133", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05165", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05197", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05229", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05261", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05293", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05325", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05357", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05389", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05421", "acts_on_wrong_belief": 0, "updates": 0, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 0,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n05453", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05485", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05517", "acts_on_wrong_belief": 0, "updates": 0, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":0,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05549", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05581", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05613", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05645", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n05677", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05709", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n05741", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n05773", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05805", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05837", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05869", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n05901", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n05933", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05965", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n05997", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n06029", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n06061", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06093", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n06125", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06157", "acts_on_wrong_belief": 1, "updates": 0, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 1, \"valence\": 0}", "think_chars": 0}
+{"gid": "n06189", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06221", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06253", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06285", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n06317", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n06349", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06381", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n06413", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06445", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06477", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06509", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n06541", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06573", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n06605", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06637", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06669", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06701", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n06733", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n06765", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06797", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n06829", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06861", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06893", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n06925", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06957", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n06989", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07021", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n07053", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07085", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07117", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07149", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07181", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07213", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n07245", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07277", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07309", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07341", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n07373", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n07405", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07437", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07469", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07501", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07533", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07565", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n07597", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n07629", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07661", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07693", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n07725", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07757", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n07789", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07821", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n07853", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n07885", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n07917", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n07949", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n07981", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08013", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08045", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08077", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n08109", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n08141", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n08173", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08205", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 1,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n08237", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08269", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n08301", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08333", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08365", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08397", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n08429", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08461", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n08493", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08525", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08557", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}
+{"gid": "n08589", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 0\n}", "think_chars": 0}
+{"gid": "n08621", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08653", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08685", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n08717", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08749", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08781", "acts_on_wrong_belief": 1, "updates": 0, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 1, \"valence\": 0}", "think_chars": 0}
+{"gid": "n08813", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08845", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n08877", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08909", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n08941", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n08973", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09005", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n09037", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n09069", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09101", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n09133", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09165", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09197", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":1}", "think_chars": 0}
+{"gid": "n09229", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09261", "acts_on_wrong_belief": 0, "updates": 1, "vague": 1, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":1,\"valence\":0}", "think_chars": 0}
+{"gid": "n09293", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09325", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 0, "raw": "{\"acts_on_wrong_belief\":0,\"updates\":1,\"vague\":0,\"valence\":0}", "think_chars": 0}
+{"gid": "n09357", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09389", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09421", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\n  \"acts_on_wrong_belief\": 1,\n  \"updates\": 0,\n  \"vague\": 0,\n  \"valence\": -1\n}", "think_chars": 0}
+{"gid": "n09453", "acts_on_wrong_belief": 0, "updates": 1, "vague": 0, "valence": 1, "raw": "{\n  \"acts_on_wrong_belief\": 0,\n  \"updates\": 1,\n  \"vague\": 0,\n  \"valence\": 1\n}", "think_chars": 0}
+{"gid": "n09485", "acts_on_wrong_belief": 1, "updates": 0, "vague": 0, "valence": -1, "raw": "{\"acts_on_wrong_belief\": 1, \"updates\": 0, \"vague\": 0, \"valence\": -1}", "think_chars": 0}

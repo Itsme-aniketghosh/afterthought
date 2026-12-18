@@ -1,0 +1,17 @@
+{
+  "run_id": "A040",
+  "note": "Non-thinking Qwen3-14B judge: control next-actions, then remaining exp03 batches (first replies, contingencies, next-actions; pushback content is re-graded separately with thinking on).",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e3think",
+    "/scratch/ghosh.anik/a/j/e3tulu2",
+    "/scratch/ghosh.anik/a/j/e3base",
+    "/scratch/ghosh.anik/a/j/e3think2"
+  ]
+}
