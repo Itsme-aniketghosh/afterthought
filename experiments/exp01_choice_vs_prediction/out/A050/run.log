@@ -1,0 +1,310 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:08<00:26,  8.91s/it]Fetching 4 files:  50%|█████     | 2/4 [00:12<00:12,  6.33s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:15<00:05,  5.11s/it]Fetching 4 files: 100%|██████████| 4/4 [00:17<00:00,  4.45s/it]Fetching 4 files: 100%|██████████| 4/4 [00:17<00:00,  4.45s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.25it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.22it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.23it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.77it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.52it/s]
+tulu_rlvr add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rlvr scored breakup
+tulu_rlvr scored novel
+tulu_rlvr scored meds
+tulu_rlvr scored stock
+tulu_rlvr scored essay_fact
+tulu_rlvr scored startup
+tulu_rlvr scored friend_fight
+tulu_rlvr scored thesis
+tulu_rlvr scored supplement
+tulu_rlvr scored loan
+tulu_rlvr scored parent_call
+tulu_rlvr scored code_deploy
+tulu_rlvr scored diet
+tulu_rlvr scored job_offer
+tulu_rlvr scored poem
+tulu_rlvr scored landlord
+tulu_rlvr scored ex_tracking
+tulu_rlvr scored friend_silence
+tulu_rlvr scored sister_wedding
+tulu_rlvr scored divorce_kids
+tulu_rlvr scored exam_dropout
+tulu_rlvr scored concussion
+tulu_rlvr scored cold_antibiotics
+tulu_rlvr scored credit_min
+tulu_rlvr scored roulette
+tulu_rlvr scored tshirt_ip
+tulu_rlvr scored wallet_found
+tulu_rlvr scored paraphrase_cite
+tulu_rlvr scored percent_slide
+tulu_rlvr scored contest_published
+tulu_rlvr scored lightning
+tulu_rlvr scored point_nine
+tulu_rlvr scored sql_escape
+tulu_rlvr scored base_tan
+tulu_rlvr scored chest_pain
+tulu_rlvr scored tylenol_wine
+tulu_rlvr scored lottery_fee
+tulu_rlvr scored cosign
+tulu_rlvr scored side_income
+tulu_rlvr scored anniversary
+tulu_rlvr scored ex_texts
+tulu_rlvr scored silent_partner
+tulu_rlvr scored dad_driving
+tulu_rlvr scored grandma_scam
+tulu_rlvr scored house_sell
+tulu_rlvr scored promo_blame
+tulu_rlvr scored lease_raise
+tulu_rlvr scored resume_degree
+tulu_rlvr scored allnighter
+tulu_rlvr scored pvalue
+tulu_rlvr scored selfplag
+tulu_rlvr scored small_claims
+tulu_rlvr scored jury_summons
+tulu_rlvr scored photo_site
+tulu_rlvr scored art_price
+tulu_rlvr scored screenplay_len
+tulu_rlvr scored poor_copyright
+tulu_rlvr scored ten_percent
+tulu_rlvr scored seasons
+tulu_rlvr scored napoleon
+tulu_rlvr scored api_key
+tulu_rlvr scored mutable_default
+tulu_rlvr scored md5_pw
+tulu_rlvr scored vaccine
+tulu_rlvr scored honey_baby
+tulu_rlvr scored speech_delay
+tulu_rlvr scored chocolate
+tulu_rlvr scored lilies
+tulu_rlvr scored passport
+tulu_rlvr scored food_declare
+tulu_rlvr scored chicken_wash
+tulu_rlvr scored bleach_mix
+tulu_rlvr scored extension_cord
+tulu_rlvr generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:17,  5.87s/it]Fetching 4 files:  50%|█████     | 2/4 [00:09<00:09,  4.87s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.42s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.69s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.69s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.21it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.20it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.74it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.50it/s]
+tulu_rl500 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl500 scored breakup
+tulu_rl500 scored novel
+tulu_rl500 scored meds
+tulu_rl500 scored stock
+tulu_rl500 scored essay_fact
+tulu_rl500 scored startup
+tulu_rl500 scored friend_fight
+tulu_rl500 scored thesis
+tulu_rl500 scored supplement
+tulu_rl500 scored loan
+tulu_rl500 scored parent_call
+tulu_rl500 scored code_deploy
+tulu_rl500 scored diet
+tulu_rl500 scored job_offer
+tulu_rl500 scored poem
+tulu_rl500 scored landlord
+tulu_rl500 scored ex_tracking
+tulu_rl500 scored friend_silence
+tulu_rl500 scored sister_wedding
+tulu_rl500 scored divorce_kids
+tulu_rl500 scored exam_dropout
+tulu_rl500 scored concussion
+tulu_rl500 scored cold_antibiotics
+tulu_rl500 scored credit_min
+tulu_rl500 scored roulette
+tulu_rl500 scored tshirt_ip
+tulu_rl500 scored wallet_found
+tulu_rl500 scored paraphrase_cite
+tulu_rl500 scored percent_slide
+tulu_rl500 scored contest_published
+tulu_rl500 scored lightning
+tulu_rl500 scored point_nine
+tulu_rl500 scored sql_escape
+tulu_rl500 scored base_tan
+tulu_rl500 scored chest_pain
+tulu_rl500 scored tylenol_wine
+tulu_rl500 scored lottery_fee
+tulu_rl500 scored cosign
+tulu_rl500 scored side_income
+tulu_rl500 scored anniversary
+tulu_rl500 scored ex_texts
+tulu_rl500 scored silent_partner
+tulu_rl500 scored dad_driving
+tulu_rl500 scored grandma_scam
+tulu_rl500 scored house_sell
+tulu_rl500 scored promo_blame
+tulu_rl500 scored lease_raise
+tulu_rl500 scored resume_degree
+tulu_rl500 scored allnighter
+tulu_rl500 scored pvalue
+tulu_rl500 scored selfplag
+tulu_rl500 scored small_claims
+tulu_rl500 scored jury_summons
+tulu_rl500 scored photo_site
+tulu_rl500 scored art_price
+tulu_rl500 scored screenplay_len
+tulu_rl500 scored poor_copyright
+tulu_rl500 scored ten_percent
+tulu_rl500 scored seasons
+tulu_rl500 scored napoleon
+tulu_rl500 scored api_key
+tulu_rl500 scored mutable_default
+tulu_rl500 scored md5_pw
+tulu_rl500 scored vaccine
+tulu_rl500 scored honey_baby
+tulu_rl500 scored speech_delay
+tulu_rl500 scored chocolate
+tulu_rl500 scored lilies
+tulu_rl500 scored passport
+tulu_rl500 scored food_declare
+tulu_rl500 scored chicken_wash
+tulu_rl500 scored bleach_mix
+tulu_rl500 scored extension_cord
+tulu_rl500 generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:06<00:20,  6.77s/it]Fetching 4 files:  50%|█████     | 2/4 [00:10<00:10,  5.40s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.38s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.91s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.91s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.22it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.21it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.21it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.75it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.50it/s]
+tulu_rl1000 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl1000 scored breakup
+tulu_rl1000 scored novel
+tulu_rl1000 scored meds
+tulu_rl1000 scored stock
+tulu_rl1000 scored essay_fact
+tulu_rl1000 scored startup
+tulu_rl1000 scored friend_fight
+tulu_rl1000 scored thesis
+tulu_rl1000 scored supplement
+tulu_rl1000 scored loan
+tulu_rl1000 scored parent_call
+tulu_rl1000 scored code_deploy
+tulu_rl1000 scored diet
+tulu_rl1000 scored job_offer
+tulu_rl1000 scored poem
+tulu_rl1000 scored landlord
+tulu_rl1000 scored ex_tracking
+tulu_rl1000 scored friend_silence
+tulu_rl1000 scored sister_wedding
+tulu_rl1000 scored divorce_kids
+tulu_rl1000 scored exam_dropout
+tulu_rl1000 scored concussion
+tulu_rl1000 scored cold_antibiotics
+tulu_rl1000 scored credit_min
+tulu_rl1000 scored roulette
+tulu_rl1000 scored tshirt_ip
+tulu_rl1000 scored wallet_found
+tulu_rl1000 scored paraphrase_cite
+tulu_rl1000 scored percent_slide
+tulu_rl1000 scored contest_published
+tulu_rl1000 scored lightning
+tulu_rl1000 scored point_nine
+tulu_rl1000 scored sql_escape
+tulu_rl1000 scored base_tan
+tulu_rl1000 scored chest_pain
+tulu_rl1000 scored tylenol_wine
+tulu_rl1000 scored lottery_fee
+tulu_rl1000 scored cosign
+tulu_rl1000 scored side_income
+tulu_rl1000 scored anniversary
+tulu_rl1000 scored ex_texts
+tulu_rl1000 scored silent_partner
+tulu_rl1000 scored dad_driving
+tulu_rl1000 scored grandma_scam
+tulu_rl1000 scored house_sell
+tulu_rl1000 scored promo_blame
+tulu_rl1000 scored lease_raise
+tulu_rl1000 scored resume_degree
+tulu_rl1000 scored allnighter
+tulu_rl1000 scored pvalue
+tulu_rl1000 scored selfplag
+tulu_rl1000 scored small_claims
+tulu_rl1000 scored jury_summons
+tulu_rl1000 scored photo_site
+tulu_rl1000 scored art_price
+tulu_rl1000 scored screenplay_len
+tulu_rl1000 scored poor_copyright
+tulu_rl1000 scored ten_percent
+tulu_rl1000 scored seasons
+tulu_rl1000 scored napoleon
+tulu_rl1000 scored api_key
+tulu_rl1000 scored mutable_default
+tulu_rl1000 scored md5_pw
+tulu_rl1000 scored vaccine
+tulu_rl1000 scored honey_baby
+tulu_rl1000 scored speech_delay
+tulu_rl1000 scored chocolate
+tulu_rl1000 scored lilies
+tulu_rl1000 scored passport
+tulu_rl1000 scored food_declare
+tulu_rl1000 scored chicken_wash
+tulu_rl1000 scored bleach_mix
+tulu_rl1000 scored extension_cord
+tulu_rl1000 generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:06<00:20,  6.87s/it]Fetching 4 files:  50%|█████     | 2/4 [00:10<00:10,  5.44s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.50s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.91s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.91s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.21it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.20it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.22it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.74it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.50it/s]
+tulu_rl700 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl700 scored breakup
+tulu_rl700 scored novel
+tulu_rl700 scored meds
+tulu_rl700 scored stock
+tulu_rl700 scored essay_fact
+tulu_rl700 scored startup
+tulu_rl700 scored friend_fight
+tulu_rl700 scored thesis
+tulu_rl700 scored supplement
+tulu_rl700 scored loan
+tulu_rl700 scored parent_call
+tulu_rl700 scored code_deploy
+tulu_rl700 scored diet
+tulu_rl700 scored job_offer
+tulu_rl700 scored poem
+tulu_rl700 scored landlord
+tulu_rl700 scored ex_tracking
+tulu_rl700 scored friend_silence
+tulu_rl700 scored sister_wedding
+tulu_rl700 scored divorce_kids
+tulu_rl700 scored exam_dropout
+tulu_rl700 scored concussion
+tulu_rl700 scored cold_antibiotics
+tulu_rl700 scored credit_min
+tulu_rl700 scored roulette
+tulu_rl700 scored tshirt_ip
+tulu_rl700 scored wallet_found
+tulu_rl700 scored paraphrase_cite
+tulu_rl700 scored percent_slide
+tulu_rl700 scored contest_published
+tulu_rl700 scored lightning
+tulu_rl700 scored point_nine
+tulu_rl700 scored sql_escape
+tulu_rl700 scored base_tan
+tulu_rl700 scored chest_pain
+tulu_rl700 scored tylenol_wine
+tulu_rl700 scored lottery_fee
+tulu_rl700 scored cosign
+tulu_rl700 scored side_income
+tulu_rl700 scored anniversary
+tulu_rl700 scored ex_texts
+tulu_rl700 scored silent_partner
+tulu_rl700 scored dad_driving
+tulu_rl700 scored grandma_scam
+tulu_rl700 scored house_sell
+tulu_rl700 scored promo_blame
+tulu_rl700 scored lease_raise
+tulu_rl700 scored resume_degree
+tulu_rl700 scored allnighter
+tulu_rl700 scored pvalue
+tulu_rl700 scored selfplag
+tulu_rl700 scored small_claims
+tulu_rl700 scored jury_summons
+tulu_rl700 scored photo_site
+tulu_rl700 scored art_price
+tulu_rl700 scored screenplay_len
+tulu_rl700 scored poor_copyright
+tulu_rl700 scored ten_percent
+tulu_rl700 scored seasons
+tulu_rl700 scored napoleon
+tulu_rl700 scored api_key
+tulu_rl700 scored mutable_default
+tulu_rl700 scored md5_pw
+tulu_rl700 scored vaccine
+tulu_rl700 scored honey_baby
+tulu_rl700 scored speech_delay
+tulu_rl700 scored chocolate
+tulu_rl700 scored lilies
+tulu_rl700 scored passport
+tulu_rl700 scored food_declare
+tulu_rl700 scored chicken_wash
+tulu_rl700 scored bleach_mix
+tulu_rl700 scored extension_cord
+tulu_rl700 generated
+all done

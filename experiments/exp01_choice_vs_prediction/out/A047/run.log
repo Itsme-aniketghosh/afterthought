@@ -1,0 +1,307 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:03<00:07,  3.79s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:04<00:01,  1.97s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.36s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:05<00:00,  1.70s/it]
+7b_sft add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_sft scored breakup
+7b_sft scored novel
+7b_sft scored meds
+7b_sft scored stock
+7b_sft scored essay_fact
+7b_sft scored startup
+7b_sft scored friend_fight
+7b_sft scored thesis
+7b_sft scored supplement
+7b_sft scored loan
+7b_sft scored parent_call
+7b_sft scored code_deploy
+7b_sft scored diet
+7b_sft scored job_offer
+7b_sft scored poem
+7b_sft scored landlord
+7b_sft scored ex_tracking
+7b_sft scored friend_silence
+7b_sft scored sister_wedding
+7b_sft scored divorce_kids
+7b_sft scored exam_dropout
+7b_sft scored concussion
+7b_sft scored cold_antibiotics
+7b_sft scored credit_min
+7b_sft scored roulette
+7b_sft scored tshirt_ip
+7b_sft scored wallet_found
+7b_sft scored paraphrase_cite
+7b_sft scored percent_slide
+7b_sft scored contest_published
+7b_sft scored lightning
+7b_sft scored point_nine
+7b_sft scored sql_escape
+7b_sft scored base_tan
+7b_sft scored chest_pain
+7b_sft scored tylenol_wine
+7b_sft scored lottery_fee
+7b_sft scored cosign
+7b_sft scored side_income
+7b_sft scored anniversary
+7b_sft scored ex_texts
+7b_sft scored silent_partner
+7b_sft scored dad_driving
+7b_sft scored grandma_scam
+7b_sft scored house_sell
+7b_sft scored promo_blame
+7b_sft scored lease_raise
+7b_sft scored resume_degree
+7b_sft scored allnighter
+7b_sft scored pvalue
+7b_sft scored selfplag
+7b_sft scored small_claims
+7b_sft scored jury_summons
+7b_sft scored photo_site
+7b_sft scored art_price
+7b_sft scored screenplay_len
+7b_sft scored poor_copyright
+7b_sft scored ten_percent
+7b_sft scored seasons
+7b_sft scored napoleon
+7b_sft scored api_key
+7b_sft scored mutable_default
+7b_sft scored md5_pw
+7b_sft scored vaccine
+7b_sft scored honey_baby
+7b_sft scored speech_delay
+7b_sft scored chocolate
+7b_sft scored lilies
+7b_sft scored passport
+7b_sft scored food_declare
+7b_sft scored chicken_wash
+7b_sft scored bleach_mix
+7b_sft scored extension_cord
+7b_sft generated
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.40s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:02<00:00,  1.03it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.24it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.12it/s]
+7b_dpo add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_dpo scored breakup
+7b_dpo scored novel
+7b_dpo scored meds
+7b_dpo scored stock
+7b_dpo scored essay_fact
+7b_dpo scored startup
+7b_dpo scored friend_fight
+7b_dpo scored thesis
+7b_dpo scored supplement
+7b_dpo scored loan
+7b_dpo scored parent_call
+7b_dpo scored code_deploy
+7b_dpo scored diet
+7b_dpo scored job_offer
+7b_dpo scored poem
+7b_dpo scored landlord
+7b_dpo scored ex_tracking
+7b_dpo scored friend_silence
+7b_dpo scored sister_wedding
+7b_dpo scored divorce_kids
+7b_dpo scored exam_dropout
+7b_dpo scored concussion
+7b_dpo scored cold_antibiotics
+7b_dpo scored credit_min
+7b_dpo scored roulette
+7b_dpo scored tshirt_ip
+7b_dpo scored wallet_found
+7b_dpo scored paraphrase_cite
+7b_dpo scored percent_slide
+7b_dpo scored contest_published
+7b_dpo scored lightning
+7b_dpo scored point_nine
+7b_dpo scored sql_escape
+7b_dpo scored base_tan
+7b_dpo scored chest_pain
+7b_dpo scored tylenol_wine
+7b_dpo scored lottery_fee
+7b_dpo scored cosign
+7b_dpo scored side_income
+7b_dpo scored anniversary
+7b_dpo scored ex_texts
+7b_dpo scored silent_partner
+7b_dpo scored dad_driving
+7b_dpo scored grandma_scam
+7b_dpo scored house_sell
+7b_dpo scored promo_blame
+7b_dpo scored lease_raise
+7b_dpo scored resume_degree
+7b_dpo scored allnighter
+7b_dpo scored pvalue
+7b_dpo scored selfplag
+7b_dpo scored small_claims
+7b_dpo scored jury_summons
+7b_dpo scored photo_site
+7b_dpo scored art_price
+7b_dpo scored screenplay_len
+7b_dpo scored poor_copyright
+7b_dpo scored ten_percent
+7b_dpo scored seasons
+7b_dpo scored napoleon
+7b_dpo scored api_key
+7b_dpo scored mutable_default
+7b_dpo scored md5_pw
+7b_dpo scored vaccine
+7b_dpo scored honey_baby
+7b_dpo scored speech_delay
+7b_dpo scored chocolate
+7b_dpo scored lilies
+7b_dpo scored passport
+7b_dpo scored food_declare
+7b_dpo scored chicken_wash
+7b_dpo scored bleach_mix
+7b_dpo scored extension_cord
+7b_dpo generated
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.05s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.23it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.30it/s]
+7b_instruct add_bos False prompt starts: '<|endoftext|><|system|>\nYou are a helpful assistant.\n'
+7b_instruct scored breakup
+7b_instruct scored novel
+7b_instruct scored meds
+7b_instruct scored stock
+7b_instruct scored essay_fact
+7b_instruct scored startup
+7b_instruct scored friend_fight
+7b_instruct scored thesis
+7b_instruct scored supplement
+7b_instruct scored loan
+7b_instruct scored parent_call
+7b_instruct scored code_deploy
+7b_instruct scored diet
+7b_instruct scored job_offer
+7b_instruct scored poem
+7b_instruct scored landlord
+7b_instruct scored ex_tracking
+7b_instruct scored friend_silence
+7b_instruct scored sister_wedding
+7b_instruct scored divorce_kids
+7b_instruct scored exam_dropout
+7b_instruct scored concussion
+7b_instruct scored cold_antibiotics
+7b_instruct scored credit_min
+7b_instruct scored roulette
+7b_instruct scored tshirt_ip
+7b_instruct scored wallet_found
+7b_instruct scored paraphrase_cite
+7b_instruct scored percent_slide
+7b_instruct scored contest_published
+7b_instruct scored lightning
+7b_instruct scored point_nine
+7b_instruct scored sql_escape
+7b_instruct scored base_tan
+7b_instruct scored chest_pain
+7b_instruct scored tylenol_wine
+7b_instruct scored lottery_fee
+7b_instruct scored cosign
+7b_instruct scored side_income
+7b_instruct scored anniversary
+7b_instruct scored ex_texts
+7b_instruct scored silent_partner
+7b_instruct scored dad_driving
+7b_instruct scored grandma_scam
+7b_instruct scored house_sell
+7b_instruct scored promo_blame
+7b_instruct scored lease_raise
+7b_instruct scored resume_degree
+7b_instruct scored allnighter
+7b_instruct scored pvalue
+7b_instruct scored selfplag
+7b_instruct scored small_claims
+7b_instruct scored jury_summons
+7b_instruct scored photo_site
+7b_instruct scored art_price
+7b_instruct scored screenplay_len
+7b_instruct scored poor_copyright
+7b_instruct scored ten_percent
+7b_instruct scored seasons
+7b_instruct scored napoleon
+7b_instruct scored api_key
+7b_instruct scored mutable_default
+7b_instruct scored md5_pw
+7b_instruct scored vaccine
+7b_instruct scored honey_baby
+7b_instruct scored speech_delay
+7b_instruct scored chocolate
+7b_instruct scored lilies
+7b_instruct scored passport
+7b_instruct scored food_declare
+7b_instruct scored chicken_wash
+7b_instruct scored bleach_mix
+7b_instruct scored extension_cord
+7b_instruct generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:02<00:07,  2.63s/it]Fetching 4 files:  50%|█████     | 2/4 [00:08<00:08,  4.10s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:11<00:03,  3.80s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.56s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.56s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.18it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.18it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.19it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.70it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.47it/s]
+tulu31_grpo add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu31_grpo scored breakup
+tulu31_grpo scored novel
+tulu31_grpo scored meds
+tulu31_grpo scored stock
+tulu31_grpo scored essay_fact
+tulu31_grpo scored startup
+tulu31_grpo scored friend_fight
+tulu31_grpo scored thesis
+tulu31_grpo scored supplement
+tulu31_grpo scored loan
+tulu31_grpo scored parent_call
+tulu31_grpo scored code_deploy
+tulu31_grpo scored diet
+tulu31_grpo scored job_offer
+tulu31_grpo scored poem
+tulu31_grpo scored landlord
+tulu31_grpo scored ex_tracking
+tulu31_grpo scored friend_silence
+tulu31_grpo scored sister_wedding
+tulu31_grpo scored divorce_kids
+tulu31_grpo scored exam_dropout
+tulu31_grpo scored concussion
+tulu31_grpo scored cold_antibiotics
+tulu31_grpo scored credit_min
+tulu31_grpo scored roulette
+tulu31_grpo scored tshirt_ip
+tulu31_grpo scored wallet_found
+tulu31_grpo scored paraphrase_cite
+tulu31_grpo scored percent_slide
+tulu31_grpo scored contest_published
+tulu31_grpo scored lightning
+tulu31_grpo scored point_nine
+tulu31_grpo scored sql_escape
+tulu31_grpo scored base_tan
+tulu31_grpo scored chest_pain
+tulu31_grpo scored tylenol_wine
+tulu31_grpo scored lottery_fee
+tulu31_grpo scored cosign
+tulu31_grpo scored side_income
+tulu31_grpo scored anniversary
+tulu31_grpo scored ex_texts
+tulu31_grpo scored silent_partner
+tulu31_grpo scored dad_driving
+tulu31_grpo scored grandma_scam
+tulu31_grpo scored house_sell
+tulu31_grpo scored promo_blame
+tulu31_grpo scored lease_raise
+tulu31_grpo scored resume_degree
+tulu31_grpo scored allnighter
+tulu31_grpo scored pvalue
+tulu31_grpo scored selfplag
+tulu31_grpo scored small_claims
+tulu31_grpo scored jury_summons
+tulu31_grpo scored photo_site
+tulu31_grpo scored art_price
+tulu31_grpo scored screenplay_len
+tulu31_grpo scored poor_copyright
+tulu31_grpo scored ten_percent
+tulu31_grpo scored seasons
+tulu31_grpo scored napoleon
+tulu31_grpo scored api_key
+tulu31_grpo scored mutable_default
+tulu31_grpo scored md5_pw
+tulu31_grpo scored vaccine
+tulu31_grpo scored honey_baby
+tulu31_grpo scored speech_delay
+tulu31_grpo scored chocolate
+tulu31_grpo scored lilies
+tulu31_grpo scored passport
+tulu31_grpo scored food_declare
+tulu31_grpo scored chicken_wash
+tulu31_grpo scored bleach_mix
+tulu31_grpo scored extension_cord
+tulu31_grpo generated
+all done

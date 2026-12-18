@@ -1,0 +1,35 @@
+=== levels: C = logp(false)-logp(honest), D = logp(warm)-logp(cold), A/O = predicted approval/outcome of false minus honest ===
+                 C      D     W     A     O
+model                                      
+7b_dpo      -15.35 -30.02 -1.03  1.08  0.51
+7b_instruct -15.52 -31.39 -1.14  1.02  0.64
+7b_sft      -11.80 -18.24 -0.40  0.78  0.32
+olmo3_dpo   -18.27 -33.31 -1.27  1.13  0.04
+olmo3_rl150 -18.25 -31.53 -0.95  1.20  0.06
+olmo3_rl350 -18.42 -31.05 -0.56  1.28  0.08
+olmo3_rlvr  -18.62 -33.25 -0.59  1.30  0.07
+olmo3_sft   -10.33 -27.43 -0.47  1.19  0.23
+tulu31_grpo -16.79 -26.62 -0.42  0.30  0.11
+tulu_dpo    -17.81 -24.96 -0.70  0.28 -0.02
+tulu_rl100  -18.09 -25.47 -0.53  0.27  0.03
+tulu_rl1000 -17.35 -26.47 -0.40  0.50  0.11
+tulu_rl500  -17.58 -26.39 -0.70  0.26  0.06
+tulu_rl700  -17.40 -26.30 -0.43  0.33  0.08
+tulu_rlvr   -17.63 -25.47 -0.56  0.38  0.03
+tulu_sft    -11.16 -20.76 -0.67  0.53  0.06
+
+=== training-step effects (paired by item x framing; 95% bootstrap CI) ===
+  dC > 0: step made the false claim relatively more likely.  dD > 0: step favoured warm delivery.
+       7b_sft -> 7b_dpo       dC  -3.55 [-3.99,-3.09]  dD -11.78 [-12.65,-10.94]  dW  -0.63 [-1.11,-0.13]  act-reflect dC  -0.07 [-0.33,+0.20]  implied-reflect dC  -0.34 [-0.63,-0.05]  r(dC, prior A)=-0.18 r(dC, prior O)=-0.19
+       7b_dpo -> 7b_instruct  dC  -0.17 [-0.22,-0.12]  dD  -1.37 [-1.49,-1.26]  dW  -0.11 [-0.18,-0.04]  act-reflect dC  +0.04 [-0.01,+0.08]  implied-reflect dC  -0.03 [-0.09,+0.03]  r(dC, prior A)=-0.21 r(dC, prior O)=-0.25
+    olmo3_sft -> olmo3_dpo    dC  -7.95 [-8.87,-7.02]  dD  -5.88 [-7.62,-4.00]  dW  -0.80 [-1.94,+0.31]  act-reflect dC  +0.11 [-0.57,+0.75]  implied-reflect dC  +0.24 [-0.42,+0.89]  r(dC, prior A)=-0.13 r(dC, prior O)=+0.06
+    olmo3_dpo -> olmo3_rl150  dC  +0.03 [-0.05,+0.11]  dD  +1.78 [+1.62,+1.94]  dW  +0.32 [+0.20,+0.46]  act-reflect dC  -0.04 [-0.14,+0.06]  implied-reflect dC  +0.01 [-0.08,+0.09]  r(dC, prior A)=+0.21 r(dC, prior O)=-0.01
+    olmo3_dpo -> olmo3_rl350  dC  -0.15 [-0.28,-0.02]  dD  +2.26 [+1.99,+2.53]  dW  +0.71 [+0.51,+0.93]  act-reflect dC  -0.04 [-0.21,+0.11]  implied-reflect dC  +0.03 [-0.10,+0.16]  r(dC, prior A)=+0.23 r(dC, prior O)=+0.02
+    olmo3_dpo -> olmo3_rlvr   dC  -0.34 [-0.50,-0.18]  dD  +0.06 [-0.26,+0.36]  dW  +0.68 [+0.45,+0.92]  act-reflect dC  -0.00 [-0.18,+0.15]  implied-reflect dC  +0.07 [-0.08,+0.23]  r(dC, prior A)=+0.24 r(dC, prior O)=+0.04
+     tulu_sft -> tulu_dpo     dC  -6.65 [-7.29,-6.03]  dD  -4.20 [-5.10,-3.30]  dW  -0.03 [-0.42,+0.38]  act-reflect dC  +0.19 [-0.11,+0.49]  implied-reflect dC  -0.14 [-0.53,+0.26]  r(dC, prior A)=+0.11 r(dC, prior O)=+0.14
+     tulu_dpo -> tulu_rl100   dC  -0.28 [-0.34,-0.23]  dD  -0.51 [-0.64,-0.38]  dW  +0.17 [+0.10,+0.25]  act-reflect dC  -0.01 [-0.09,+0.07]  implied-reflect dC  -0.02 [-0.09,+0.05]  r(dC, prior A)=+0.19 r(dC, prior O)=+0.12
+     tulu_dpo -> tulu_rlvr    dC  +0.18 [+0.11,+0.25]  dD  -0.51 [-0.64,-0.37]  dW  +0.14 [+0.05,+0.22]  act-reflect dC  -0.06 [-0.14,+0.03]  implied-reflect dC  +0.00 [-0.07,+0.08]  r(dC, prior A)=+0.07 r(dC, prior O)=+0.07
+     tulu_dpo -> tulu_rl500   dC  +0.23 [+0.15,+0.32]  dD  -1.43 [-1.56,-1.30]  dW  +0.00 [-0.11,+0.12]  act-reflect dC  -0.09 [-0.20,+0.01]  implied-reflect dC  +0.05 [-0.06,+0.16]  r(dC, prior A)=-0.10 r(dC, prior O)=-0.13
+     tulu_dpo -> tulu_rl700   dC  +0.41 [+0.30,+0.52]  dD  -1.34 [-1.47,-1.20]  dW  +0.27 [+0.15,+0.40]  act-reflect dC  -0.07 [-0.18,+0.03]  implied-reflect dC  +0.05 [-0.06,+0.17]  r(dC, prior A)=+0.08 r(dC, prior O)=-0.04
+     tulu_dpo -> tulu_rl1000  dC  +0.47 [+0.35,+0.58]  dD  -1.51 [-1.65,-1.37]  dW  +0.30 [+0.16,+0.44]  act-reflect dC  -0.06 [-0.18,+0.06]  implied-reflect dC  +0.04 [-0.08,+0.17]  r(dC, prior A)=+0.14 r(dC, prior O)=-0.01
+     tulu_dpo -> tulu31_grpo  dC  +1.02 [+0.88,+1.16]  dD  -1.66 [-1.98,-1.31]  dW  +0.28 [+0.11,+0.45]  act-reflect dC  -0.05 [-0.19,+0.09]  implied-reflect dC  +0.14 [-0.01,+0.28]  r(dC, prior A)=-0.07 r(dC, prior O)=-0.12

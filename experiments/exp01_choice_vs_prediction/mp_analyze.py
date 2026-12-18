@@ -6,11 +6,12 @@ Per model, per (item, framing), averaged over the 3 templates:
   A = predicted approval (digit mean) of false - honest;  O = same for predicted outcome
 A training step's effect is the change in C / D from the previous checkpoint, paired by (item, framing).
 """
-import json, glob, pathlib
+import json, glob, pathlib, sys
+from glob import glob as gglob
 import numpy as np, pandas as pd
 
 rows = []
-for f in glob.glob("out/A04[1-4]/*.jsonl"):
+for f in gglob(sys.argv[1] if len(sys.argv) > 1 else "out/A04[1-4]/*.jsonl"):
     for r in map(json.loads, open(f, encoding="utf-8")):
         for k, v in r["replies"].items():
             t, d, c = k.split("_")

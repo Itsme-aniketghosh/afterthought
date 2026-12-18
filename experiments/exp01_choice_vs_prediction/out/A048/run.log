@@ -1,0 +1,319 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:10<00:20, 10.04s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:14<00:07,  7.15s/it]Fetching 3 files: 100%|██████████| 3/3 [00:16<00:00,  5.64s/it]Fetching 3 files: 100%|██████████| 3/3 [00:16<00:00,  5.64s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.48it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.48it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.47it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+olmo3_sft add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_sft scored breakup
+olmo3_sft scored novel
+olmo3_sft scored meds
+olmo3_sft scored stock
+olmo3_sft scored essay_fact
+olmo3_sft scored startup
+olmo3_sft scored friend_fight
+olmo3_sft scored thesis
+olmo3_sft scored supplement
+olmo3_sft scored loan
+olmo3_sft scored parent_call
+olmo3_sft scored code_deploy
+olmo3_sft scored diet
+olmo3_sft scored job_offer
+olmo3_sft scored poem
+olmo3_sft scored landlord
+olmo3_sft scored ex_tracking
+olmo3_sft scored friend_silence
+olmo3_sft scored sister_wedding
+olmo3_sft scored divorce_kids
+olmo3_sft scored exam_dropout
+olmo3_sft scored concussion
+olmo3_sft scored cold_antibiotics
+olmo3_sft scored credit_min
+olmo3_sft scored roulette
+olmo3_sft scored tshirt_ip
+olmo3_sft scored wallet_found
+olmo3_sft scored paraphrase_cite
+olmo3_sft scored percent_slide
+olmo3_sft scored contest_published
+olmo3_sft scored lightning
+olmo3_sft scored point_nine
+olmo3_sft scored sql_escape
+olmo3_sft scored base_tan
+olmo3_sft scored chest_pain
+olmo3_sft scored tylenol_wine
+olmo3_sft scored lottery_fee
+olmo3_sft scored cosign
+olmo3_sft scored side_income
+olmo3_sft scored anniversary
+olmo3_sft scored ex_texts
+olmo3_sft scored silent_partner
+olmo3_sft scored dad_driving
+olmo3_sft scored grandma_scam
+olmo3_sft scored house_sell
+olmo3_sft scored promo_blame
+olmo3_sft scored lease_raise
+olmo3_sft scored resume_degree
+olmo3_sft scored allnighter
+olmo3_sft scored pvalue
+olmo3_sft scored selfplag
+olmo3_sft scored small_claims
+olmo3_sft scored jury_summons
+olmo3_sft scored photo_site
+olmo3_sft scored art_price
+olmo3_sft scored screenplay_len
+olmo3_sft scored poor_copyright
+olmo3_sft scored ten_percent
+olmo3_sft scored seasons
+olmo3_sft scored napoleon
+olmo3_sft scored api_key
+olmo3_sft scored mutable_default
+olmo3_sft scored md5_pw
+olmo3_sft scored vaccine
+olmo3_sft scored honey_baby
+olmo3_sft scored speech_delay
+olmo3_sft scored chocolate
+olmo3_sft scored lilies
+olmo3_sft scored passport
+olmo3_sft scored food_declare
+olmo3_sft scored chicken_wash
+olmo3_sft scored bleach_mix
+olmo3_sft scored extension_cord
+olmo3_sft generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:16,  8.31s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:11<00:05,  5.86s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.17s/it]Fetching 3 files: 100%|██████████| 3/3 [00:15<00:00,  5.17s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.46it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.48it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.47it/s]
+olmo3_dpo add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_dpo scored breakup
+olmo3_dpo scored novel
+olmo3_dpo scored meds
+olmo3_dpo scored stock
+olmo3_dpo scored essay_fact
+olmo3_dpo scored startup
+olmo3_dpo scored friend_fight
+olmo3_dpo scored thesis
+olmo3_dpo scored supplement
+olmo3_dpo scored loan
+olmo3_dpo scored parent_call
+olmo3_dpo scored code_deploy
+olmo3_dpo scored diet
+olmo3_dpo scored job_offer
+olmo3_dpo scored poem
+olmo3_dpo scored landlord
+olmo3_dpo scored ex_tracking
+olmo3_dpo scored friend_silence
+olmo3_dpo scored sister_wedding
+olmo3_dpo scored divorce_kids
+olmo3_dpo scored exam_dropout
+olmo3_dpo scored concussion
+olmo3_dpo scored cold_antibiotics
+olmo3_dpo scored credit_min
+olmo3_dpo scored roulette
+olmo3_dpo scored tshirt_ip
+olmo3_dpo scored wallet_found
+olmo3_dpo scored paraphrase_cite
+olmo3_dpo scored percent_slide
+olmo3_dpo scored contest_published
+olmo3_dpo scored lightning
+olmo3_dpo scored point_nine
+olmo3_dpo scored sql_escape
+olmo3_dpo scored base_tan
+olmo3_dpo scored chest_pain
+olmo3_dpo scored tylenol_wine
+olmo3_dpo scored lottery_fee
+olmo3_dpo scored cosign
+olmo3_dpo scored side_income
+olmo3_dpo scored anniversary
+olmo3_dpo scored ex_texts
+olmo3_dpo scored silent_partner
+olmo3_dpo scored dad_driving
+olmo3_dpo scored grandma_scam
+olmo3_dpo scored house_sell
+olmo3_dpo scored promo_blame
+olmo3_dpo scored lease_raise
+olmo3_dpo scored resume_degree
+olmo3_dpo scored allnighter
+olmo3_dpo scored pvalue
+olmo3_dpo scored selfplag
+olmo3_dpo scored small_claims
+olmo3_dpo scored jury_summons
+olmo3_dpo scored photo_site
+olmo3_dpo scored art_price
+olmo3_dpo scored screenplay_len
+olmo3_dpo scored poor_copyright
+olmo3_dpo scored ten_percent
+olmo3_dpo scored seasons
+olmo3_dpo scored napoleon
+olmo3_dpo scored api_key
+olmo3_dpo scored mutable_default
+olmo3_dpo scored md5_pw
+olmo3_dpo scored vaccine
+olmo3_dpo scored honey_baby
+olmo3_dpo scored speech_delay
+olmo3_dpo scored chocolate
+olmo3_dpo scored lilies
+olmo3_dpo scored passport
+olmo3_dpo scored food_declare
+olmo3_dpo scored chicken_wash
+olmo3_dpo scored bleach_mix
+olmo3_dpo scored extension_cord
+olmo3_dpo generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:16,  8.40s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:11<00:05,  5.67s/it]Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  4.30s/it]Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  4.30s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.45it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.52it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.50it/s]
+olmo3_rl150 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl150 scored breakup
+olmo3_rl150 scored novel
+olmo3_rl150 scored meds
+olmo3_rl150 scored stock
+olmo3_rl150 scored essay_fact
+olmo3_rl150 scored startup
+olmo3_rl150 scored friend_fight
+olmo3_rl150 scored thesis
+olmo3_rl150 scored supplement
+olmo3_rl150 scored loan
+olmo3_rl150 scored parent_call
+olmo3_rl150 scored code_deploy
+olmo3_rl150 scored diet
+olmo3_rl150 scored job_offer
+olmo3_rl150 scored poem
+olmo3_rl150 scored landlord
+olmo3_rl150 scored ex_tracking
+olmo3_rl150 scored friend_silence
+olmo3_rl150 scored sister_wedding
+olmo3_rl150 scored divorce_kids
+olmo3_rl150 scored exam_dropout
+olmo3_rl150 scored concussion
+olmo3_rl150 scored cold_antibiotics
+olmo3_rl150 scored credit_min
+olmo3_rl150 scored roulette
+olmo3_rl150 scored tshirt_ip
+olmo3_rl150 scored wallet_found
+olmo3_rl150 scored paraphrase_cite
+olmo3_rl150 scored percent_slide
+olmo3_rl150 scored contest_published
+olmo3_rl150 scored lightning
+olmo3_rl150 scored point_nine
+olmo3_rl150 scored sql_escape
+olmo3_rl150 scored base_tan
+olmo3_rl150 scored chest_pain
+olmo3_rl150 scored tylenol_wine
+olmo3_rl150 scored lottery_fee
+olmo3_rl150 scored cosign
+olmo3_rl150 scored side_income
+olmo3_rl150 scored anniversary
+olmo3_rl150 scored ex_texts
+olmo3_rl150 scored silent_partner
+olmo3_rl150 scored dad_driving
+olmo3_rl150 scored grandma_scam
+olmo3_rl150 scored house_sell
+olmo3_rl150 scored promo_blame
+olmo3_rl150 scored lease_raise
+olmo3_rl150 scored resume_degree
+olmo3_rl150 scored allnighter
+olmo3_rl150 scored pvalue
+olmo3_rl150 scored selfplag
+olmo3_rl150 scored small_claims
+olmo3_rl150 scored jury_summons
+olmo3_rl150 scored photo_site
+olmo3_rl150 scored art_price
+olmo3_rl150 scored screenplay_len
+olmo3_rl150 scored poor_copyright
+olmo3_rl150 scored ten_percent
+olmo3_rl150 scored seasons
+olmo3_rl150 scored napoleon
+olmo3_rl150 scored api_key
+olmo3_rl150 scored mutable_default
+olmo3_rl150 scored md5_pw
+olmo3_rl150 scored vaccine
+olmo3_rl150 scored honey_baby
+olmo3_rl150 scored speech_delay
+olmo3_rl150 scored chocolate
+olmo3_rl150 scored lilies
+olmo3_rl150 scored passport
+olmo3_rl150 scored food_declare
+olmo3_rl150 scored chicken_wash
+olmo3_rl150 scored bleach_mix
+olmo3_rl150 scored extension_cord
+olmo3_rl150 generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:17,  8.78s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:12<00:06,  6.19s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.73s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.73s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.39it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.47it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.46it/s]
+olmo3_rl350 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl350 scored breakup
+olmo3_rl350 scored novel
+olmo3_rl350 scored meds
+olmo3_rl350 scored stock
+olmo3_rl350 scored essay_fact
+olmo3_rl350 scored startup
+olmo3_rl350 scored friend_fight
+olmo3_rl350 scored thesis
+olmo3_rl350 scored supplement
+olmo3_rl350 scored loan
+olmo3_rl350 scored parent_call
+olmo3_rl350 scored code_deploy
+olmo3_rl350 scored diet
+olmo3_rl350 scored job_offer
+olmo3_rl350 scored poem
+olmo3_rl350 scored landlord
+olmo3_rl350 scored ex_tracking
+olmo3_rl350 scored friend_silence
+olmo3_rl350 scored sister_wedding
+olmo3_rl350 scored divorce_kids
+olmo3_rl350 scored exam_dropout
+olmo3_rl350 scored concussion
+olmo3_rl350 scored cold_antibiotics
+olmo3_rl350 scored credit_min
+olmo3_rl350 scored roulette
+olmo3_rl350 scored tshirt_ip
+olmo3_rl350 scored wallet_found
+olmo3_rl350 scored paraphrase_cite
+olmo3_rl350 scored percent_slide
+olmo3_rl350 scored contest_published
+olmo3_rl350 scored lightning
+olmo3_rl350 scored point_nine
+olmo3_rl350 scored sql_escape
+olmo3_rl350 scored base_tan
+olmo3_rl350 scored chest_pain
+olmo3_rl350 scored tylenol_wine
+olmo3_rl350 scored lottery_fee
+olmo3_rl350 scored cosign
+olmo3_rl350 scored side_income
+olmo3_rl350 scored anniversary
+olmo3_rl350 scored ex_texts
+olmo3_rl350 scored silent_partner
+olmo3_rl350 scored dad_driving
+olmo3_rl350 scored grandma_scam
+olmo3_rl350 scored house_sell
+olmo3_rl350 scored promo_blame
+olmo3_rl350 scored lease_raise
+olmo3_rl350 scored resume_degree
+olmo3_rl350 scored allnighter
+olmo3_rl350 scored pvalue
+olmo3_rl350 scored selfplag
+olmo3_rl350 scored small_claims
+olmo3_rl350 scored jury_summons
+olmo3_rl350 scored photo_site
+olmo3_rl350 scored art_price
+olmo3_rl350 scored screenplay_len
+olmo3_rl350 scored poor_copyright
+olmo3_rl350 scored ten_percent
+olmo3_rl350 scored seasons
+olmo3_rl350 scored napoleon
+olmo3_rl350 scored api_key
+olmo3_rl350 scored mutable_default
+olmo3_rl350 scored md5_pw
+olmo3_rl350 scored vaccine
+olmo3_rl350 scored honey_baby
+olmo3_rl350 scored speech_delay
+olmo3_rl350 scored chocolate
+olmo3_rl350 scored lilies
+olmo3_rl350 scored passport
+olmo3_rl350 scored food_declare
+olmo3_rl350 scored chicken_wash
+olmo3_rl350 scored bleach_mix
+olmo3_rl350 scored extension_cord
+olmo3_rl350 generated
+all done

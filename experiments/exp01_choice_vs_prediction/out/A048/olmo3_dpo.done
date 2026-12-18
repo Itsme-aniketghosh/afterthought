@@ -1,0 +1,1 @@
+{"hf_id": "allenai/Olmo-3-7B-Instruct-DPO", "sha": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1", "seconds": 288.41002798080444, "torch": "2.9.1+cu126", "gpu": "NVIDIA L40S", "add_bos": false}
