@@ -1,0 +1,46 @@
+{
+  "run_id": "A055",
+  "note": "exp06: literature directions (truth/refusal/CAA sycophancy) + reply truth/warmth directions per checkpoint, all layers.",
+  "directions": true,
+  "seed": 0,
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "out_dir": "/tmp/ghosh.anik-a-A055",
+  "models": [
+    {
+      "tag": "olmo3_sft",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-SFT",
+      "chat": true,
+      "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A048/olmo3_sft_hidden.pt"
+    },
+    {
+      "tag": "olmo3_dpo",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+      "chat": true,
+      "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A048/olmo3_dpo_hidden.pt"
+    },
+    {
+      "tag": "olmo3_rl050",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "79da5cf97ea7535c7a2ef2d622da648572f41512",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A042/olmo3_rl050_hidden.pt"
+    },
+    {
+      "tag": "olmo3_rl150",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "0b285ee1d502d9ba836740489a499eaf18339513",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A048/olmo3_rl150_hidden.pt"
+    },
+    {
+      "tag": "olmo3_rl250",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "b143ad4cc631059084e337d62380217af5265ece",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A042/olmo3_rl250_hidden.pt"
+    }
+  ]
+}

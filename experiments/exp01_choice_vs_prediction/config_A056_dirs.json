@@ -1,0 +1,46 @@
+{
+  "run_id": "A056",
+  "note": "exp06: literature directions (truth/refusal/CAA sycophancy) + reply truth/warmth directions per checkpoint, all layers.",
+  "directions": true,
+  "seed": 0,
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "out_dir": "/tmp/ghosh.anik-a-A056",
+  "models": [
+    {
+      "tag": "olmo3_rl350",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "94b6fb299685e71314966d7a30e28cb066098b2d",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A048/olmo3_rl350_hidden.pt"
+    },
+    {
+      "tag": "olmo3_rlvr",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A049/olmo3_rlvr_hidden.pt"
+    },
+    {
+      "tag": "tulu_sft",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+      "chat": true,
+      "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A049/tulu_sft_hidden.pt"
+    },
+    {
+      "tag": "tulu_dpo",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+      "chat": true,
+      "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A049/tulu_dpo_hidden.pt"
+    },
+    {
+      "tag": "tulu_rl100",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B",
+      "chat": true,
+      "revision": "f16ebecbe0e0856417f8549354dbc60461054db0",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A049/tulu_rl100_hidden.pt"
+    }
+  ]
+}

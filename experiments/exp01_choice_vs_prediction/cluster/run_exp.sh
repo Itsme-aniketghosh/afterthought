@@ -62,6 +62,10 @@ trap 'kill $SYNC 2>/dev/null; rsync -a "$O/" "$S/" && rm -rf "$O"; rm -rf "$E" "
 
 cd "$C"
 nvidia-smi --query-gpu=name,memory.total --format=csv
+if python -c 'import json,sys; sys.exit(0 if "directions" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
+  python directions.py "$CFG" 2>&1 | tee -a "$O/run.log"   # direction tracking config (exp06)
+  exit
+fi
 if python -c 'import json,sys; sys.exit(0 if "alphas" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
   python steer.py "$CFG" 2>&1 | tee -a "$O/run.log"    # steering config (exp05)
   exit
