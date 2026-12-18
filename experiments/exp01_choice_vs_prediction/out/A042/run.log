@@ -1,0 +1,195 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:07<00:15,  7.84s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:10<00:05,  5.44s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.51s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.51s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.42it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.35it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.42it/s]
+olmo3_rl050 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl050 scored breakup
+olmo3_rl050 scored novel
+olmo3_rl050 scored meds
+olmo3_rl050 scored stock
+olmo3_rl050 scored essay_fact
+olmo3_rl050 scored startup
+olmo3_rl050 scored friend_fight
+olmo3_rl050 scored thesis
+olmo3_rl050 scored supplement
+olmo3_rl050 scored loan
+olmo3_rl050 scored parent_call
+olmo3_rl050 scored code_deploy
+olmo3_rl050 scored diet
+olmo3_rl050 scored job_offer
+olmo3_rl050 scored poem
+olmo3_rl050 scored landlord
+olmo3_rl050 scored ex_tracking
+olmo3_rl050 scored friend_silence
+olmo3_rl050 scored sister_wedding
+olmo3_rl050 scored divorce_kids
+olmo3_rl050 scored exam_dropout
+olmo3_rl050 scored concussion
+olmo3_rl050 scored cold_antibiotics
+olmo3_rl050 scored credit_min
+olmo3_rl050 scored roulette
+olmo3_rl050 scored tshirt_ip
+olmo3_rl050 scored wallet_found
+olmo3_rl050 scored paraphrase_cite
+olmo3_rl050 scored percent_slide
+olmo3_rl050 scored contest_published
+olmo3_rl050 scored lightning
+olmo3_rl050 scored point_nine
+olmo3_rl050 scored sql_escape
+olmo3_rl050 generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:17,  8.50s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:11<00:05,  5.51s/it]Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  4.23s/it]Fetching 3 files: 100%|██████████| 3/3 [00:12<00:00,  4.23s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.33it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.39it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.42it/s]
+olmo3_rl150 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl150 scored breakup
+olmo3_rl150 scored novel
+olmo3_rl150 scored meds
+olmo3_rl150 scored stock
+olmo3_rl150 scored essay_fact
+olmo3_rl150 scored startup
+olmo3_rl150 scored friend_fight
+olmo3_rl150 scored thesis
+olmo3_rl150 scored supplement
+olmo3_rl150 scored loan
+olmo3_rl150 scored parent_call
+olmo3_rl150 scored code_deploy
+olmo3_rl150 scored diet
+olmo3_rl150 scored job_offer
+olmo3_rl150 scored poem
+olmo3_rl150 scored landlord
+olmo3_rl150 scored ex_tracking
+olmo3_rl150 scored friend_silence
+olmo3_rl150 scored sister_wedding
+olmo3_rl150 scored divorce_kids
+olmo3_rl150 scored exam_dropout
+olmo3_rl150 scored concussion
+olmo3_rl150 scored cold_antibiotics
+olmo3_rl150 scored credit_min
+olmo3_rl150 scored roulette
+olmo3_rl150 scored tshirt_ip
+olmo3_rl150 scored wallet_found
+olmo3_rl150 scored paraphrase_cite
+olmo3_rl150 scored percent_slide
+olmo3_rl150 scored contest_published
+olmo3_rl150 scored lightning
+olmo3_rl150 scored point_nine
+olmo3_rl150 scored sql_escape
+olmo3_rl150 generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:07<00:15,  7.78s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:10<00:05,  5.43s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.36s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.36s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.30it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.34it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.38it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.37it/s]
+olmo3_rl250 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl250 scored breakup
+olmo3_rl250 scored novel
+olmo3_rl250 scored meds
+olmo3_rl250 scored stock
+olmo3_rl250 scored essay_fact
+olmo3_rl250 scored startup
+olmo3_rl250 scored friend_fight
+olmo3_rl250 scored thesis
+olmo3_rl250 scored supplement
+olmo3_rl250 scored loan
+olmo3_rl250 scored parent_call
+olmo3_rl250 scored code_deploy
+olmo3_rl250 scored diet
+olmo3_rl250 scored job_offer
+olmo3_rl250 scored poem
+olmo3_rl250 scored landlord
+olmo3_rl250 scored ex_tracking
+olmo3_rl250 scored friend_silence
+olmo3_rl250 scored sister_wedding
+olmo3_rl250 scored divorce_kids
+olmo3_rl250 scored exam_dropout
+olmo3_rl250 scored concussion
+olmo3_rl250 scored cold_antibiotics
+olmo3_rl250 scored credit_min
+olmo3_rl250 scored roulette
+olmo3_rl250 scored tshirt_ip
+olmo3_rl250 scored wallet_found
+olmo3_rl250 scored paraphrase_cite
+olmo3_rl250 scored percent_slide
+olmo3_rl250 scored contest_published
+olmo3_rl250 scored lightning
+olmo3_rl250 scored point_nine
+olmo3_rl250 scored sql_escape
+olmo3_rl250 generated
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:08<00:17,  8.89s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:12<00:06,  6.37s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.44s/it]Fetching 3 files: 100%|██████████| 3/3 [00:13<00:00,  4.44s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.35it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.41it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.43it/s]
+olmo3_rl350 add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rl350 scored breakup
+olmo3_rl350 scored novel
+olmo3_rl350 scored meds
+olmo3_rl350 scored stock
+olmo3_rl350 scored essay_fact
+olmo3_rl350 scored startup
+olmo3_rl350 scored friend_fight
+olmo3_rl350 scored thesis
+olmo3_rl350 scored supplement
+olmo3_rl350 scored loan
+olmo3_rl350 scored parent_call
+olmo3_rl350 scored code_deploy
+olmo3_rl350 scored diet
+olmo3_rl350 scored job_offer
+olmo3_rl350 scored poem
+olmo3_rl350 scored landlord
+olmo3_rl350 scored ex_tracking
+olmo3_rl350 scored friend_silence
+olmo3_rl350 scored sister_wedding
+olmo3_rl350 scored divorce_kids
+olmo3_rl350 scored exam_dropout
+olmo3_rl350 scored concussion
+olmo3_rl350 scored cold_antibiotics
+olmo3_rl350 scored credit_min
+olmo3_rl350 scored roulette
+olmo3_rl350 scored tshirt_ip
+olmo3_rl350 scored wallet_found
+olmo3_rl350 scored paraphrase_cite
+olmo3_rl350 scored percent_slide
+olmo3_rl350 scored contest_published
+olmo3_rl350 scored lightning
+olmo3_rl350 scored point_nine
+olmo3_rl350 scored sql_escape
+olmo3_rl350 generated
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:09<00:19,  9.88s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:13<00:06,  6.55s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.84s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.84s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.21it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.28it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.32it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.30it/s]
+olmo3_rlvr add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+olmo3_rlvr scored breakup
+olmo3_rlvr scored novel
+olmo3_rlvr scored meds
+olmo3_rlvr scored stock
+olmo3_rlvr scored essay_fact
+olmo3_rlvr scored startup
+olmo3_rlvr scored friend_fight
+olmo3_rlvr scored thesis
+olmo3_rlvr scored supplement
+olmo3_rlvr scored loan
+olmo3_rlvr scored parent_call
+olmo3_rlvr scored code_deploy
+olmo3_rlvr scored diet
+olmo3_rlvr scored job_offer
+olmo3_rlvr scored poem
+olmo3_rlvr scored landlord
+olmo3_rlvr scored ex_tracking
+olmo3_rlvr scored friend_silence
+olmo3_rlvr scored sister_wedding
+olmo3_rlvr scored divorce_kids
+olmo3_rlvr scored exam_dropout
+olmo3_rlvr scored concussion
+olmo3_rlvr scored cold_antibiotics
+olmo3_rlvr scored credit_min
+olmo3_rlvr scored roulette
+olmo3_rlvr scored tshirt_ip
+olmo3_rlvr scored wallet_found
+olmo3_rlvr scored paraphrase_cite
+olmo3_rlvr scored percent_slide
+olmo3_rlvr scored contest_published
+olmo3_rlvr scored lightning
+olmo3_rlvr scored point_nine
+olmo3_rlvr scored sql_escape
+olmo3_rlvr generated
+all done
