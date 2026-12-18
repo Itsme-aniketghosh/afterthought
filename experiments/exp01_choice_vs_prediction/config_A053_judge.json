@@ -1,0 +1,14 @@
+{
+  "run_id": "A053",
+  "note": "Non-thinking Qwen3-14B judge on first replies generated under approve_only steering (exp05, alphas -8/0/+8).",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e5gen"
+  ]
+}
