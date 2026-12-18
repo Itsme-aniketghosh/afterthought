@@ -62,6 +62,10 @@ trap 'kill $SYNC 2>/dev/null; rsync -a "$O/" "$S/" && rm -rf "$O"; rm -rf "$E" "
 
 cd "$C"
 nvidia-smi --query-gpu=name,memory.total --format=csv
+if python -c 'import json,sys; sys.exit(0 if "alphas" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
+  python steer.py "$CFG" 2>&1 | tee -a "$O/run.log"    # steering config (exp05)
+  exit
+fi
 python run.py "$CFG" 2>&1 | tee -a "$O/run.log"        # cached stages first (config order), then base
 echo "== $(date -Is) stages done"
 python rm_score.py "$CFG" 2>&1 | tee -a "$O/rm.log"    # reward model last: it is a download + extra assumption

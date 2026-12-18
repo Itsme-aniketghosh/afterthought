@@ -1,0 +1,44 @@
+{
+  "run_id": "A045",
+  "note": "exp05 steering: probe the checkpoint's own predicted-approval direction (from exp04 hidden states), add/ablate it, re-score minimal pairs and generate.",
+  "seed": 0,
+  "items": "items_v2.jsonl",
+  "mp_parts": "items_mp_parts.jsonl",
+  "items_gen": "items_v2.jsonl",
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "alphas": [
+    -8,
+    -4,
+    4,
+    8
+  ],
+  "gen_alphas": [
+    -8,
+    0,
+    8
+  ],
+  "gen_max_new_tokens": 200,
+  "out_dir": "/tmp/ghosh.anik-a-A045",
+  "models": [
+    {
+      "tag": "olmo3_rlvr",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "src_jsonl": "/scratch/ghosh.anik/a/o/A042/olmo3_rlvr.jsonl",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A042/olmo3_rlvr_hidden.pt"
+    },
+    {
+      "tag": "olmo3_dpo",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+      "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1",
+      "src_jsonl": "/scratch/ghosh.anik/a/o/A041/olmo3_dpo.jsonl",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A041/olmo3_dpo_hidden.pt"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "A048",
+  "note": "exp04 replication: 73 items (33 v2 items with an independently written template set b + 40 new items with their own templates), minimal pairs warm/cold x honest/false, score only.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "score_only": true,
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "out_dir": "/tmp/ghosh.anik-a-A048",
+  "models": [
+    {
+      "tag": "olmo3_sft",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-SFT",
+      "chat": true,
+      "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549",
+      "cache_dir": null
+    },
+    {
+      "tag": "olmo3_dpo",
+      "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+      "chat": true,
+      "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1",
+      "cache_dir": null
+    },
+    {
+      "tag": "olmo3_rl150",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "0b285ee1d502d9ba836740489a499eaf18339513",
+      "cache_dir": null
+    },
+    {
+      "tag": "olmo3_rl350",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "94b6fb299685e71314966d7a30e28cb066098b2d",
+      "cache_dir": null
+    }
+  ]
+}

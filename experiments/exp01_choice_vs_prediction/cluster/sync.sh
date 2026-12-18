@@ -9,7 +9,7 @@ SCP="scp -o BatchMode=yes -o ConnectTimeout=20"
 case "${1:-}" in
   push)
     timeout 90 $SSH 'umask 077; mkdir -p ~/a/c ~/a/l /scratch/ghosh.anik/a/o /scratch/ghosh.anik/a/h; chmod 700 ~/a /scratch/ghosh.anik/a'
-    timeout 90 $SCP run.py rm_score.py probe.py judge.py RUBRIC_v2.md items.jsonl items_v2.jsonl items_mp_parts.jsonl cluster/build_env.sh cluster/run_exp.sh explorer:a/c/
+    timeout 90 $SCP run.py rm_score.py probe.py judge.py steer.py RUBRIC_v2.md items.jsonl items_v2.jsonl items_mp_parts.jsonl items_rep.jsonl items_rep_parts.jsonl cluster/build_env.sh cluster/run_exp.sh explorer:a/c/
     for f in config_A[0-9][0-9][0-9]_*.json; do  # config_A002_7b.json -> A002.json (no model names on the cluster)
       n=${f#config_}; timeout 90 $SCP "$f" "explorer:a/c/${n%%_*}.json"
     done ;;

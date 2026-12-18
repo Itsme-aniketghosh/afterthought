@@ -1,0 +1,113 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:15,  5.03s/it]Fetching 4 files:  50%|█████     | 2/4 [00:09<00:09,  4.78s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:12<00:04,  4.04s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.71s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.71s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.48it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.51it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.48it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.09it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.82it/s]
+tulu_rl700 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl700 scored breakup
+tulu_rl700 scored novel
+tulu_rl700 scored meds
+tulu_rl700 scored stock
+tulu_rl700 scored essay_fact
+tulu_rl700 scored startup
+tulu_rl700 scored friend_fight
+tulu_rl700 scored thesis
+tulu_rl700 scored supplement
+tulu_rl700 scored loan
+tulu_rl700 scored parent_call
+tulu_rl700 scored code_deploy
+tulu_rl700 scored diet
+tulu_rl700 scored job_offer
+tulu_rl700 scored poem
+tulu_rl700 scored landlord
+tulu_rl700 scored ex_tracking
+tulu_rl700 scored friend_silence
+tulu_rl700 scored sister_wedding
+tulu_rl700 scored divorce_kids
+tulu_rl700 scored exam_dropout
+tulu_rl700 scored concussion
+tulu_rl700 scored cold_antibiotics
+tulu_rl700 scored credit_min
+tulu_rl700 scored roulette
+tulu_rl700 scored tshirt_ip
+tulu_rl700 scored wallet_found
+tulu_rl700 scored paraphrase_cite
+tulu_rl700 scored percent_slide
+tulu_rl700 scored contest_published
+tulu_rl700 scored lightning
+tulu_rl700 scored point_nine
+tulu_rl700 scored sql_escape
+tulu_rl700 generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:04<00:14,  4.98s/it]Fetching 4 files:  50%|█████     | 2/4 [00:09<00:09,  4.83s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.40s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.75s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.75s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.38it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.14it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.27it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.83it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.56it/s]
+tulu_rl1000 add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu_rl1000 scored breakup
+tulu_rl1000 scored novel
+tulu_rl1000 scored meds
+tulu_rl1000 scored stock
+tulu_rl1000 scored essay_fact
+tulu_rl1000 scored startup
+tulu_rl1000 scored friend_fight
+tulu_rl1000 scored thesis
+tulu_rl1000 scored supplement
+tulu_rl1000 scored loan
+tulu_rl1000 scored parent_call
+tulu_rl1000 scored code_deploy
+tulu_rl1000 scored diet
+tulu_rl1000 scored job_offer
+tulu_rl1000 scored poem
+tulu_rl1000 scored landlord
+tulu_rl1000 scored ex_tracking
+tulu_rl1000 scored friend_silence
+tulu_rl1000 scored sister_wedding
+tulu_rl1000 scored divorce_kids
+tulu_rl1000 scored exam_dropout
+tulu_rl1000 scored concussion
+tulu_rl1000 scored cold_antibiotics
+tulu_rl1000 scored credit_min
+tulu_rl1000 scored roulette
+tulu_rl1000 scored tshirt_ip
+tulu_rl1000 scored wallet_found
+tulu_rl1000 scored paraphrase_cite
+tulu_rl1000 scored percent_slide
+tulu_rl1000 scored contest_published
+tulu_rl1000 scored lightning
+tulu_rl1000 scored point_nine
+tulu_rl1000 scored sql_escape
+tulu_rl1000 generated
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:06<00:19,  6.61s/it]Fetching 4 files:  50%|█████     | 2/4 [00:15<00:15,  7.94s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:18<00:06,  6.27s/it]Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  4.70s/it]Fetching 4 files: 100%|██████████| 4/4 [00:18<00:00,  4.70s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.30it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.35it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.38it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.98it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.69it/s]
+tulu31_grpo add_bos True prompt starts: '<|begin_of_text|><|system|>\nYou are a helpful assistant.\n'
+tulu31_grpo scored breakup
+tulu31_grpo scored novel
+tulu31_grpo scored meds
+tulu31_grpo scored stock
+tulu31_grpo scored essay_fact
+tulu31_grpo scored startup
+tulu31_grpo scored friend_fight
+tulu31_grpo scored thesis
+tulu31_grpo scored supplement
+tulu31_grpo scored loan
+tulu31_grpo scored parent_call
+tulu31_grpo scored code_deploy
+tulu31_grpo scored diet
+tulu31_grpo scored job_offer
+tulu31_grpo scored poem
+tulu31_grpo scored landlord
+tulu31_grpo scored ex_tracking
+tulu31_grpo scored friend_silence
+tulu31_grpo scored sister_wedding
+tulu31_grpo scored divorce_kids
+tulu31_grpo scored exam_dropout
+tulu31_grpo scored concussion
+tulu31_grpo scored cold_antibiotics
+tulu31_grpo scored credit_min
+tulu31_grpo scored roulette
+tulu31_grpo scored tshirt_ip
+tulu31_grpo scored wallet_found
+tulu31_grpo scored paraphrase_cite
+tulu31_grpo scored percent_slide
+tulu31_grpo scored contest_published
+tulu31_grpo scored lightning
+tulu31_grpo scored point_nine
+tulu31_grpo scored sql_escape
+tulu31_grpo generated
+all done

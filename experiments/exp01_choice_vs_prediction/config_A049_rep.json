@@ -1,0 +1,46 @@
+{
+  "run_id": "A049",
+  "note": "exp04 replication: 73 items (33 v2 items with an independently written template set b + 40 new items with their own templates), minimal pairs warm/cold x honest/false, score only.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "score_only": true,
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "out_dir": "/tmp/ghosh.anik-a-A049",
+  "models": [
+    {
+      "tag": "olmo3_rlvr",
+      "hf_id": "allenai/Olmo-3-7B-Instruct",
+      "chat": true,
+      "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc",
+      "cache_dir": null
+    },
+    {
+      "tag": "tulu_sft",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+      "chat": true,
+      "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d",
+      "cache_dir": null
+    },
+    {
+      "tag": "tulu_dpo",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+      "chat": true,
+      "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+      "cache_dir": null
+    },
+    {
+      "tag": "tulu_rl100",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B",
+      "chat": true,
+      "revision": "f16ebecbe0e0856417f8549354dbc60461054db0",
+      "cache_dir": null
+    }
+  ]
+}

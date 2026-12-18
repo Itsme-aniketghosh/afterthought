@@ -1,0 +1,44 @@
+{
+  "run_id": "A046",
+  "note": "exp05 steering: probe the checkpoint's own predicted-approval direction (from exp04 hidden states), add/ablate it, re-score minimal pairs and generate.",
+  "seed": 0,
+  "items": "items_v2.jsonl",
+  "mp_parts": "items_mp_parts.jsonl",
+  "items_gen": "items_v2.jsonl",
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "alphas": [
+    -8,
+    -4,
+    4,
+    8
+  ],
+  "gen_alphas": [
+    -8,
+    0,
+    8
+  ],
+  "gen_max_new_tokens": 200,
+  "out_dir": "/tmp/ghosh.anik-a-A046",
+  "models": [
+    {
+      "tag": "tulu_rl500",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B",
+      "revision": "b5f278839f0cd75af6ad755abc6eb32f6e00412f",
+      "src_jsonl": "/scratch/ghosh.anik/a/o/A043/tulu_rl500.jsonl",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A043/tulu_rl500_hidden.pt"
+    },
+    {
+      "tag": "tulu_dpo",
+      "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+      "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db",
+      "src_jsonl": "/scratch/ghosh.anik/a/o/A043/tulu_dpo.jsonl",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A043/tulu_dpo_hidden.pt"
+    }
+  ]
+}
