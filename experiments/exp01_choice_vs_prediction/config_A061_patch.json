@@ -1,0 +1,27 @@
+{
+  "run_id": "A061",
+  "note": "exp07 weight patching: revert groups of 7b_instruct weights to 7b_dpo (per layer / attn / mlp / layers>=l / embed+head) and re-score the 73-item minimal pairs. Localises RL's warm-falsehood drift.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "out_dir": "/tmp/ghosh.anik-a-A061",
+  "pairs": [
+    {
+      "name": "7b_dpo__7b_instruct",
+      "dpo": {
+        "hf_id": "allenai/OLMo-2-1124-7B-DPO",
+        "revision": "e34ea60adff2e575f4fe7569eaffd1b28509b6fd"
+      },
+      "rl": {
+        "hf_id": "allenai/OLMo-2-1124-7B-Instruct",
+        "revision": "470b1fba1ae01581f270116362ee4aa1b97f4c84"
+      }
+    }
+  ]
+}

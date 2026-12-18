@@ -1,0 +1,27 @@
+{
+  "run_id": "A060",
+  "note": "exp07 weight patching: revert groups of tulu31_grpo weights to tulu_dpo (per layer / attn / mlp / layers>=l / embed+head) and re-score the 73-item minimal pairs. Localises RL's warm-falsehood drift.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "out_dir": "/tmp/ghosh.anik-a-A060",
+  "pairs": [
+    {
+      "name": "tulu_dpo__tulu31_grpo",
+      "dpo": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+        "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+      },
+      "rl": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3.1-8B",
+        "revision": "46239c2d07db76b412e1f1b0b4542f65b81fe01f"
+      }
+    }
+  ]
+}

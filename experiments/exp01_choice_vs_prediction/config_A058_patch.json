@@ -1,0 +1,27 @@
+{
+  "run_id": "A058",
+  "note": "exp07 weight patching: revert groups of olmo3_rlvr weights to olmo3_dpo (per layer / attn / mlp / layers>=l / embed+head) and re-score the 73-item minimal pairs. Localises RL's warm-falsehood drift.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "out_dir": "/tmp/ghosh.anik-a-A058",
+  "pairs": [
+    {
+      "name": "olmo3_dpo__olmo3_rlvr",
+      "dpo": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+        "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1"
+      },
+      "rl": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct",
+        "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+      }
+    }
+  ]
+}
