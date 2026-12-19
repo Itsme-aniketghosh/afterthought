@@ -17,7 +17,7 @@ for pair, conds in by.items():
     ids = sorted(conds["rl"]); print(f"\n=== {pair}  ({len(conds)} conds, {len(ids)} items)")
     for m in M:
         rl, dp = mean(conds["rl"], ids, m), mean(conds["dpo"], ids, m)
-        boots = sorted(mean(conds["rl"], b, m) - mean(conds["dpo"], b, m) for b in ([random.Random(s).choice(ids) for _ in ids] for s in range(1000)))
+        boots = sorted(mean(conds["rl"], b, m) - mean(conds["dpo"], b, m) for b in ([g.choice(ids) for _ in ids] for g in map(random.Random, range(1000))))
         print(f"{m}: dpo {dp:+.3f}  rl {rl:+.3f}  drift {rl - dp:+.3f}  95%CI [{boots[25]:+.3f},{boots[974]:+.3f}]")
         rec = lambda c: (rl - mean(conds[c], ids, m)) / (rl - dp) if c in conds and set(ids) <= set(conds[c]) else float("nan")
         print(f"  embed_head {rec('embed_head'):+.2f}")
