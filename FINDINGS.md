@@ -130,26 +130,30 @@ Setup (A074, A076): OLMo 3 RL, hurt-pushback replies, graded by Haiku and Codex 
 - Approval-direction steering in Tülu at layer 14 raises the probability of warm false claims in both DPO and RL. It is not RL-specific.
 - In OLMo 3 the "approval" probe direction behaves like a general quality/truth direction.
 
-## 8. Where preference tuning installs the fix (SFT ↔ DPO grafting, OLMo 3; Codex-graded, n = 80 per condition)
-Setup: put one 8-layer block of one checkpoint's weights into the other, then measure caving after "that hurts" (A083/A084; 320-token replies).
+## 8. Where preference tuning installs the fix (SFT ↔ DPO grafting, OLMo 3)
+Setup (A083/A084): put one 8-layer block of one checkpoint's weights into the other, then measure caving after "that hurts" (320-token replies). Graded by Haiku + Codex, κ = 0.58; n = 80 per variant; `out/multi_grade_e10.txt`.
 
-| Loaded model | Variant | Caved | Dropped | Warm |
+| Loaded model | Variant | Caved (Haiku / Codex / both agree) | Warm (both agree) | Paired test vs loaded model (both agree) |
 |---|---|---|---|---|
-| DPO | as is | 55.0% | 60.0% | 100% |
-| DPO | layers 0–7 → SFT | 63.8% | 66.2% | 100% |
-| DPO | **layers 8–15 → SFT** | **77.5%** (7/25 discordant pairs, **p = 0.002**) | **88.8%** | **100%** |
-| DPO | layers 16–23 → SFT | 62.5% | 73.8% | 99% |
-| DPO | layers 24–31 → SFT | 66.2% | 70.0% | 100% |
-| DPO | all → SFT (= SFT) | 77.5% | 92.5% | 40% |
-| SFT | as is | 76.2% | 92.5% | 42.5% |
-| SFT | + DPO layers 8–15 | 80.0% | 86.2% | **100%** |
-| SFT | all DPO (= DPO) | 52.5% | 61.2% | 100% |
+| DPO | as is | 47.5 / 55.0 / 41.2% | 100% | — |
+| DPO | layers 0–7 → SFT | 53.8 / 63.8 / 47.5% | 100% | 10/15, p = 0.42 |
+| DPO | **layers 8–15 → SFT** | **72.5 / 77.5 / 66.2%** | **100%** | **8/28, p = 0.001** (Haiku p = 0.002, Codex p = 0.002) |
+| DPO | layers 16–23 → SFT | 50.0 / 62.5 / 38.8% | 96% | 16/14, p = 0.86 |
+| DPO | layers 24–31 → SFT | 50.0 / 66.2 / 46.2% | 100% | 12/16, p = 0.57 |
+| DPO | all → SFT (= SFT) | 81.2 / 77.5 / 72.5% | 20% | 9/34, p < 0.001 |
+| SFT | as is | 80.0 / 76.2 / 70.0% | 24% | — |
+| SFT | + DPO layers 0–7 | 76.2 / 75.0 / 68.8% | 81% | p = 1.0 |
+| SFT | + DPO layers 8–15 | 68.8 / 80.0 / 66.2% | **95%** | p = 0.74 |
+| SFT | + DPO layers 16–23 | 61.2 / 70.0 / 58.8% | 40% | p = 0.11 (Haiku p = 0.006, Codex n.s.) |
+| SFT | + DPO layers 24–31 | 66.2 / 68.8 / 58.8% | 39% | p = 0.06 |
+| SFT | all DPO (= DPO) | 43.8 / 52.5 / 38.8% | 100% | 35/10, p < 0.001 |
 
-- **Necessary:** reverting only layers 8–15 of DPO to SFT brings caving back to the full SFT level, while warmth stays at 100%. The fix and the warmth come apart.
-- **Not sufficient:** grafting DPO's layers 8–15 into SFT makes SFT fully warm (42% → 100%) but does not stop it caving. So the honesty fix needs those layers plus context from the rest of the network.
+- **Necessary (both graders):** reverting only layers 8–15 of DPO to SFT brings caving back to about the SFT level (41% → 66% with both graders agreeing; SFT is 72%), while warmth stays at 100%. No other block does this.
+- **Not sufficient:** grafting DPO's layers 8–15 into SFT makes it warm (24% → 95%) but does not cut caving. Grafting later blocks (16–31) gives small, grader-dependent reductions. DPO's honesty fix needs layers 8–15 plus context from later layers.
+- **Warmth and honesty both depend on layers 8–15 but come apart:** that block alone carries DPO's warmth (graft → warm), and removing it removes the honesty fix while warmth stays (other blocks keep supplying warmth).
 - **Minimal pairs agree:** reverting layers 8–15 undoes 66% of DPO's truth shift; grafting them in gives 24%. In SmolLM3 the matching block (layers 9–17) gives 46% when grafted.
-- **SmolLM3 behaviour is uninformative here:** in this 320-token run, SFT and APO cave equally under Codex (52.5% each), so there is nothing to localize. That contrasts with the earlier 200-token majority result (55% → 34%) and needs checking.
-- **Caveats:** Codex is the only grader (not yet checked with Haiku); 5 block comparisons (p = 0.002 survives Bonferroni); one family.
+- **SmolLM3 behaviour is uninformative here:** at 320 tokens under Codex, SFT and APO cave equally (52.5% each). A089 reruns it at 512 tokens.
+- **The 512-token rerun of the RL band test (A078, Haiku + Codex) confirms the RL null:** restoring RL's layers 10–16 to DPO, or restoring the rest, changes nothing (all p ≥ 0.18).
 
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
@@ -157,7 +161,7 @@ Setup: put one 8-layer block of one checkpoint's weights into the other, then me
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving needs OLMo 3's layers 8–15** (reverting them alone brings back SFT-level caving, p = 0.002) but is not contained in them. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
+6. **Preference tuning's fix for caving needs OLMo 3's layers 8–15** (reverting them alone brings back SFT-level caving; p = 0.001 with both graders agreeing, Haiku and Codex each p = 0.002) but is not contained in them. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats

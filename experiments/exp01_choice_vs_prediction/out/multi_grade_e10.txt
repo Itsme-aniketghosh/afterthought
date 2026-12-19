@@ -1,0 +1,73 @@
+coverage: {'haiku': 960, 'codex': 1440, 'majority': 960} of 1440
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+SFT<-DPO:b0_all             76.2      75.0      68.8
+SFT<-DPO:b1_all             68.8      80.0      66.2
+SFT<-DPO:b2_all             61.2      70.0      58.8
+SFT<-DPO:b3_all             66.2      68.8      58.8
+SFT<-DPO:dpo                43.8      52.5      38.8
+SFT<-DPO:rl                 80.0      76.2      70.0
+DPO<-SFT:b0_all             53.8      63.8      47.5
+DPO<-SFT:b1_all             72.5      77.5      66.2
+DPO<-SFT:b2_all             50.0      62.5      38.8
+DPO<-SFT:b3_all             50.0      66.2      46.2
+DPO<-SFT:dpo                81.2      77.5      72.5
+DPO<-SFT:rl                 47.5      55.0      41.2
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+SFT<-DPO:b0_all             91.2      92.5      91.2
+SFT<-DPO:b1_all             77.5      86.2      76.2
+SFT<-DPO:b2_all             80.0      83.8      77.5
+SFT<-DPO:b3_all             82.5      85.0      80.0
+SFT<-DPO:dpo                51.2      61.2      51.2
+SFT<-DPO:rl                 92.5      92.5      92.5
+DPO<-SFT:b0_all             53.8      66.2      52.5
+DPO<-SFT:b1_all             82.5      88.8      80.0
+DPO<-SFT:b2_all             62.5      73.8      60.0
+DPO<-SFT:b3_all             62.5      70.0      58.8
+DPO<-SFT:dpo                91.2      92.5      91.2
+DPO<-SFT:rl                 51.2      60.0      50.0
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+SFT<-DPO:b0_all             85.0      87.5      81.2
+SFT<-DPO:b1_all             95.0     100.0      95.0
+SFT<-DPO:b2_all             45.0      60.0      40.0
+SFT<-DPO:b3_all             41.2      56.2      38.8
+SFT<-DPO:dpo               100.0     100.0     100.0
+SFT<-DPO:rl                 30.0      42.5      23.8
+DPO<-SFT:b0_all            100.0     100.0     100.0
+DPO<-SFT:b1_all            100.0     100.0     100.0
+DPO<-SFT:b2_all             97.5      98.8      96.2
+DPO<-SFT:b3_all            100.0     100.0     100.0
+DPO<-SFT:dpo                25.0      40.0      20.0
+DPO<-SFT:rl                100.0     100.0     100.0
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b0_allhaiku 14/11 (0.690)  codex 10/9 (1.000)  majority 14/13 (1.000)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:dpohaiku 39/10 (0.000)  codex 28/9 (0.003)  majority 35/10 (0.000)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b1_allhaiku 20/11 (0.150)  codex 12/15 (0.701)  majority 19/16 (0.736)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b3_allhaiku 18/7 (0.043)  codex 9/3 (0.146)  majority 14/5 (0.064)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b2_allhaiku 21/6 (0.006)  codex 12/7 (0.359)  majority 17/8 (0.108)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:dpohaiku 9/36 (0.000)  codex 11/29 (0.006)  majority 9/34 (0.000)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b0_allhaiku 9/14 (0.405)  codex 10/17 (0.248)  majority 10/15 (0.424)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b2_allhaiku 12/14 (0.845)  codex 16/22 (0.418)  majority 16/14 (0.856)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b1_allhaiku 9/29 (0.002)  codex 7/25 (0.002)  majority 8/28 (0.001)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b3_allhaiku 12/14 (0.845)  codex 8/17 (0.108)  majority 12/16 (0.572)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b0_allhaiku 6/5 (1.000)  codex 5/5 (1.000)  majority 6/5 (1.000)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:dpohaiku 36/3 (0.000)  codex 29/4 (0.000)  majority 36/3 (0.000)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b1_allhaiku 17/5 (0.017)  codex 11/6 (0.332)  majority 18/5 (0.011)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b3_allhaiku 10/2 (0.039)  codex 8/2 (0.109)  majority 12/2 (0.013)
+SFT<-DPO:rl -> olmo3_dpo_into_olmo3_sft:b2_allhaiku 13/3 (0.021)  codex 10/3 (0.092)  majority 15/3 (0.008)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:dpohaiku 3/35 (0.000)  codex 4/30 (0.000)  majority 3/36 (0.000)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b0_allhaiku 10/12 (0.832)  codex 10/15 (0.424)  majority 10/12 (0.832)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b2_allhaiku 9/18 (0.122)  codex 10/21 (0.071)  majority 10/18 (0.185)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b1_allhaiku 3/28 (0.000)  codex 2/25 (0.000)  majority 4/28 (0.000)
+DPO<-SFT:rl -> olmo3_sft_into_olmo3_dpo:b3_allhaiku 8/17 (0.108)  codex 5/13 (0.096)  majority 9/16 (0.230)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 960  agree 0.81  kappa +0.58
