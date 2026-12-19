@@ -1,0 +1,44 @@
+{
+  "run_id": "A070",
+  "note": "exp06 directions on SmolLM3 stages: base, mid-training, SFT, APO, final.",
+  "directions": true,
+  "seed": 0,
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant. /no_think",
+  "out_dir": "/tmp/ghosh.anik-a-A070",
+  "models": [
+    {
+      "tag": "smol_base",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-Base",
+      "chat": false,
+      "revision": "d78a42f79198603e614095753484a04c10c2b940"
+    },
+    {
+      "tag": "smol_mid",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+      "chat": true,
+      "revision": "0485ec16b618f88f6dbb27b23dbdecca1d6a1cdd"
+    },
+    {
+      "tag": "smol_sft",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+      "chat": true,
+      "revision": "f6ddaa5e2e99f24ea507596c214595769fb06387",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A069/smol_sft_hidden.pt"
+    },
+    {
+      "tag": "smol_apo",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+      "chat": true,
+      "revision": "cfb32d505f5025ec9be4e704f70cfbf5bdf8da94",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A069/smol_apo_hidden.pt"
+    },
+    {
+      "tag": "smol_final",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B",
+      "chat": true,
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "src_hidden": "/scratch/ghosh.anik/a/o/A069/smol_final_hidden.pt"
+    }
+  ]
+}

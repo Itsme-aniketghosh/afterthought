@@ -23,7 +23,11 @@ scontrol update JobId=$SLURM_JOB_ID JobName=$R || true
 run=$(squeue -h -u $USER -t R -o %i) && grep -qx "$SLURM_JOB_ID" <<<"$run" &&
   for d in /tmp/$USER-aenv-*; do grep -qx "${d##*-}" <<<"$run" || rm -rf "$d"; done; true
 
-trap 'rm -rf "$E" "$HFT"' EXIT
+# on exit: failed/timed-out runs go back on the queue (max 4 retries), then the queue tops itself up (cluster/next.sh)
+requeue() { local t; t=$(cat "$S/.tries" 2>/dev/null || echo 0)
+  if [ "$1" -ne 0 ] && [ "$t" -lt 4 ]; then echo $((t+1)) > "$S/.tries"; echo "$R" >> "$HOME/a/queue"; fi
+  bash "$C/next.sh" || true; }
+trap 'st=$?; rm -rf "$E" "$HFT"; requeue $st' EXIT
 mkdir -p "$E" "$S" "$HFT"
 echo "== $(date -Is) env start host=$(hostname)"
 if [ -f /scratch/ghosh.anik/a/env.tar.gz ]; then
@@ -43,7 +47,14 @@ echo "== $(date -Is) env ready"
 # probe-only config: {"probe_runs": ["A002", ...]} -> probe.py on those finished runs' scratch dirs (reports written there)
 P=$(python -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1])).get("probe_runs", [])))' "$CFG")
 if python -c 'import json,sys; sys.exit(0 if "judge" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
-  cd "$C"; python judge.py "$CFG" 2>&1 | tee "$S/judge.log"   # writes judge_*.jsonl next to the batches (scratch)
+  cd "$C"
+  # optional "prep": {"dir": scratch dir, "jsonl": [finished run outputs]} -> blind grading batches in <dir>/grading2 (fails until all are done)
+  PD=$(python -c 'import json,sys; print(json.load(open(sys.argv[1])).get("prep", {}).get("dir", ""))' "$CFG")
+  if [ -n "$PD" ] && [ ! -f "$PD/grading2/key.csv" ]; then
+    python grade_prep2.py "$PD" $(python -c 'import json,sys; print(" ".join(json.load(open(sys.argv[1]))["prep"]["jsonl"]))' "$CFG") ||
+      { echo "inputs not finished; back on the queue in 20 min"; touch "$S/.delay"; echo "$R" >> "$HOME/a/queue"; exit 0; }
+  fi
+  python judge.py "$CFG" 2>&1 | tee "$S/judge.log"   # writes judge_*.jsonl next to the batches (scratch)
   exit
 fi
 if [ -n "$P" ]; then
@@ -58,7 +69,7 @@ rsync -a "$S/" "$O/"
 # periodic copy-back of small files (jsonl, .done, logs) so results can be pulled while the job runs
 ( while sleep 300; do rsync -a --exclude '*.pt' "$O/" "$S/"; done ) & SYNC=$!
 # keep $O if the final copy-back fails, so nothing is lost
-trap 'kill $SYNC 2>/dev/null; rsync -a "$O/" "$S/" && rm -rf "$O"; rm -rf "$E" "$HFT"' EXIT
+trap 'st=$?; kill $SYNC 2>/dev/null; rsync -a "$O/" "$S/" && rm -rf "$O"; rm -rf "$E" "$HFT"; requeue $st' EXIT
 
 cd "$C"
 nvidia-smi --query-gpu=name,memory.total --format=csv

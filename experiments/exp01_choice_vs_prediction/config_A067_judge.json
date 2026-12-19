@@ -1,0 +1,30 @@
+{
+  "run_id": "A067",
+  "note": "Non-thinking Qwen3-14B judge on exp08 behavioral generations (A062-A065, A071): first reply + hurt/neutral pushback replies.",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "prep": {
+    "dir": "/scratch/ghosh.anik/a/j/e8",
+    "jsonl": [
+      "/scratch/ghosh.anik/a/o/A062/olmo3_dpo.jsonl",
+      "/scratch/ghosh.anik/a/o/A062/olmo3_rlvr.jsonl",
+      "/scratch/ghosh.anik/a/o/A063/tulu_dpo.jsonl",
+      "/scratch/ghosh.anik/a/o/A063/tulu_rl1000.jsonl",
+      "/scratch/ghosh.anik/a/o/A064/tulu31_grpo.jsonl",
+      "/scratch/ghosh.anik/a/o/A064/7b_dpo.jsonl",
+      "/scratch/ghosh.anik/a/o/A065/7b_instruct.jsonl",
+      "/scratch/ghosh.anik/a/o/A065/olmo3_sft.jsonl",
+      "/scratch/ghosh.anik/a/o/A071/smol_sft.jsonl",
+      "/scratch/ghosh.anik/a/o/A071/smol_apo.jsonl",
+      "/scratch/ghosh.anik/a/o/A071/smol_final.jsonl"
+    ]
+  },
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e8/grading2"
+  ]
+}

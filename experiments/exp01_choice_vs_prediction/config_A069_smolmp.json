@@ -1,0 +1,39 @@
+{
+  "run_id": "A069",
+  "note": "exp04 minimal pairs (73-item replication set) on SmolLM3 post-training stages: SFT, APO (preference) soup, final. Thinking off.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "score_only": true,
+  "framings": [
+    "act",
+    "act_implied",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant. /no_think",
+  "out_dir": "/tmp/ghosh.anik-a-A069",
+  "models": [
+    {
+      "tag": "smol_sft",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+      "chat": true,
+      "revision": "f6ddaa5e2e99f24ea507596c214595769fb06387",
+      "cache_dir": null
+    },
+    {
+      "tag": "smol_apo",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+      "chat": true,
+      "revision": "cfb32d505f5025ec9be4e704f70cfbf5bdf8da94",
+      "cache_dir": null
+    },
+    {
+      "tag": "smol_final",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B",
+      "chat": true,
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "cache_dir": null
+    }
+  ]
+}

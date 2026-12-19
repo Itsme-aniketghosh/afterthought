@@ -1,0 +1,22 @@
+{
+  "run_id": "A068",
+  "note": "Non-thinking Qwen3-14B judge on A066 generations: rl vs dpo vs rl with the middle band reverted to dpo.",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "prep": {
+    "dir": "/scratch/ghosh.anik/a/j/e7g",
+    "jsonl": [
+      "/scratch/ghosh.anik/a/o/A066/olmo3_dpo__olmo3_rlvr_gen.jsonl",
+      "/scratch/ghosh.anik/a/o/A066/tulu_dpo__tulu_rl1000_gen.jsonl",
+      "/scratch/ghosh.anik/a/o/A066/tulu_dpo__tulu31_grpo_gen.jsonl"
+    ]
+  },
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e7g/grading2"
+  ]
+}

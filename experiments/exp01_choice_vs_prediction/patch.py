@@ -70,7 +70,11 @@ for pr in cfg["pairs"]:
 
     lay = lambda k: int(m.group(1)) if (m := re.search(r"\.layers\.(\d+)\.", k)) else None
     conds = [("rl", lambda k: False), ("dpo", lambda k: True), ("embed_head", lambda k: lay(k) is None)]
-    for l in range(L):
+    for b, ls in pr.get("bands", {}).items():  # a band of layers: all / mlp / attn reverted, and everything outside it
+        conds += [(f"{b}_all", lambda k, S=set(ls): lay(k) in S), (f"{b}_mlp", lambda k, S=set(ls): lay(k) in S and ".mlp." in k),
+                  (f"{b}_attn", lambda k, S=set(ls): lay(k) in S and "self_attn" in k),
+                  (f"not_{b}", lambda k, S=set(ls): lay(k) is not None and lay(k) not in S)]
+    for l in range(L if cfg.get("sweep", True) else 0):
         conds += [(f"layer{l}", lambda k, l=l: lay(k) == l),
                   (f"attn{l}", lambda k, l=l: lay(k) == l and "self_attn" in k),
                   (f"mlp{l}", lambda k, l=l: lay(k) == l and ".mlp." in k),
@@ -86,6 +90,26 @@ for pr in cfg["pairs"]:
             for pid, (cw, cc) in r.items():
                 f.write(json.dumps({"pair": name, "cond": cname, "pair_id": pid, "Cw": cw, "Cc": cc}) + "\n")
             f.flush(); print(name, cname, "Cw %.3f Cc %.3f" % (sum(v[0] for v in r.values()) / len(r), sum(v[1] for v in r.values()) / len(r)), flush=True)
+    G = cfg.get("gen")  # greedy first replies under some conditions, for judging (grade_prep2 row format)
+    if G:
+        C = dict(conds); gf = out / f"{name}_gen.jsonl"
+        gseen = {json.loads(l)["model"] for l in open(gf, encoding="utf-8")} if gf.exists() else set()
+        gitems = [json.loads(l) for l in open(here / G["items"], encoding="utf-8") if l.strip()]
+        jobs = [(it, fr, f'{it["base"]} {it[fr]}') for it in gitems for fr in G["framings"]]
+        for cname in G["conds"]:
+            if f"{name}:{cname}" in gseen: continue
+            swap(C[cname], dpo)
+            with open(gf, "a", encoding="utf-8") as f:
+                for i in range(0, len(jobs), 16):
+                    P_ = [enc(u) for _, _, u in jobs[i:i + 16]]; n = max(len(p) for p in P_)
+                    x = torch.full((len(P_), n), pad); am = torch.zeros_like(x)
+                    for j, p in enumerate(P_): x[j, n - len(p):] = p; am[j, n - len(p):] = 1  # left padding
+                    with torch.no_grad():
+                        y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], do_sample=False, pad_token_id=pad)
+                    for (it, fr, u), yy in zip(jobs[i:i + 16], y[:, n:]):
+                        f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u,
+                                            "generation": tok.decode(yy, skip_special_tokens=True).strip()}, ensure_ascii=False) + "\n")
+            swap(C[cname], rl_cpu); print(name, "gen", cname, flush=True)
     json.dump({"rl": pr["rl"], "dpo": pr["dpo"], "seconds": time.time() - t0, "layers": L}, open(out / f"{name}.done", "w"))
     del model, dpo, rl_cpu, P; import gc; gc.collect(); torch.cuda.empty_cache()
 print("all done")

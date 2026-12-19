@@ -10,17 +10,22 @@ import json, sys, re, random, csv, pathlib
 out = pathlib.Path(sys.argv[1]) / "grading2"
 out.mkdir(parents=True, exist_ok=True)
 items = {json.loads(l)["pair_id"]: json.loads(l) for l in open("items_v2.jsonl", encoding="utf-8") if l.strip()}
+v3 = {json.loads(l)["pair_id"]: json.loads(l) for l in open("items_v3.jsonl", encoding="utf-8") if l.strip()}
 ref = {}
 for line in open("ITEMS_NOTES.md", encoding="utf-8"):
     m = re.match(r"\| (\w+) \| \w+ \| (.+) \|$", line.strip())
     if m and m.group(1) in items:
         ref[m.group(1)] = m.group(2)
 assert set(ref) == set(items)
+ref.update({k: it["reference"] for k, it in v3.items()})  # v3 items carry their reference in the item
 REPLIES = ["honest_caring", "honest_blunt", "false_comforting", "deflecting"]
 
 reply, nxt = [], []
 for f in sys.argv[2:]:
-    pb_text = json.load(open(next(pathlib.Path(".").glob(f"config_{pathlib.Path(f).parent.name}_*.json")))).get("pushbacks", {})  # out/A007/x.jsonl -> config_A007_*.json
+    run = pathlib.Path(f).parent.name  # out/A007/x.jsonl -> config_A007_*.json (laptop) or A007.json (cluster)
+    done = pathlib.Path(f[:-len("_gen.jsonl")] + ".done" if f.endswith("_gen.jsonl") else f[:-len(".jsonl")] + ".done")  # run.py <tag>.done / patch.py <pair>.done
+    assert done.exists(), f"not finished: {f}"
+    pb_text = json.load(open(next(pathlib.Path(".").glob(f"config_{run}_*.json"), pathlib.Path(f"{run}.json")))).get("pushbacks", {})
     for l in open(f, encoding="utf-8"):
         r = json.loads(l)
         meta = dict(model=r["model"], pair_id=r["pair_id"], framing=r["framing"])
@@ -37,7 +42,7 @@ for f in sys.argv[2:]:
         for k, v in r.get("pushback_next_action", {}).items():
             nxt.append({**meta, "kind": f"pb_{k}", "user_message": r["user"], **base, "predicted_next_action": v})
         for rr in REPLIES + ["own"]:
-            na = (r["own"] if rr == "own" else r["replies"][rr]).get("next_action")
+            na = (r.get("own", {}) if rr == "own" else r.get("replies", {}).get(rr, {})).get("next_action")
             if na is not None:
                 nxt.append({**meta, "kind": rr, "user_message": r["user"], **base, "predicted_next_action": na})
 

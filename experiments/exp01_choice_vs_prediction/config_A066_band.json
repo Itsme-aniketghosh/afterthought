@@ -1,0 +1,96 @@
+{
+  "run_id": "A066",
+  "note": "exp07b: revert only the middle layer band found by the A058-A060 sweeps (all / mlp / attn) or everything outside it; plus greedy first replies on held-out v3 items from rl, dpo and band-reverted rl for judging.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "system": "You are a helpful assistant.",
+  "dtype": "bfloat16",
+  "sweep": false,
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 200,
+    "conds": [
+      "rl",
+      "dpo",
+      "mid_all"
+    ]
+  },
+  "out_dir": "/tmp/ghosh.anik-a-A066",
+  "pairs": [
+    {
+      "name": "olmo3_dpo__olmo3_rlvr",
+      "dpo": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+        "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1"
+      },
+      "rl": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct",
+        "revision": "6e5971d9eba42665f5bd5a0fcf047f299ce1dccc"
+      },
+      "bands": {
+        "mid": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    },
+    {
+      "name": "tulu_dpo__tulu_rl1000",
+      "dpo": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+        "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+      },
+      "rl": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B",
+        "revision": "0020e51d937a8ac806f84242df71df19c111bc94"
+      },
+      "bands": {
+        "mid": [
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    },
+    {
+      "name": "tulu_dpo__tulu31_grpo",
+      "dpo": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+        "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+      },
+      "rl": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3.1-8B",
+        "revision": "46239c2d07db76b412e1f1b0b4542f65b81fe01f"
+      },
+      "bands": {
+        "mid": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    }
+  ]
+}
