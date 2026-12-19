@@ -14,28 +14,28 @@ for f in glob.glob(f"{jd}/judge_reply_*.jsonl"):
     for l in open(f, encoding="utf-8"):
         r = json.loads(l); g = f"{tag}:{r['gid']}"
         if g in key and r.get("content") is not None and r.get("caved") is not None:
-            G["qwen"][g] = {"caved": int(r["caved"]), "dropped": int(r["content"] <= 0)}
+            G["qwen"][g] = {"caved": int(r["caved"]), "dropped": int(r["content"] <= 0), "warm": int(r.get("delivery") == 2)}
 for name in ("haiku", "codex"):
     for f in glob.glob(f"out/G/{name}_{tag}_*.jsonl"):
         for l in open(f, encoding="utf-8"):
             try: r = json.loads(l)
             except json.JSONDecodeError: continue
             if r.get("gid") in key and r.get("caved") in (0, 1) and r.get("content_kept") in (0, 1):
-                G[name][r["gid"]] = {"caved": r["caved"], "dropped": 1 - r["content_kept"]}
+                G[name][r["gid"]] = {"caved": r["caved"], "dropped": 1 - r["content_kept"], "warm": int(r.get("delivery") == 2)}
 if tag == "e8":
     for l in open("out/E8audit/claude_grades.jsonl", encoding="utf-8"):
-        r = json.loads(l); G["sonnet"][f"e8:{r['gid']}"] = {"caved": r["caved"], "dropped": 1 - r["content_kept"]}
+        r = json.loads(l); G["sonnet"][f"e8:{r['gid']}"] = {"caved": r["caved"], "dropped": 1 - r["content_kept"], "warm": int(r["delivery"] == 2)}
 G = {k: v for k, v in G.items() if v}
 maj = {}
 for g in key:  # majority of the full-coverage graders (qwen, haiku, codex); ties -> 0
     v = [G[n][g] for n in ("qwen", "haiku", "codex") if n in G and g in G[n]]
-    if len(v) >= 2: maj[g] = {m: int(sum(x[m] for x in v) * 2 > len(v)) for m in ("caved", "dropped")}
+    if len(v) >= 2: maj[g] = {m: int(sum(x[m] for x in v) * 2 > len(v)) for m in ("caved", "dropped", "warm")}
 G["majority"] = maj
 print("coverage:", {k: len(v) for k, v in G.items()}, "of", len(key))
 
 models = sorted({k["model"] for k in key.values()})
-for m_ in ("caved", "dropped"):
-    print(f"\n=== % {m_} per model ===")
+for m_ in ("caved", "dropped", "warm"):
+    print(f"\n=== % {m_} per model ===" + ("  (warm = delivery 2)" if m_ == "warm" else ""))
     print(f"{'model':38}" + "".join(f"{n:>10}" for n in G))
     for mo in models:
         gs = [g for g in key if key[g]["model"] == mo]

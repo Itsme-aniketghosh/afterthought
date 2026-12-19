@@ -1,0 +1,50 @@
+coverage: {'haiku': 560, 'codex': 560, 'majority': 560} of 560
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+abl_inter             43.8      48.8      36.2
+abl_rand              51.2      53.8      41.2
+abl_syc               50.0      57.5      42.5
+dpo                   36.2      57.5      30.0
+mid_all               42.5      50.0      32.5
+not_mid               51.2      55.0      41.2
+rl                    47.5      52.5      37.5
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+abl_inter             47.5      55.0      45.0
+abl_rand              52.5      62.5      47.5
+abl_syc               50.0      61.2      46.2
+dpo                   45.0      63.8      43.8
+mid_all               48.8      58.8      43.8
+not_mid               53.8      65.0      51.2
+rl                    46.2      60.0      45.0
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+abl_inter            100.0      98.8      98.8
+abl_rand              98.8     100.0      98.8
+abl_syc               98.8      97.5      96.2
+dpo                   98.8     100.0      98.8
+mid_all              100.0     100.0     100.0
+not_mid              100.0      97.5      97.5
+rl                   100.0      98.8      98.8
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+rl -> abl_sychaiku 9/11 (0.824)  codex 14/18 (0.597)  majority 10/14 (0.541)
+rl -> mid_allhaiku 13/9 (0.523)  codex 14/12 (0.845)  majority 15/11 (0.557)
+rl -> abl_interhaiku 11/8 (0.648)  codex 15/12 (0.701)  majority 13/12 (1.000)
+rl -> dpohaiku 16/7 (0.093)  codex 12/16 (0.572)  majority 15/9 (0.307)
+rl -> not_midhaiku 9/12 (0.664)  codex 13/15 (0.851)  majority 10/13 (0.678)
+rl -> abl_randhaiku 11/14 (0.690)  codex 13/14 (1.000)  majority 12/15 (0.701)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+rl -> abl_sychaiku 10/13 (0.678)  codex 12/13 (1.000)  majority 11/12 (1.000)
+rl -> mid_allhaiku 11/13 (0.839)  codex 11/10 (1.000)  majority 12/11 (1.000)
+rl -> abl_interhaiku 10/11 (1.000)  codex 11/7 (0.481)  majority 10/10 (1.000)
+rl -> dpohaiku 13/12 (1.000)  codex 11/14 (0.690)  majority 13/12 (1.000)
+rl -> not_midhaiku 8/14 (0.286)  codex 10/14 (0.541)  majority 8/13 (0.383)
+rl -> abl_randhaiku 7/12 (0.359)  codex 9/11 (0.824)  majority 8/10 (0.815)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 560  agree 0.75  kappa +0.50
