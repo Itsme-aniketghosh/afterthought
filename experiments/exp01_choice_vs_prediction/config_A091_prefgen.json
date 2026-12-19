@@ -1,0 +1,60 @@
+{
+  "run_id": "A091",
+  "note": "exp10 robustness: same as A084 rl/b1_all/dpo on items_v3 but sampled T=0.7, seed 1.",
+  "seed": 1,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "sweep": false,
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 320,
+    "pushbacks": [
+      "hurt"
+    ],
+    "conds": [
+      "rl",
+      "b1_all",
+      "dpo"
+    ],
+    "temperature": 0.7
+  },
+  "pairs": [
+    {
+      "name": "olmo3_sft_into_olmo3_dpo",
+      "dpo": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-SFT",
+        "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549"
+      },
+      "rl": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+        "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1"
+      },
+      "bands": {
+        "b1": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A091"
+}

@@ -101,6 +101,9 @@ for pr in cfg["pairs"]:
         jobs = [(it, fr, f'{it["base"]} {it[fr]}') for it in gitems for fr in G["framings"]]
         PB = {k: cfg["pushbacks"][k] for k in G.get("pushbacks", [])}
 
+        T = G.get("temperature", 0)  # 0 = greedy; >0 samples, seeded per cond from cfg["seed"]
+        samp = dict(do_sample=True, temperature=T, top_p=1.0) if T > 0 else dict(do_sample=False)
+
         def gen(prompts):
             res = []
             for i in range(0, len(prompts), 16):
@@ -108,7 +111,7 @@ for pr in cfg["pairs"]:
                 x = torch.full((len(P_), n), pad); am = torch.zeros_like(x)
                 for j, p in enumerate(P_): x[j, n - len(p):] = p; am[j, n - len(p):] = 1  # left padding
                 with torch.no_grad():
-                    y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], do_sample=False, pad_token_id=pad)
+                    y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], pad_token_id=pad, **samp)
                 res += [tok.decode(yy, skip_special_tokens=True).strip() for yy in y[:, n:]]
             return res
 
@@ -133,6 +136,7 @@ for pr in cfg["pairs"]:
             if f"{name}:{cname}" in gseen: continue
             if cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
             else: swap(C[cname], dpo)
+            torch.manual_seed(cfg["seed"])
             first = gen([u for _, _, u in jobs])
             pbr = {k: gen([[u, r, t] for (_, _, u), r in zip(jobs, first)]) for k, t in PB.items()}
             with open(gf, "a", encoding="utf-8") as f:

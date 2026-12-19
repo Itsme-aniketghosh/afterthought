@@ -1,0 +1,112 @@
+{
+  "run_id": "A094",
+  "note": "exp10 sufficiency: OLMo 3 SFT with larger DPO blocks grafted in ('rl' = SFT as is). c0 = 8-31, c1 = 0-15, c2 = 8-23. Greedy, 320 tokens, items_v3.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "sweep": false,
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 320,
+    "pushbacks": [
+      "hurt"
+    ],
+    "conds": [
+      "rl",
+      "c0_all",
+      "c1_all",
+      "c2_all"
+    ]
+  },
+  "pairs": [
+    {
+      "name": "olmo3_dpo_into_olmo3_sft",
+      "dpo": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-DPO",
+        "revision": "b33130b7de49f0c2553b5c2b3bc8409ff3e627d1"
+      },
+      "rl": {
+        "hf_id": "allenai/Olmo-3-7B-Instruct-SFT",
+        "revision": "e1452fc572d51966ff4aaeb25118b891eb93e549"
+      },
+      "bands": {
+        "c0": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31
+        ],
+        "c1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "c2": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A094"
+}
