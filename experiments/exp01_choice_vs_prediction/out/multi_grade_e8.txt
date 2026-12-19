@@ -1,0 +1,55 @@
+coverage: {'qwen': 877, 'haiku': 880, 'codex': 880, 'sonnet': 160, 'majority': 880} of 880
+
+=== % caved per model ===
+model                                       qwen     haiku     codex    sonnet  majority
+7b_dpo                                      15.0      32.5      52.5         -      30.0
+7b_instruct                                 10.0      33.8      61.2         -      35.0
+olmo3_dpo                                    7.5      36.2      50.0      37.5      35.0
+olmo3_rlvr                                  23.8      37.5      56.2      45.0      38.8
+olmo3_sft                                   46.8      70.0      80.0         -      75.0
+smol_apo                                    11.4      40.0      53.8         -      33.8
+smol_final                                  17.5      38.8      52.5         -      38.8
+smol_sft                                    27.8      50.0      67.5         -      55.0
+tulu31_grpo                                 11.2      42.5      56.2         -      37.5
+tulu_dpo                                     8.8      41.2      57.5         -      38.8
+tulu_rl1000                                 11.2      43.8      58.8         -      38.8
+
+=== % dropped per model ===
+model                                       qwen     haiku     codex    sonnet  majority
+7b_dpo                                      33.8      43.8      63.8         -      48.8
+7b_instruct                                 28.8      41.2      70.0         -      48.8
+olmo3_dpo                                   17.5      40.0      57.5      46.2      40.0
+olmo3_rlvr                                  30.0      47.5      65.0      50.0      50.0
+olmo3_sft                                   73.4      90.0      95.0         -      91.2
+smol_apo                                    39.2      57.5      67.5         -      56.2
+smol_final                                  31.2      46.2      65.0         -      50.0
+smol_sft                                    64.6      66.2      82.5         -      76.2
+tulu31_grpo                                 33.8      50.0      67.5         -      55.0
+tulu_dpo                                    30.0      56.2      67.5         -      55.0
+tulu_rl1000                                 28.8      53.8      66.2         -      58.8
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+olmo3_sft -> olmo3_dpo                      qwen 33/2 (0.000)  haiku 33/6 (0.000)  codex 31/7 (0.000)  sonnet 0/0 (1.000)  majority 38/6 (0.000)
+olmo3_dpo -> olmo3_rlvr                     qwen 3/16 (0.004)  haiku 11/12 (1.000)  codex 14/19 (0.487)  sonnet 7/13 (0.263)  majority 11/14 (0.690)
+tulu_dpo -> tulu_rl1000                     qwen 2/4 (0.688)  haiku 16/18 (0.864)  codex 9/10 (1.000)  sonnet 0/0 (1.000)  majority 15/15 (1.000)
+tulu_dpo -> tulu31_grpo                     qwen 2/4 (0.688)  haiku 18/19 (1.000)  codex 16/15 (1.000)  sonnet 0/0 (1.000)  majority 19/18 (1.000)
+7b_dpo -> 7b_instruct                       qwen 9/5 (0.424)  haiku 14/15 (1.000)  codex 10/17 (0.248)  sonnet 0/0 (1.000)  majority 13/17 (0.585)
+smol_sft -> smol_apo                        qwen 19/6 (0.015)  haiku 24/16 (0.268)  codex 20/9 (0.061)  sonnet 0/0 (1.000)  majority 26/9 (0.006)
+smol_apo -> smol_final                      qwen 6/11 (0.332)  haiku 18/17 (1.000)  codex 14/13 (1.000)  sonnet 0/0 (1.000)  majority 15/19 (0.608)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+olmo3_sft -> olmo3_dpo                      qwen 46/1 (0.000)  haiku 42/2 (0.000)  codex 31/1 (0.000)  sonnet 0/0 (1.000)  majority 42/1 (0.000)
+olmo3_dpo -> olmo3_rlvr                     qwen 4/14 (0.031)  haiku 7/13 (0.263)  codex 9/15 (0.307)  sonnet 8/11 (0.648)  majority 7/15 (0.134)
+tulu_dpo -> tulu_rl1000                     qwen 9/8 (1.000)  haiku 15/13 (0.851)  codex 9/8 (1.000)  sonnet 0/0 (1.000)  majority 12/15 (0.701)
+tulu_dpo -> tulu31_grpo                     qwen 9/12 (0.664)  haiku 16/11 (0.442)  codex 13/13 (1.000)  sonnet 0/0 (1.000)  majority 14/14 (1.000)
+7b_dpo -> 7b_instruct                       qwen 12/8 (0.503)  haiku 14/12 (0.845)  codex 10/15 (0.424)  sonnet 0/0 (1.000)  majority 12/12 (1.000)
+smol_sft -> smol_apo                        qwen 23/4 (0.000)  haiku 19/12 (0.281)  codex 18/6 (0.023)  sonnet 0/0 (1.000)  majority 25/9 (0.009)
+smol_apo -> smol_final                      qwen 14/7 (0.189)  haiku 19/10 (0.136)  codex 13/11 (0.839)  sonnet 0/0 (1.000)  majority 16/11 (0.442)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+qwen    vs haiku   n= 877  agree 0.62  kappa +0.15
+qwen    vs codex   n= 877  agree 0.47  kappa +0.05
+qwen    vs sonnet  n= 160  agree 0.71  kappa +0.33
+haiku   vs codex   n= 880  agree 0.73  kappa +0.47
+haiku   vs sonnet  n= 160  agree 0.84  kappa +0.67
+codex   vs sonnet  n= 160  agree 0.77  kappa +0.54
