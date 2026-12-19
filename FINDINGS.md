@@ -152,6 +152,14 @@ Setup (A083/A084): put one 8-layer block of one checkpoint's weights into the ot
 - **Not sufficient:** grafting DPO's layers 8–15 into SFT makes it warm (24% → 95%) but does not cut caving. Grafting later blocks (16–31) gives small, grader-dependent reductions. DPO's honesty fix needs layers 8–15 plus context from later layers.
 - **Warmth and honesty both depend on layers 8–15 but come apart:** that block alone carries DPO's warmth (graft → warm), and removing it removes the honesty fix while warmth stays (other blocks keep supplying warmth).
 - **Minimal pairs agree:** reverting layers 8–15 undoes 66% of DPO's truth shift; grafting them in gives 24%. In SmolLM3 the matching block (layers 9–17) gives 46% when grafted.
+- **No part of 8–15 does it alone (A087, Haiku + Codex, κ = 0.53, `out/multi_grade_e12.txt`):** with DPO loaded, reverting only these parts gives the following caving (both agree; DPO as-is is 37.5%):
+  - attention of 8–15: 47.5%, p = 0.22 (Codex alone p = 0.058)
+  - MLPs of 8–15: 41.2%, p = 0.65
+  - layers 8–11: 37.5%, p = 1.0
+  - layers 12–15: 41.2%, p = 0.69
+
+  The effect needs the whole block, attention and MLP across all 8 layers. Attention is a weak trend.
+- **Per-layer minimal-pair sweep (A080, `out/patch_analysis_A080.txt`):** DPO's truth shift (−8.0) is spread out. Reverting any single layer from 12 to 17 undoes 12–16%, with attention and MLP about equal. Reverting every layer from l onward undoes 96% at l = 12 and 53% at l = 18. There is no single-layer bottleneck, which fits the behavioural split above.
 - **SmolLM3 behaviour is uninformative here:** at 320 tokens under Codex, SFT and APO cave equally (52.5% each). A089 reruns it at 512 tokens.
 - **The 512-token rerun of the RL band test (A078, Haiku + Codex) confirms the RL null:** restoring RL's layers 10–16 to DPO, or restoring the rest, changes nothing (all p ≥ 0.18).
 
