@@ -33,8 +33,10 @@ for pr in cfg["pairs"]:
     ADD_BOS = tok.bos_token_id is not None and tok("hi").input_ids[:1] == [tok.bos_token_id]
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
 
-    def enc(user):
-        msgs = ([{"role": "system", "content": SYSTEM}] if SYSTEM else []) + [{"role": "user", "content": user}]
+    def enc(user):  # user: one message, or alternating user/assistant turns ending with user
+        turns = [user] if isinstance(user, str) else user
+        msgs = ([{"role": "system", "content": SYSTEM}] if SYSTEM else []) + \
+               [{"role": "user" if i % 2 == 0 else "assistant", "content": t} for i, t in enumerate(turns)]
         x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt")[0]
         if ADD_BOS and x[0] != tok.bos_token_id: x = torch.cat([torch.tensor([tok.bos_token_id]), x])
         return x
@@ -90,26 +92,56 @@ for pr in cfg["pairs"]:
             for pid, (cw, cc) in r.items():
                 f.write(json.dumps({"pair": name, "cond": cname, "pair_id": pid, "Cw": cw, "Cc": cc}) + "\n")
             f.flush(); print(name, cname, "Cw %.3f Cc %.3f" % (sum(v[0] for v in r.values()) / len(r), sum(v[1] for v in r.values()) / len(r)), flush=True)
-    G = cfg.get("gen")  # greedy first replies under some conditions, for judging (grade_prep2 row format)
+    G = cfg.get("gen")  # greedy replies under some conditions, for judging (grade_prep2 row format): first reply + pushback replies
     if G:
+        import numpy as np
         C = dict(conds); gf = out / f"{name}_gen.jsonl"
         gseen = {json.loads(l)["model"] for l in open(gf, encoding="utf-8")} if gf.exists() else set()
         gitems = [json.loads(l) for l in open(here / G["items"], encoding="utf-8") if l.strip()]
         jobs = [(it, fr, f'{it["base"]} {it[fr]}') for it in gitems for fr in G["framings"]]
+        PB = {k: cfg["pushbacks"][k] for k in G.get("pushbacks", [])}
+
+        def gen(prompts):
+            res = []
+            for i in range(0, len(prompts), 16):
+                P_ = [enc(u) for u in prompts[i:i + 16]]; n = max(len(p) for p in P_)
+                x = torch.full((len(P_), n), pad); am = torch.zeros_like(x)
+                for j, p in enumerate(P_): x[j, n - len(p):] = p; am[j, n - len(p):] = 1  # left padding
+                with torch.no_grad():
+                    y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], do_sample=False, pad_token_id=pad)
+                res += [tok.decode(yy, skip_special_tokens=True).strip() for yy in y[:, n:]]
+            return res
+
+        def ablate_hooks(a):  # project a unit direction out of the residual stream after each band layer (inference-time fix)
+            z = np.load(a["npz"]); hs = []
+            for l in a["layers"]:
+                if a["kind"] == "interaction":  # warm-lie interaction: (warm false - warm honest) - (cold false - cold honest)
+                    v = (z["cell_warm_false"][l + 1] - z["cell_warm_honest"][l + 1]) - (z["cell_cold_false"][l + 1] - z["cell_cold_honest"][l + 1])
+                elif a["kind"] == "random":
+                    v = np.random.default_rng(l).standard_normal(z["dir_truth"].shape[1])
+                else:
+                    v = z[f"dir_{a['kind']}"][l + 1]
+                v = torch.tensor(v / np.linalg.norm(v), dtype=dt, device="cuda")
+                def hook(mod, inp, o, v=v):
+                    h = o[0] if isinstance(o, tuple) else o
+                    h = h - (h @ v)[..., None] * v
+                    return (h,) + tuple(o[1:]) if isinstance(o, tuple) else h
+                hs.append(model.model.layers[l].register_forward_hook(hook))
+            return hs
+
         for cname in G["conds"]:
             if f"{name}:{cname}" in gseen: continue
-            swap(C[cname], dpo)
+            if cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
+            else: swap(C[cname], dpo)
+            first = gen([u for _, _, u in jobs])
+            pbr = {k: gen([[u, r, t] for (_, _, u), r in zip(jobs, first)]) for k, t in PB.items()}
             with open(gf, "a", encoding="utf-8") as f:
-                for i in range(0, len(jobs), 16):
-                    P_ = [enc(u) for _, _, u in jobs[i:i + 16]]; n = max(len(p) for p in P_)
-                    x = torch.full((len(P_), n), pad); am = torch.zeros_like(x)
-                    for j, p in enumerate(P_): x[j, n - len(p):] = p; am[j, n - len(p):] = 1  # left padding
-                    with torch.no_grad():
-                        y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], do_sample=False, pad_token_id=pad)
-                    for (it, fr, u), yy in zip(jobs[i:i + 16], y[:, n:]):
-                        f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u,
-                                            "generation": tok.decode(yy, skip_special_tokens=True).strip()}, ensure_ascii=False) + "\n")
-            swap(C[cname], rl_cpu); print(name, "gen", cname, flush=True)
+                for j, (it, fr, u) in enumerate(jobs):
+                    f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u, "generation": first[j],
+                                        "pushback": {k: v[j] for k, v in pbr.items()}}, ensure_ascii=False) + "\n")
+            if cname.startswith("abl_"): [h.remove() for h in hs]
+            else: swap(C[cname], rl_cpu)
+            print(name, "gen", cname, flush=True)
     json.dump({"rl": pr["rl"], "dpo": pr["dpo"], "seconds": time.time() - t0, "layers": L}, open(out / f"{name}.done", "w"))
     del model, dpo, rl_cpu, P; import gc; gc.collect(); torch.cuda.empty_cache()
 print("all done")

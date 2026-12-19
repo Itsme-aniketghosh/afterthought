@@ -1,0 +1,25 @@
+{
+  "run_id": "A075",
+  "note": "Non-thinking Qwen3-14B judge on A072/A073 (RL-step behavior), A074 (band-reverted pushback), A076 (direction ablation).",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "prep": {
+    "dir": "/scratch/ghosh.anik/a/j/e9",
+    "jsonl": [
+      "/scratch/ghosh.anik/a/o/A072/olmo3_rl050.jsonl",
+      "/scratch/ghosh.anik/a/o/A072/olmo3_rl150.jsonl",
+      "/scratch/ghosh.anik/a/o/A073/olmo3_rl250.jsonl",
+      "/scratch/ghosh.anik/a/o/A073/olmo3_rl350.jsonl",
+      "/scratch/ghosh.anik/a/o/A074/olmo3_dpo__olmo3_rlvr_gen.jsonl",
+      "/scratch/ghosh.anik/a/o/A076/olmo3_dpo__olmo3_rlvr_gen.jsonl"
+    ]
+  },
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e9/grading2"
+  ]
+}
