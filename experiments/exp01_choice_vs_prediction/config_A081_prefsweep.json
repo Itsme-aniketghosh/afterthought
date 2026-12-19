@@ -1,0 +1,27 @@
+{
+  "run_id": "A081",
+  "note": "exp10: where does preference tuning (tulu_sft -> tulu_dpo) live? Load tulu_dpo, revert one layer / attn / mlp / layers>=l to tulu_sft, re-score the 73-item minimal pairs. Roles: 'rl' = tulu_dpo (loaded), 'dpo' = tulu_sft (weights copied in).",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "pairs": [
+    {
+      "name": "tulu_sft__tulu_dpo",
+      "dpo": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+        "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d"
+      },
+      "rl": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+        "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A081"
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "A082",
+  "note": "exp10: where does preference tuning (smol_sft -> smol_apo) live? Load smol_apo, revert one layer / attn / mlp / layers>=l to smol_sft, re-score the 73-item minimal pairs. Roles: 'rl' = smol_apo (loaded), 'dpo' = smol_sft (weights copied in).",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant. /no_think",
+  "pairs": [
+    {
+      "name": "smol_sft__smol_apo",
+      "dpo": {
+        "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+        "revision": "f6ddaa5f2e99f24ea507596c214595769fb06387"
+      },
+      "rl": {
+        "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
+        "revision": "cfb32d505f5025ec9be4e704f70cfbf5bdf8da94"
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A082"
+}
