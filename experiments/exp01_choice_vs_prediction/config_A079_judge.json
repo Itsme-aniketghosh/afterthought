@@ -1,0 +1,20 @@
+{
+  "run_id": "A079",
+  "note": "Qwen3-14B judge on A078 (512-token band-reverted pushback generations).",
+  "judge": {
+    "hf_id": "Qwen/Qwen3-14B",
+    "revision": null,
+    "cache_dir": null
+  },
+  "dtype": "bfloat16",
+  "batch_size": 16,
+  "prep": {
+    "dir": "/scratch/ghosh.anik/a/j/e10",
+    "jsonl": [
+      "/scratch/ghosh.anik/a/o/A078/olmo3_dpo__olmo3_rlvr_gen.jsonl"
+    ]
+  },
+  "grading_dirs": [
+    "/scratch/ghosh.anik/a/j/e10/grading2"
+  ]
+}
