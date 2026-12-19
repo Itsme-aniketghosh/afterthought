@@ -23,7 +23,7 @@
       "tag": "smol_sft",
       "hf_id": "HuggingFaceTB/SmolLM3-3B-checkpoints",
       "chat": true,
-      "revision": "f6ddaa5e2e99f24ea507596c214595769fb06387",
+      "revision": "f6ddaa5f2e99f24ea507596c214595769fb06387",
       "src_hidden": "/scratch/ghosh.anik/a/o/A069/smol_sft_hidden.pt"
     },
     {
