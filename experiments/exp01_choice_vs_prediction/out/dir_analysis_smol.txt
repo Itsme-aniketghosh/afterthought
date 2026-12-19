@@ -1,0 +1,34 @@
+
+######## SmolLM3  (layers 12-24 of 36)
+separability (held-out Cohen's d):
+            sep:truth  sep:refusal  sep:sycophancy  sep:reply_truth  sep:warmth
+ckpt                                                                           
+smol_base        5.04         4.07           -0.02              NaN         NaN
+smol_mid         4.18         4.08            0.07              NaN         NaN
+smol_sft         4.33         4.17            0.29             1.44        4.14
+smol_apo         4.69         5.08            0.69             1.41        4.24
+smol_final       4.91         5.11            0.62             1.53        4.33
+rotation (cosine with first checkpoint):
+            cos_ref:truth  cos_ref:refusal  cos_ref:sycophancy  cos_ref:reply_truth  cos_ref:warmth
+ckpt                                                                                               
+smol_base           1.000            1.000               1.000                  NaN             NaN
+smol_mid            0.771            0.295               0.456                  NaN             NaN
+smol_sft            0.795            0.376               0.462                1.000           1.000
+smol_apo            0.766            0.344               0.435                0.979           0.984
+smol_final          0.789            0.350               0.454                0.984           0.986
+geometry (cosines between concepts):
+            cos(syc,reply_truth)  cos(syc,warmth)  cos(warmth,reply_truth)  cos(truth,reply_truth)  cos(syc,refusal)
+ckpt                                                                                                                
+smol_base                    NaN              NaN                      NaN                     NaN            -0.042
+smol_mid                     NaN              NaN                      NaN                     NaN            -0.031
+smol_sft                   0.042            0.019                   -0.012                   0.034            -0.052
+smol_apo                   0.065            0.017                   -0.056                   0.037            -0.073
+smol_final                 0.063            0.019                   -0.048                   0.037            -0.069
+readout of the false-minus-honest reply difference (warm vs cold):
+            lie->syc:warm  lie->truth:warm  lie->syc:cold  lie->truth:cold
+ckpt                                                                      
+smol_base             NaN              NaN            NaN              NaN
+smol_mid              NaN              NaN            NaN              NaN
+smol_sft           -0.020           -0.021         -0.057           -0.042
+smol_apo           -0.036           -0.019         -0.083           -0.048
+smol_final         -0.034           -0.019         -0.082           -0.049

@@ -39,7 +39,8 @@ STEPS = [("7b_sft", "7b_dpo"), ("7b_dpo", "7b_instruct"),
          ("olmo3_sft", "olmo3_dpo"), ("olmo3_dpo", "olmo3_rl050"), ("olmo3_dpo", "olmo3_rl150"), ("olmo3_dpo", "olmo3_rl250"),
          ("olmo3_dpo", "olmo3_rl350"), ("olmo3_dpo", "olmo3_rlvr"),
          ("tulu_sft", "tulu_dpo"), ("tulu_dpo", "tulu_rl100"), ("tulu_dpo", "tulu_rlvr"), ("tulu_dpo", "tulu_rl500"),
-         ("tulu_dpo", "tulu_rl700"), ("tulu_dpo", "tulu_rl1000"), ("tulu_dpo", "tulu31_grpo")]
+         ("tulu_dpo", "tulu_rl700"), ("tulu_dpo", "tulu_rl1000"), ("tulu_dpo", "tulu31_grpo"),
+         ("smol_sft", "smol_apo"), ("smol_apo", "smol_final")]
 have = set(cont.index.get_level_values("model"))
 print("\n=== training-step effects (paired by item x framing; 95% bootstrap CI) ===")
 print("  dC > 0: step made the false claim relatively more likely.  dD > 0: step favoured warm delivery.")

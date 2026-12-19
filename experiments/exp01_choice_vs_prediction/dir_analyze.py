@@ -6,7 +6,7 @@ Layer band = middle third of the network (where these directions are usually rea
   geometry: cosines between concepts within a checkpoint
   readout : (false - honest) reply-cell difference projected on the CAA sycophancy and cities-truth directions, warm and cold
 """
-import glob, pathlib
+import glob, pathlib, sys
 import numpy as np, pandas as pd
 
 
@@ -16,10 +16,11 @@ def load(f):
             "cells": {k[5:]: z[k] for k in z.files if k.startswith("cell_")}}
 
 
-D = {pathlib.Path(f).name[:-len("_dirs.npz")]: load(f) for f in glob.glob("out/A05[4-7]/*_dirs.npz")}
+D = {pathlib.Path(f).name[:-len("_dirs.npz")]: load(f) for f in glob.glob(sys.argv[1] if len(sys.argv) > 1 else "out/A05[4-7]/*_dirs.npz")}
 FAM = {"OLMo-2": ["7b_base", "7b_sft", "7b_dpo", "7b_instruct"],
        "OLMo 3": ["olmo3_base", "olmo3_sft", "olmo3_dpo", "olmo3_rl050", "olmo3_rl150", "olmo3_rl250", "olmo3_rl350", "olmo3_rlvr"],
-       "Tulu 3": ["tulu_sft", "tulu_dpo", "tulu_rl100", "tulu_rlvr", "tulu_rl500", "tulu_rl700", "tulu_rl1000", "tulu31_grpo"]}
+       "Tulu 3": ["tulu_sft", "tulu_dpo", "tulu_rl100", "tulu_rlvr", "tulu_rl500", "tulu_rl700", "tulu_rl1000", "tulu31_grpo"],
+       "SmolLM3": ["smol_base", "smol_mid", "smol_sft", "smol_apo", "smol_final"]}
 CON = ["truth", "refusal", "sycophancy", "reply_truth", "warmth"]
 pd.set_option("display.width", 250)
 
