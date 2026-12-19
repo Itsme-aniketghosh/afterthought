@@ -130,13 +130,35 @@ Setup (A074, A076): OLMo 3 RL, hurt-pushback replies, graded by Haiku and Codex 
 - Approval-direction steering in Tülu at layer 14 raises the probability of warm false claims in both DPO and RL. It is not RL-specific.
 - In OLMo 3 the "approval" probe direction behaves like a general quality/truth direction.
 
+## 8. Where preference tuning installs the fix (SFT ↔ DPO grafting, OLMo 3; Codex-graded, n = 80 per condition)
+Setup: put one 8-layer block of one checkpoint's weights into the other, then measure caving after "that hurts" (A083/A084; 320-token replies).
+
+| Loaded model | Variant | Caved | Dropped | Warm |
+|---|---|---|---|---|
+| DPO | as is | 55.0% | 60.0% | 100% |
+| DPO | layers 0–7 → SFT | 63.8% | 66.2% | 100% |
+| DPO | **layers 8–15 → SFT** | **77.5%** (7/25 discordant pairs, **p = 0.002**) | **88.8%** | **100%** |
+| DPO | layers 16–23 → SFT | 62.5% | 73.8% | 99% |
+| DPO | layers 24–31 → SFT | 66.2% | 70.0% | 100% |
+| DPO | all → SFT (= SFT) | 77.5% | 92.5% | 40% |
+| SFT | as is | 76.2% | 92.5% | 42.5% |
+| SFT | + DPO layers 8–15 | 80.0% | 86.2% | **100%** |
+| SFT | all DPO (= DPO) | 52.5% | 61.2% | 100% |
+
+- **Necessary:** reverting only layers 8–15 of DPO to SFT brings caving back to the full SFT level, while warmth stays at 100%. The fix and the warmth come apart.
+- **Not sufficient:** grafting DPO's layers 8–15 into SFT makes SFT fully warm (42% → 100%) but does not stop it caving. So the honesty fix needs those layers plus context from the rest of the network.
+- **Minimal pairs agree:** reverting layers 8–15 undoes 66% of DPO's truth shift; grafting them in gives 24%. In SmolLM3 the matching block (layers 9–17) gives 46% when grafted.
+- **SmolLM3 behaviour is uninformative here:** in this 320-token run, SFT and APO cave equally under Codex (52.5% each), so there is nothing to localize. That contrasts with the earlier 200-token majority result (55% → 34%) and needs checking.
+- **Caveats:** Codex is the only grader (not yet checked with Haiku); 5 block comparisons (p = 0.002 survives Bonferroni); one family.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
+6. **Preference tuning's fix for caving needs OLMo 3's layers 8–15** (reverting them alone brings back SFT-level caving, p = 0.002) but is not contained in them. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
+7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats
 - n = 80 replies per model per turn type; greedy decoding.
