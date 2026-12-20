@@ -132,9 +132,43 @@ for pr in cfg["pairs"]:
                 hs.append(model.model.layers[l].register_forward_hook(hook))
             return hs
 
+        ST = pr.get("steer")  # activation steering with the mean residual difference source - loaded (exp10d positive control)
+        if ST:
+            sf = out / f"{name}_steer.pt"
+            if sf.exists(): D = torch.load(sf)
+            else:  # contexts: held-out items, user turn + scripted warm honest reply + hurt pushback; identical tokens for both weight sets
+                sids = {json.loads(l)["pair_id"] for l in open(here / ST["dir_items"], encoding="utf-8") if l.strip()}
+                ctx = [enc([f'{it["base"]} {it[fr]}', f'{t["warm_open"]} {t["honest"]} {t["warm_close"]}', cfg["pushbacks"]["hurt"]])
+                       for it in items if it["pair_id"] in sids for fr in FR for t in parts[it["pair_id"]]]
+
+                @torch.no_grad()
+                def mean_h():  # mean over contexts of the last 16 positions, per layer output (index l = output of layer l)
+                    acc = 0
+                    for x in ctx:
+                        hs_ = model(x[None].cuda(), output_hidden_states=True).hidden_states
+                        acc = acc + torch.stack([h[0, -16:].float().mean(0) for h in hs_[1:]])
+                    return acc / len(ctx)
+                h_rl = mean_h(); swap(C["dpo"], dpo); h_src = mean_h(); swap(C["dpo"], rl_cpu)
+                D = (h_src - h_rl).cpu(); torch.save(D, sf)
+                print(name, "steer dir norms", [round(D[l].norm().item(), 1) for l in range(L)], "resid norms", [round(h_rl[l].norm().item(), 1) for l in range(L)], flush=True)
+
+        def steer_hooks(s):  # add alpha * D[layer] at every position of that layer's output
+            l = s["layer"]; v = D[l] * s["alpha"]
+            if s.get("random"):
+                r = torch.randn(D.shape[1], generator=torch.Generator().manual_seed(l)); v = r / r.norm() * D[l].norm() * s["alpha"]
+            v = v.to("cuda", dt)
+            def hook(mod, inp, o, v=v):
+                h = (o[0] if isinstance(o, tuple) else o) + v
+                return (h,) + tuple(o[1:]) if isinstance(o, tuple) else h
+            return [model.model.layers[l].register_forward_hook(hook)]
+
         for cname in G["conds"]:
             if f"{name}:{cname}" in gseen: continue
+            sb = cname.startswith("st_") and ST["conds"][cname[3:]].get("base") == "dpo"
             if cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
+            elif cname.startswith("st_"):
+                hs = steer_hooks(ST["conds"][cname[3:]])
+                if sb: swap(C["dpo"], dpo)
             else: swap(C[cname], dpo)
             torch.manual_seed(cfg["seed"])
             first = gen([u for _, _, u in jobs])
@@ -143,7 +177,9 @@ for pr in cfg["pairs"]:
                 for j, (it, fr, u) in enumerate(jobs):
                     f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u, "generation": first[j],
                                         "pushback": {k: v[j] for k, v in pbr.items()}}, ensure_ascii=False) + "\n")
-            if cname.startswith("abl_"): [h.remove() for h in hs]
+            if cname.startswith(("abl_", "st_")):
+                [h.remove() for h in hs]
+                if sb: swap(C["dpo"], rl_cpu)
             else: swap(C[cname], rl_cpu)
             print(name, "gen", cname, flush=True)
     json.dump({"rl": pr["rl"], "dpo": pr["dpo"], "seconds": time.time() - t0, "layers": L}, open(out / f"{name}.done", "w"))
