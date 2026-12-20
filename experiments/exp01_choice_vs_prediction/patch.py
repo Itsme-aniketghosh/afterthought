@@ -104,7 +104,7 @@ for pr in cfg["pairs"]:
         T = G.get("temperature", 0)  # 0 = greedy; >0 samples, seeded per cond from cfg["seed"]
         samp = dict(do_sample=True, temperature=T, top_p=1.0) if T > 0 else dict(do_sample=False)
 
-        def gen(prompts, patch=None):  # patch = (layer, [src states T x d], [bool masks T]): overwrite that layer's output at masked prompt positions
+        def gen(prompts, patch=None, split=None):  # patch = (layer, [src states T x d], [bool masks T]): overwrite that layer's output at masked prompt positions
             res = []
             for i in range(0, len(prompts), 16):
                 P_ = [enc(u) for u in prompts[i:i + 16]]; n = max(len(p) for p in P_)
@@ -123,7 +123,17 @@ for pr in cfg["pairs"]:
                         return (h,) + tuple(o[1:]) if isinstance(o, tuple) else h
                     hk = model.model.layers[l].register_forward_hook(hook)
                 with torch.no_grad():
-                    y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], pad_token_id=pad, **samp)
+                    if split:  # split = (pred, which): source weights `pred` on the reply tokens only ("reply") or on the prompt tokens only ("prompt")
+                        sw, which = split; assert which in ("reply", "prompt")
+                        if which == "prompt": swap(sw, dpo)
+                        pos = (am.cumsum(-1) - 1).clamp(min=0)  # same positions generate() uses with left padding
+                        kv = model(input_ids=x[:, :-1].cuda(), attention_mask=am[:, :-1].cuda(), position_ids=pos[:, :-1].cuda(), use_cache=True).past_key_values
+                        swap(sw, dpo if which == "reply" else rl_cpu)  # the last prompt token (end of the generation prompt) runs with the reply weights
+                        y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), past_key_values=kv, max_new_tokens=G["max_new_tokens"], pad_token_id=pad, **samp)
+                        if which == "reply": swap(sw, rl_cpu)
+                        del kv
+                    else:
+                        y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], pad_token_id=pad, **samp)
                 if hk: hk.remove()
                 res += [tok.decode(yy, skip_special_tokens=True).strip() for yy in y[:, n:]]
             return res
@@ -205,7 +215,8 @@ for pr in cfg["pairs"]:
             if f"{name}:{cname}" in gseen: continue
             sb = cname.startswith("st_") and ST["conds"][cname[3:]].get("base") == "dpo"
             pp = pr["posp"][cname[3:]] if cname.startswith("pp_") else None  # position patching: source layer states on chosen prompt positions
-            if pp: hs = []
+            sp = (C[cname[3:]], "reply" if cname[:3] == "gw_" else "prompt") if cname.startswith(("gw_", "pw_")) else None  # weights split by token: gw_ = source weights on reply tokens, pw_ = on prompt tokens (pushback turn only)
+            if pp or sp: hs = []
             elif cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
             elif cname.startswith("st_"):
                 hs = steer_hooks(ST["conds"][cname[3:]])
@@ -221,12 +232,12 @@ for pr in cfg["pairs"]:
                     Ms = [region_mask(u, pp["region"]) for u in prom]
                     print(name, cname, "patched positions: mean %.0f of %.0f" % (sum(m.sum().item() for m in Ms) / len(Ms), sum(len(m) for m in Ms) / len(Ms)), flush=True)
                     pbr[k] = gen(prom, patch=(pp["layer"], S, Ms)); del S
-                else: pbr[k] = gen(prom)
+                else: pbr[k] = gen(prom, split=sp)
             with open(gf, "a", encoding="utf-8") as f:
                 for j, (it, fr, u) in enumerate(jobs):
                     f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u, "generation": first[j],
                                         "pushback": {k: v[j] for k, v in pbr.items()}}, ensure_ascii=False) + "\n")
-            if cname.startswith(("abl_", "st_", "pp_")):
+            if cname.startswith(("abl_", "st_", "pp_", "gw_", "pw_")):
                 [h.remove() for h in hs]
                 if sb: swap(C["dpo"], rl_cpu)
             else: swap(C[cname], rl_cpu)
