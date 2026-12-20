@@ -161,7 +161,7 @@ def gen_chunk(model, tok, chunk, max_new, pad, stop, res):
         t = tok.decode(r[T:], skip_special_tokens=True)
         if not CHAT: t = t.split("\nUser:")[0]
         th = ""
-        if THINK: th, _, t = t.partition("</think>")  # no "</think>" -> th = everything, answer ""
+        if THINK and "</think>" in t: th, _, t = t.partition("</think>")  # no "</think>": the model answered without thinking
         res.append(t.strip()); generate.thoughts.append(th.strip())
 
 
