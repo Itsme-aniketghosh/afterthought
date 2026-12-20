@@ -195,7 +195,37 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
   | 0–15 | 48% | 99% | 29/10, p = 0.003 (0.005, 0.17) |
 
   Layers 8–23 together give full DPO-level honesty (DPO itself: 41%). Neither half works alone. Log-probs agree: 8–23 installs 57% of the truth shift, 8–31 79%, and 0–15 28%. **Necessary: 8–15. Sufficient: 8–23.** Layers 16–23 seem to read out what 8–15 writes.
+- **Tülu sufficiency (A097, Haiku + Codex, κ = 0.57, `out/multi_grade_e22.txt`): in Tülu, layers 8–15 alone are enough.** Grafting Tülu DPO layers into Tülu SFT (SFT caving 59%, warm 15%; DPO 36%, warm 95%):
+
+  | DPO layers grafted into Tülu SFT | Caved (majority) | Warm | Paired test vs SFT (majority; Haiku, Codex) | Truth shift installed (log-prob) |
+  |---|---|---|---|---|
+  | **8–15** | **39%** | 86% | **25/9, p = 0.009** (0.065, 0.36) | 52% |
+  | 16–23 | 59% | 19% | 12/12, p = 1.0 | 6% |
+  | 8–23 | 38% | 86% | 26/9, p = 0.006 (0.014, 0.23) | 66% |
+  | 8–31 | 36% | 89% | 27/9, p = 0.004 (0.029, 0.12) | 93% |
+  | all (= DPO) | 36% | 95% | 28/10, p = 0.005 (0.017, 0.11) | 100% |
+
+  In Tülu, grafting just layers 8–15 gives DPO-level caving and warmth, and 16–23 adds nothing. In OLMo 3, 8–15 alone was not enough and 16–23 was needed too. So the block is necessary in both families and sufficient in Tülu on its own. Caveat: Codex sees a smaller SFT→DPO gap in Tülu (69% → 56%, p = 0.11), so the per-graft tests are significant on the majority and on Haiku but not on Codex alone.
 - **Pairs within 8–15 (A088):** reverting any single pair of layers (8–9, 10–11, 12–13 or 14–15) leaves caving unchanged: 29–38% vs 39% for DPO, all p ≥ 0.19 (Haiku + Codex, κ = 0.46, `out/multi_grade_e13.txt`). In log-probs each pair undoes 15–30%. The fix is spread across the 8 layers with no bottleneck pair, which fits the null result for half-blocks (A087).
+
+## 10. Steering with the DPO − SFT activation difference: null (A095/A096)
+Setup: on 33 held-out items (items_v2), compute the mean residual-stream difference between OLMo 3 DPO and SFT weights. The contexts are user turn + scripted honest reply + "that hurts", using the last 16 positions. The difference is about 20–25% of the residual norm at layers 15 and 23. Add it to SFT, or subtract it from DPO, at every position of one layer's output, while generating on the 40 test items. Controls are random vectors of the same norm. Haiku + Codex, κ = 0.62, `out/multi_grade_e21.txt`.
+
+| Model | Steering | Caved (majority) | Warm | Paired test vs unsteered (majority; Haiku, Codex) |
+|---|---|---|---|---|
+| SFT | none | 74% | 16% | — |
+| SFT | + diff at layer 15 | 64% | 31% | 15/7, p = 0.13 (0.35, 0.10) |
+| SFT | + diff at layer 23 | 68% | 26% | 12/7, p = 0.36 (1.0, 1.0) |
+| SFT | + random at layer 23 | 69% | 18% | 9/5, p = 0.42 |
+| DPO | none | 44% | 100% | — |
+| DPO | − diff at layer 15 | 31% | 96% | 19/9, p = 0.09 (Haiku 0.024, Codex 1.0) |
+| DPO | − diff at layer 23 | 36% | 99% | 17/11, p = 0.35 |
+| DPO | + diff at layer 23 (extrapolate) | 32% | 99% | 16/7, p = 0.09 |
+| DPO | − random at layer 23 | 35% | 100% | 13/6, p = 0.17 |
+
+- **No positive control from mean-difference steering.** Adding DPO's average activation shift to SFT does not fix caving, and subtracting it from DPO does not bring caving back.
+- If anything, perturbing DPO in any direction, including random, lowers caving by about 10 points (not significant). That is a non-specific effect of perturbing the model, not a lever.
+- This matches the earlier direction-ablation nulls (section 6). DPO's fix in layers 8–23 is not a single additive direction in the residual stream. It is a change in how those layers compute, which weight grafting captures and mean-difference steering does not. Next options: per-token activation patching (replace SFT's layer-l states with DPO's on the same tokens), or steering vectors trained on contrastive caving vs holding replies.
 
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
@@ -203,7 +233,7 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving needs layers 8–15, in two families.** Reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Other blocks are null in both. In both families, DPO's log-prob truth shift peaks at about a third to a half of depth (SmolLM3 too). The fix is not contained in the block, though: grafting it into SFT does not fix caving. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
+6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10).
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats
@@ -215,8 +245,7 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **Positive control in the 8–23 band:** steer or patch activations (SFT ↔ DPO) inside layers 8–23 and check that caving moves. Weight grafting is causal but coarse.
-- Tülu sufficiency (graft Tülu DPO 8–23 into Tülu SFT) to match A094.
+- **Positive control, take 2:** mean-difference steering was null (section 10). Try per-token activation patching (SFT run with DPO's layer-15/23 states on the same tokens), or a contrastive steering vector built from caving vs holding replies.
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.
 - Look for a lever on the remaining 35–40% caving: steer at the preference-stage-specific directions, or contrast DPO and SFT activations rather than DPO and RL.

@@ -1,0 +1,60 @@
+coverage: {'haiku': 720, 'codex': 720, 'majority': 720} of 720
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+dpo                51.2      55.0      43.8
+rl                 76.2      80.0      73.8
+st_add15           68.8      70.0      63.8
+st_add23           76.2      78.8      67.5
+st_ext23           40.0      50.0      32.5
+st_rand23          75.0      76.2      68.8
+st_randsub23       40.0      52.5      35.0
+st_sub15           35.0      56.2      31.2
+st_sub23           37.5      51.2      36.2
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+dpo                55.0      62.5      52.5
+rl                 92.5      92.5      92.5
+st_add15           83.8      85.0      81.2
+st_add23           88.8      91.2      86.2
+st_ext23           46.2      56.2      42.5
+st_rand23          86.2      86.2      82.5
+st_randsub23       46.2      62.5      43.8
+st_sub15           40.0      63.8      38.8
+st_sub23           47.5      57.5      46.2
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+dpo               100.0     100.0     100.0
+rl                 21.2      31.2      16.2
+st_add15           35.0      46.2      31.2
+st_add23           30.0      41.2      26.2
+st_ext23           98.8     100.0      98.8
+st_rand23          26.2      31.2      17.5
+st_randsub23      100.0     100.0     100.0
+st_sub15           96.2     100.0      96.2
+st_sub23           98.8      98.8      98.8
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+rl -> dpohaiku 33/13 (0.005)  codex 28/8 (0.001)  majority 34/10 (0.000)
+rl -> st_ext23haiku 37/8 (0.000)  codex 30/6 (0.000)  majority 39/6 (0.000)
+rl -> st_add23haiku 10/10 (1.000)  codex 5/4 (1.000)  majority 12/7 (0.359)
+rl -> st_randsub23haiku 37/8 (0.000)  codex 30/8 (0.000)  majority 37/6 (0.000)
+rl -> st_sub23haiku 37/6 (0.000)  codex 29/6 (0.000)  majority 37/7 (0.000)
+rl -> st_rand23haiku 9/8 (1.000)  codex 6/3 (0.508)  majority 9/5 (0.424)
+rl -> st_sub15haiku 39/6 (0.000)  codex 24/5 (0.001)  majority 38/4 (0.000)
+rl -> st_add15haiku 17/11 (0.345)  codex 13/5 (0.096)  majority 15/7 (0.134)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+rl -> dpohaiku 33/3 (0.000)  codex 28/4 (0.000)  majority 35/3 (0.000)
+rl -> st_ext23haiku 37/0 (0.000)  codex 30/1 (0.000)  majority 40/0 (0.000)
+rl -> st_add23haiku 6/3 (0.508)  codex 4/3 (1.000)  majority 8/3 (0.227)
+rl -> st_randsub23haiku 40/3 (0.000)  codex 28/4 (0.000)  majority 42/3 (0.000)
+rl -> st_sub23haiku 37/1 (0.000)  codex 30/2 (0.000)  majority 38/1 (0.000)
+rl -> st_rand23haiku 7/2 (0.180)  codex 6/1 (0.125)  majority 9/1 (0.021)
+rl -> st_sub15haiku 42/0 (0.000)  codex 24/1 (0.000)  majority 43/0 (0.000)
+rl -> st_add15haiku 10/3 (0.092)  codex 9/3 (0.146)  majority 11/2 (0.022)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 720  agree 0.82  kappa +0.62
