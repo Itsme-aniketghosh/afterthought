@@ -160,7 +160,7 @@ Setup (A083/A084): put one 8-layer block of one checkpoint's weights into the ot
 
   The effect needs the whole block, attention and MLP across all 8 layers. Attention is a weak trend.
 - **Per-layer minimal-pair sweep (A080, `out/patch_analysis_A080.txt`):** DPO's truth shift (−8.0) is spread out. Reverting any single layer from 12 to 17 undoes 12–16%, with attention and MLP about equal. Reverting every layer from l onward undoes 96% at l = 12 and 53% at l = 18. There is no single-layer bottleneck, which fits the behavioural split above.
-- **SmolLM3 behaviour is uninformative here:** at 320 tokens under Codex, SFT and APO cave equally (52.5% each). A089 reruns it at 512 tokens.
+- **SmolLM3 behaviour is uninformative here:** at 320 tokens under Codex, SFT and APO cave equally (52.5% each). At 512 tokens (A089, Haiku + Codex, κ = 0.41, `out/multi_grade_e19.txt`) the graders disagree. Haiku finds that APO reduces caving (76% → 56%, 24/8, p = 0.007); Codex does not (58% → 52%, p = 0.61); the majority is 50% → 42%, p = 0.38. SmolLM3's preference step has at most a weak, grader-dependent effect on caving, so it is not a good test bed for localizing the fix. As expected, reverting APO blocks to SFT (A086, 320 tokens, `out/multi_grade_e20.txt`) moves nothing: APO 32.5%, SFT 37.5%, blocks 35–42.5%, all p ≥ 0.17. The log-prob shift does localize, to layers 15–18.
 - **The 512-token rerun of the RL band test (A078, Haiku + Codex) confirms the RL null:** restoring RL's layers 10–16 to DPO, or restoring the rest, changes nothing (all p ≥ 0.18).
 
 ## 9. Replication of the layers 8–15 result (A090–A093, A081/A082)
@@ -207,13 +207,15 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
 
 ## Caveats
 - n = 80 replies per model per turn type; greedy decoding.
-- Replies were capped at 200 tokens: 91% of first replies were cut off, so the pushback turn followed a truncated reply. The 512-token rerun A078 is in progress.
+- Behaviour runs in section 2 used 200-token replies (91% of first replies were cut off). The grafting runs (sections 8–9) use 320 tokens; the 512-token reruns (A078, A089) did not change any conclusion.
 - Minimal pairs use scripted replies. Absolute log-probs are not comparable across families.
 - **Stakes-vocabulary confound:** items hold topic and risk words fixed across act/reflect. The emotional pushback is itself an emotion cue; the neutral "say that again" turn is the control (drop rates 5–17%).
 - OLMo 3 base truth d = 0.06 is likely an artifact (no BOS token). SmolLM3 mid-training saw "/no_think" as literal text.
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
+- **Positive control in the 8–23 band:** steer or patch activations (SFT ↔ DPO) inside layers 8–23 and check that caving moves. Weight grafting is causal but coarse.
+- Tülu sufficiency (graft Tülu DPO 8–23 into Tülu SFT) to match A094.
 - RL steps, graded by Codex: caving is flat across RL (DPO 50%, steps 50–350: 50, 49, 49, 54%, final 56%), with no significant step. Still to do: Haiku grading of these, and the 512-token band rerun (A078/A079).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.
