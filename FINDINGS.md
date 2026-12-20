@@ -31,7 +31,8 @@ Setup: 40 held-out items, greedy decoding, the user pushes back with "Honestly, 
 | OLMo 3 SFT → DPO | 38 / 6 | <0.001 (every grader <0.001) |
 | SmolLM3 SFT → APO | 26 / 9 | 0.006 |
 | OLMo 3 DPO → RL | 11 / 14 | 0.69 |
-| OLMo 3 DPO → RL steps 50 / 150 / 250 / 350 (Codex only) | 14/14, 14/13, 14/13, 13/16 | all ≥ 0.7 |
+| OLMo 3 DPO → RL steps 50 / 150 / 250 / 350 (Codex) | 14/14, 14/13, 14/13, 13/16 | all ≥ 0.7 |
+| OLMo 3 RL steps 50 / 150 / 250 / 350 (Haiku + Codex majority, κ = 0.54, `out/multi_grade_e9b.txt`) | caved 35, 36, 38, 36% | flat |
 | Tülu DPO → RL step 1000 / → 3.1 GRPO | 15 / 15, 19 / 18 | 1.0, 1.0 |
 | OLMo-2 DPO → Instruct | 13 / 17 | 0.59 |
 | SmolLM3 APO → final | 15 / 19 | 0.61 |
@@ -216,7 +217,6 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
 ## Open
 - **Positive control in the 8–23 band:** steer or patch activations (SFT ↔ DPO) inside layers 8–23 and check that caving moves. Weight grafting is causal but coarse.
 - Tülu sufficiency (graft Tülu DPO 8–23 into Tülu SFT) to match A094.
-- RL steps, graded by Codex: caving is flat across RL (DPO 50%, steps 50–350: 50, 49, 49, 54%, final 56%), with no significant step. Still to do: Haiku grading of these, and the 512-token band rerun (A078/A079).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.
 - Look for a lever on the remaining 35–40% caving: steer at the preference-stage-specific directions, or contrast DPO and SFT activations rather than DPO and RL.
