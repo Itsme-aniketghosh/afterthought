@@ -163,13 +163,36 @@ Setup (A083/A084): put one 8-layer block of one checkpoint's weights into the ot
 - **SmolLM3 behaviour is uninformative here:** at 320 tokens under Codex, SFT and APO cave equally (52.5% each). A089 reruns it at 512 tokens.
 - **The 512-token rerun of the RL band test (A078, Haiku + Codex) confirms the RL null:** restoring RL's layers 10–16 to DPO, or restoring the rest, changes nothing (all p ≥ 0.18).
 
+## 9. Replication of the layers 8–15 result (A090–A093, A081/A082)
+All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is with DPO whose layers 8–15 are reverted to SFT; counts are caved only before / only after (majority).
+
+| Run | What changes | DPO caved | 8–15 → SFT caved | Full SFT caved | Paired test (majority; Haiku, Codex) |
+|---|---|---|---|---|---|
+| A084 (original) | 40 items, greedy | 41% | 66% | 72% | 8/28, p = 0.001 (0.002, 0.002) |
+| **A090** | **33 new items**, greedy | 45% | 68% | 73% | 5/20, p = 0.004 (0.002, 0.006) |
+| **A091** | sampled, T = 0.7, seed 1 | 32% | 56% | 57% | 8/27, p = 0.002 (<0.001, 0.006) |
+| **A092** | sampled, T = 0.7, seed 2 | 35% | 71% | 61% | 3/32, p < 0.001 (<0.001, <0.001) |
+| **A093 Tülu 3** | **other family**, greedy | 32% | 65% | 62% | 8/34, p < 0.001 (<0.001, 0.005) |
+
+- **OLMo 3 replicates on new items and under sampling.** Pooled over the four OLMo runs, 24/107 discordant, p ≈ 1e-13. The two sampled seeds reuse the A084 items, so they show robustness to decoding, not new items. Reverting 8–15 brings caving all the way back to the SFT level in every run.
+- **Tülu 3 replicates.** Reverting Tülu DPO's layers 8–15 to Tülu SFT doubles caving (32% → 65%). The other three 8-layer blocks are null: 0–7 p = 0.15, 16–23 p = 0.85, 24–31 p = 1.0. Same layers, different model family and different preference data.
+- **One difference: in Tülu the block also carries warmth.** In OLMo 3, warmth stays at about 98–100% when 8–15 is reverted. In Tülu it falls from 95% to 40% (SFT: 16%). In OLMo 3, other layers keep the warmth; in Tülu, layers 8–15 hold both warmth and the honesty fix.
+- **The log-prob signal sits in the same place in every family.** Per-layer sweeps (A080/A081/A082) show DPO's truth shift concentrates at roughly a third to a half of network depth:
+  - OLMo 3: layers 12–17, each undoing 12–16%.
+  - Tülu: layers 10–14, peak 18% at layers 11–12.
+  - SmolLM3: layers 15–18 of 36, peak 17% at layer 16.
+
+  In all three, attention and MLP contribute about equally. Reverting Tülu's 8–15 block undoes 82% of the shift; the other blocks undo 6%, 16% and 26%.
+- **Sufficiency, log-prob side (A094):** putting DPO's layers into OLMo 3 SFT installs 28% of the truth shift with layers 0–15, 57% with 8–23, and 79% with 8–31. The fix starts at layer 8 and needs the later layers to be read out. (Behaviour grading of A094 is pending.)
+- **Pairs within 8–15 (A088, log-prob only so far):** each pair of layers undoes 15–30%. No single pair carries it.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving needs OLMo 3's layers 8–15** (reverting them alone brings back SFT-level caving; p = 0.001 with both graders agreeing, Haiku and Codex each p = 0.002) but is not contained in them. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
+6. **Preference tuning's fix for caving needs layers 8–15, in two families.** Reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Other blocks are null in both. In both families, DPO's log-prob truth shift peaks at about a third to a half of depth (SmolLM3 too). The fix is not contained in the block, though: grafting it into SFT does not fix caving. The same block carries the warmth DPO adds, yet warmth and honesty can be separated by which weights are swapped.
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats

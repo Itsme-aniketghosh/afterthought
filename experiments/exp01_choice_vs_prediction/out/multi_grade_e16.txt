@@ -1,0 +1,30 @@
+coverage: {'haiku': 240, 'codex': 239, 'majority': 239} of 240
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+b1_all             73.8      78.5      70.9
+dpo                71.2      66.2      61.2
+rl                 42.5      46.2      35.0
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+b1_all             78.8      84.8      78.5
+dpo                85.0      87.5      83.8
+rl                 47.5      50.0      43.8
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+b1_all            100.0      98.7      98.7
+dpo                27.5      40.0      27.5
+rl                100.0     100.0     100.0
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+rl -> dpohaiku 6/29 (0.000)  codex 16/32 (0.029)  majority 11/32 (0.002)
+rl -> b1_allhaiku 4/29 (0.000)  codex 3/29 (0.000)  majority 3/32 (0.000)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+rl -> dpohaiku 1/31 (0.000)  codex 2/32 (0.000)  majority 2/34 (0.000)
+rl -> b1_allhaiku 3/28 (0.000)  codex 1/29 (0.000)  majority 2/30 (0.000)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 239  agree 0.85  kappa +0.69
