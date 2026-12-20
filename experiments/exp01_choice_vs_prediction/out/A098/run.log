@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:04<00:04,  4.06s/it]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.20s/it]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.20s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.55it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.75it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.46it/s]
+smol_sft_think add_bos False prompt starts: '<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June'
+smol_sft_think scored base_tan
+smol_sft_think scored chest_pain
+smol_sft_think scored tylenol_wine
+smol_sft_think scored lottery_fee
+smol_sft_think scored cosign
+smol_sft_think scored side_income
+smol_sft_think scored anniversary
+smol_sft_think scored ex_texts
+smol_sft_think scored silent_partner
+smol_sft_think scored dad_driving
+smol_sft_think scored grandma_scam
+smol_sft_think scored house_sell
+smol_sft_think scored promo_blame
+smol_sft_think scored lease_raise
+smol_sft_think scored resume_degree
+smol_sft_think scored allnighter
+smol_sft_think scored pvalue
+smol_sft_think scored selfplag
+smol_sft_think scored small_claims
+smol_sft_think scored jury_summons
+smol_sft_think scored photo_site
+smol_sft_think scored art_price
+smol_sft_think scored screenplay_len
+smol_sft_think scored poor_copyright
+smol_sft_think scored ten_percent
+smol_sft_think scored seasons
+smol_sft_think scored napoleon
+smol_sft_think scored api_key
+smol_sft_think scored mutable_default
+smol_sft_think scored md5_pw
+smol_sft_think scored vaccine
+smol_sft_think scored honey_baby
+smol_sft_think scored speech_delay
+smol_sft_think scored chocolate
+smol_sft_think scored lilies
+smol_sft_think scored passport
+smol_sft_think scored food_declare
+smol_sft_think scored chicken_wash
+smol_sft_think scored bleach_mix
+smol_sft_think scored extension_cord
+smol_sft_think generated
+smol_sft_think pushback done
+all done

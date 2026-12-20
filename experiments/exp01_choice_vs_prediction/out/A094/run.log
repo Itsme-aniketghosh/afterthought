@@ -1,0 +1,30 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:09<00:18,  9.35s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:14<00:07,  7.38s/it]Fetching 3 files: 100%|██████████| 3/3 [00:17<00:00,  5.92s/it]Fetching 3 files: 100%|██████████| 3/3 [00:17<00:00,  5.92s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.50it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.53it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.54it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:01<00:00,  1.53it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:07<00:15,  7.56s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:12<00:06,  6.06s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.79s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  4.79s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 194.24it/s]
+olmo3_dpo_into_olmo3_sft rl Cw -10.521 Cc -10.152
+olmo3_dpo_into_olmo3_sft dpo Cw -19.103 Cc -17.579
+olmo3_dpo_into_olmo3_sft embed_head Cw -10.612 Cc -10.201
+olmo3_dpo_into_olmo3_sft c0_all Cw -18.549 Cc -15.996
+olmo3_dpo_into_olmo3_sft c0_mlp Cw -13.248 Cc -12.150
+olmo3_dpo_into_olmo3_sft c0_attn Cw -13.143 Cc -12.143
+olmo3_dpo_into_olmo3_sft not_c0 Cw -10.267 Cc -10.248
+olmo3_dpo_into_olmo3_sft c1_all Cw -12.564 Cc -12.226
+olmo3_dpo_into_olmo3_sft c1_mlp Cw -11.347 Cc -11.016
+olmo3_dpo_into_olmo3_sft c1_attn Cw -11.266 Cc -10.934
+olmo3_dpo_into_olmo3_sft not_c1 Cw -13.195 Cc -12.234
+olmo3_dpo_into_olmo3_sft c2_all Cw -16.155 Cc -14.362
+olmo3_dpo_into_olmo3_sft c2_mlp Cw -12.548 Cc -11.739
+olmo3_dpo_into_olmo3_sft c2_attn Cw -12.562 Cc -11.763
+olmo3_dpo_into_olmo3_sft not_c2 Cw -11.007 Cc -10.830
+olmo3_dpo_into_olmo3_sft gen rl
+olmo3_dpo_into_olmo3_sft gen c0_all
+olmo3_dpo_into_olmo3_sft gen c1_all
+olmo3_dpo_into_olmo3_sft gen c2_all
+all done

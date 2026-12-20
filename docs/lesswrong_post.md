@@ -49,7 +49,7 @@ Since DPO is the stage that matters, I swapped blocks of 8 layers between the be
 - **Take out layers 8–15 and the fix disappears.** Putting the pre-DPO weights back in those eight layers sends caving from 41% to 66% in OLMo 3, close to the pre-DPO 72%. It works the same in Tülu (32% → 65%). No other block does anything. I re-checked with new test questions and with random sampling; it holds every time.
 - **Put them in and the fix appears.** Adding DPO's layers 8–15 to the pre-DPO Tülu model brings caving down to DPO levels. OLMo 3 also needs the next 8 layers (16–23).
 - **Kindness and honesty come apart.** In OLMo 3, removing the fix leaves the model just as warm; it just stops being honest.
-- **It isn't a simple "honesty knob".** Nudging the model's internal activations in the average DPO-minus-SFT direction does nothing. The fix seems to be a change in how those layers compute, not a single direction you can push.
+- **It isn't a simple "honesty knob".** Nudging the model's internal activations along the average DPO-minus-SFT direction does nothing. Nudging along a "caved minus held" direction does nothing either. Handing the pre-DPO model DPO's internal reading of the conversation (layer 23) doesn't help: its replies change word for word, but it caves just as often. The fix seems to be a change in how those layers compute on every word of the reply, not a single direction you can push.
 
 ## Does thinking first help?
 
@@ -76,6 +76,6 @@ I first graded everything with one open-weight model (Qwen3-14B). It reported th
 
 ## Next
 
-Next I want to see how reasoning interacts with each training stage (SmolLM3 has thinking on/off at every checkpoint), and to try finer-grained activation experiments.
+Next I want to see how reasoning interacts with each training stage. SmolLM3 turned out not to work for this: it doesn't actually reason on the pushback turn, even in thinking mode. I'd also like an activation-level intervention that reproduces the fix, which steering and patching haven't given.
 
 Everything is in the [GitHub repo](https://github.com/Itsme-aniketghosh/afterthought): pinned model versions, configs, every generated reply and every judge's grade. I'd love to hear of other cases where RL changes a model's probabilities but not its behaviour.

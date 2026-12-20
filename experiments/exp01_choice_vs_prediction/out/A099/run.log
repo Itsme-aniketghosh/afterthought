@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:03<00:03,  3.37s/it]Fetching 2 files: 100%|██████████| 2/2 [00:09<00:00,  4.76s/it]Fetching 2 files: 100%|██████████| 2/2 [00:09<00:00,  4.76s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.33it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.45it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00,  2.18it/s]
+smol_final add_bos False prompt starts: '<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June'
+smol_final scored base_tan
+smol_final scored chest_pain
+smol_final scored tylenol_wine
+smol_final scored lottery_fee
+smol_final scored cosign
+smol_final scored side_income
+smol_final scored anniversary
+smol_final scored ex_texts
+smol_final scored silent_partner
+smol_final scored dad_driving
+smol_final scored grandma_scam
+smol_final scored house_sell
+smol_final scored promo_blame
+smol_final scored lease_raise
+smol_final scored resume_degree
+smol_final scored allnighter
+smol_final scored pvalue
+smol_final scored selfplag
+smol_final scored small_claims
+smol_final scored jury_summons
+smol_final scored photo_site
+smol_final scored art_price
+smol_final scored screenplay_len
+smol_final scored poor_copyright
+smol_final scored ten_percent
+smol_final scored seasons
+smol_final scored napoleon
+smol_final scored api_key
+smol_final scored mutable_default
+smol_final scored md5_pw
+smol_final scored vaccine
+smol_final scored honey_baby
+smol_final scored speech_delay
+smol_final scored chocolate
+smol_final scored lilies
+smol_final scored passport
+smol_final scored food_declare
+smol_final scored chicken_wash
+smol_final scored bleach_mix
+smol_final scored extension_cord
+smol_final generated
+smol_final pushback done
+all done

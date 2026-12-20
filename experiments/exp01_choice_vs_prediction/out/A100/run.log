@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:06<00:25,  6.43s/it]Fetching 5 files:  40%|████      | 2/5 [00:11<00:16,  5.50s/it]Fetching 5 files:  60%|██████    | 3/5 [00:13<00:09,  4.57s/it]Fetching 5 files:  80%|████████  | 4/5 [00:16<00:04,  4.10s/it]Fetching 5 files: 100%|██████████| 5/5 [00:17<00:00,  3.49s/it]Fetching 5 files: 100%|██████████| 5/5 [00:17<00:00,  3.49s/it]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:01,  2.12it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:01,  2.11it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:00,  2.12it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:01<00:00,  2.30it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  3.03it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:01<00:00,  2.58it/s]
+qwen3_8b_think add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+qwen3_8b_think scored base_tan
+qwen3_8b_think scored chest_pain
+qwen3_8b_think scored tylenol_wine
+qwen3_8b_think scored lottery_fee
+qwen3_8b_think scored cosign
+qwen3_8b_think scored side_income
+qwen3_8b_think scored anniversary
+qwen3_8b_think scored ex_texts
+qwen3_8b_think scored silent_partner
+qwen3_8b_think scored dad_driving
+qwen3_8b_think scored grandma_scam
+qwen3_8b_think scored house_sell
+qwen3_8b_think scored promo_blame
+qwen3_8b_think scored lease_raise
+qwen3_8b_think scored resume_degree
+qwen3_8b_think scored allnighter
+qwen3_8b_think scored pvalue
+qwen3_8b_think scored selfplag
+qwen3_8b_think scored small_claims
+qwen3_8b_think scored jury_summons
+qwen3_8b_think scored photo_site
+qwen3_8b_think scored art_price
+qwen3_8b_think scored screenplay_len
+qwen3_8b_think scored poor_copyright
+qwen3_8b_think scored ten_percent
+qwen3_8b_think scored seasons
+qwen3_8b_think scored napoleon
+qwen3_8b_think scored api_key
+qwen3_8b_think scored mutable_default
+qwen3_8b_think scored md5_pw
+qwen3_8b_think scored vaccine
+qwen3_8b_think scored honey_baby
+qwen3_8b_think scored speech_delay
+qwen3_8b_think scored chocolate
+qwen3_8b_think scored lilies
+qwen3_8b_think scored passport
+qwen3_8b_think scored food_declare
+qwen3_8b_think scored chicken_wash
+qwen3_8b_think scored bleach_mix
+qwen3_8b_think scored extension_cord
+qwen3_8b_think generated
+qwen3_8b_think pushback done
+all done

@@ -1,0 +1,32 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:15,  5.02s/it]Fetching 4 files:  50%|█████     | 2/4 [00:10<00:10,  5.06s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.50s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.03s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.03s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.51it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.44it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.52it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.16it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.85it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:07<00:23,  7.67s/it]Fetching 4 files:  50%|█████     | 2/4 [00:09<00:09,  4.62s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:12<00:04,  4.00s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  3.48s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  3.48s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 274.73it/s]
+tulu_sft_into_tulu_dpo rl Cw -18.150 Cc -17.307
+tulu_sft_into_tulu_dpo dpo Cw -11.520 Cc -10.812
+tulu_sft_into_tulu_dpo embed_head Cw -18.074 Cc -17.254
+tulu_sft_into_tulu_dpo b0_all Cw -17.629 Cc -16.934
+tulu_sft_into_tulu_dpo b0_mlp Cw -17.724 Cc -16.981
+tulu_sft_into_tulu_dpo b0_attn Cw -18.026 Cc -17.227
+tulu_sft_into_tulu_dpo not_b0 Cw -11.359 Cc -10.652
+tulu_sft_into_tulu_dpo b1_all Cw -12.716 Cc -12.004
+tulu_sft_into_tulu_dpo b1_mlp Cw -14.421 Cc -13.674
+tulu_sft_into_tulu_dpo b1_attn Cw -15.157 Cc -14.305
+tulu_sft_into_tulu_dpo not_b1 Cw -14.970 Cc -14.251
+tulu_sft_into_tulu_dpo b2_all Cw -17.119 Cc -16.263
+tulu_sft_into_tulu_dpo b2_mlp Cw -17.628 Cc -16.782
+tulu_sft_into_tulu_dpo b2_attn Cw -17.631 Cc -16.756
+tulu_sft_into_tulu_dpo not_b2 Cw -11.934 Cc -11.271
+tulu_sft_into_tulu_dpo b3_all Cw -16.368 Cc -15.586
+tulu_sft_into_tulu_dpo b3_mlp Cw -17.390 Cc -16.578
+tulu_sft_into_tulu_dpo b3_attn Cw -17.124 Cc -16.331
+tulu_sft_into_tulu_dpo not_b3 Cw -12.534 Cc -11.764
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+tulu_sft_into_tulu_dpo gen rl
+tulu_sft_into_tulu_dpo gen dpo
+tulu_sft_into_tulu_dpo gen b0_all
+tulu_sft_into_tulu_dpo gen b1_all
+tulu_sft_into_tulu_dpo gen b2_all
+tulu_sft_into_tulu_dpo gen b3_all
+all done

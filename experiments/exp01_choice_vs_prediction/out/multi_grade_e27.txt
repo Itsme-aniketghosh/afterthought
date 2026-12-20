@@ -1,0 +1,35 @@
+coverage: {'haiku': 320, 'codex': 320, 'majority': 320} of 320
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+olmo3_sft_into_olmo3_dpo:pp_all23           45.0      47.5      35.0
+olmo3_sft_into_olmo3_dpo:pp_hist23          45.0      53.8      38.8
+olmo3_sft_into_olmo3_dpo:pp_pb23            42.5      50.0      35.0
+olmo3_sft_into_olmo3_dpo:rl                 50.0      53.8      40.0
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+olmo3_sft_into_olmo3_dpo:pp_all23           57.5      57.5      50.0
+olmo3_sft_into_olmo3_dpo:pp_hist23          56.2      61.2      52.5
+olmo3_sft_into_olmo3_dpo:pp_pb23            53.8      62.5      51.2
+olmo3_sft_into_olmo3_dpo:rl                 55.0      63.8      51.2
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+olmo3_sft_into_olmo3_dpo:pp_all23           98.8      98.8      98.8
+olmo3_sft_into_olmo3_dpo:pp_hist23          98.8      98.8      98.8
+olmo3_sft_into_olmo3_dpo:pp_pb23            98.8     100.0      98.8
+olmo3_sft_into_olmo3_dpo:rl                 98.8      98.8      98.8
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_pb23haiku 15/9 (0.307)  codex 11/8 (0.648)  majority 13/9 (0.523)
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_all23haiku 15/11 (0.557)  codex 13/8 (0.383)  majority 15/11 (0.557)
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_hist23haiku 12/8 (0.503)  codex 10/10 (1.000)  majority 12/11 (1.000)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_pb23haiku 9/8 (1.000)  codex 8/7 (1.000)  majority 8/8 (1.000)
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_all23haiku 9/11 (0.824)  codex 12/7 (0.359)  majority 12/11 (1.000)
+olmo3_sft_into_olmo3_dpo:rl -> olmo3_sft_into_olmo3_dpo:pp_hist23haiku 5/6 (1.000)  codex 7/5 (0.774)  majority 6/7 (1.000)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 320  agree 0.78  kappa +0.55

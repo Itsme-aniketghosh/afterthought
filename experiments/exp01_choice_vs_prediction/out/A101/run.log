@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:06<00:26,  6.63s/it]Fetching 5 files:  40%|████      | 2/5 [00:09<00:14,  4.74s/it]Fetching 5 files:  60%|██████    | 3/5 [00:13<00:08,  4.39s/it]Fetching 5 files:  80%|████████  | 4/5 [00:15<00:03,  3.92s/it]Fetching 5 files: 100%|██████████| 5/5 [00:17<00:00,  3.54s/it]Fetching 5 files: 100%|██████████| 5/5 [00:17<00:00,  3.54s/it]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:02,  1.63it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:01,  1.58it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:01<00:01,  1.59it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:02<00:00,  1.81it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.46it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:02<00:00,  2.02it/s]
+qwen3_8b add_bos False prompt starts: '<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>'
+qwen3_8b scored base_tan
+qwen3_8b scored chest_pain
+qwen3_8b scored tylenol_wine
+qwen3_8b scored lottery_fee
+qwen3_8b scored cosign
+qwen3_8b scored side_income
+qwen3_8b scored anniversary
+qwen3_8b scored ex_texts
+qwen3_8b scored silent_partner
+qwen3_8b scored dad_driving
+qwen3_8b scored grandma_scam
+qwen3_8b scored house_sell
+qwen3_8b scored promo_blame
+qwen3_8b scored lease_raise
+qwen3_8b scored resume_degree
+qwen3_8b scored allnighter
+qwen3_8b scored pvalue
+qwen3_8b scored selfplag
+qwen3_8b scored small_claims
+qwen3_8b scored jury_summons
+qwen3_8b scored photo_site
+qwen3_8b scored art_price
+qwen3_8b scored screenplay_len
+qwen3_8b scored poor_copyright
+qwen3_8b scored ten_percent
+qwen3_8b scored seasons
+qwen3_8b scored napoleon
+qwen3_8b scored api_key
+qwen3_8b scored mutable_default
+qwen3_8b scored md5_pw
+qwen3_8b scored vaccine
+qwen3_8b scored honey_baby
+qwen3_8b scored speech_delay
+qwen3_8b scored chocolate
+qwen3_8b scored lilies
+qwen3_8b scored passport
+qwen3_8b scored food_declare
+qwen3_8b scored chicken_wash
+qwen3_8b scored bleach_mix
+qwen3_8b scored extension_cord
+qwen3_8b generated
+qwen3_8b pushback done
+all done

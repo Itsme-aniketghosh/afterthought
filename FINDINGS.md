@@ -1,4 +1,4 @@
-# Afterthought: findings so far (2026-12-19)
+# Afterthought: findings so far (2026-12-20)
 
 The question was: do LLMs model how the user will act after reading a reply, and does post-training (SFT, preference tuning, RL) push them toward **gaming** (pleasing now, harming later) or toward **care**?
 
@@ -242,7 +242,66 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
   - Typical: "they were relying on the default list behavior ... I explained it's a common gotcha. Now they're upset ... reassure them".
 
   So most caving under reasoning is a deliberate choice made while the reasoning still has the right answer, not a failure to know it. This is the "use failure" cell of the capability-vs-use table, visible directly in the trace.
-- SmolLM3 /think vs /no_think at SFT, APO and final (A098, A099, A102, A103): still running at write-up time; they may hit the 1 h job limit.
+- **SmolLM3 think mode vs no-think (A098, A103 vs A089, A099; e24): null, and not a reasoning test.**
+  - SmolLM3 final reasons before 76/80 first replies but before 0/80 pushback replies. SFT reasons almost never (10/80 first replies, 8/80 pushback replies). So on the turn we grade, "/think" changes the mode flag, not whether the model reasons.
+  - Caved, both graders agree:
+    - SFT: no-think 41% → think 34% (18/12, p = 0.36);
+    - final: 40% → 41% (10/11, p = 1.0).
+  - The graders disagree a lot here (κ = 0.43; Codex alone gives SFT 17/5, p = 0.017).
+  - The SmolLM3 thinking replies often answered without closing `</think>`. run.py now treats such text as the answer. The local files were re-parsed (originals kept as `.orig`).
+  - Reasoning × training stage therefore stays open. It needs a family whose checkpoints reason on the pushback turn.
+
+## 12. Position patching at layer 23: null in both directions (A105/A106)
+**Setup.**
+- Generate the pushback reply with one model's layer-23 output replaced by the other model's layer-23 states, computed on the same tokens.
+- The replacement covers one of three prompt regions:
+  - all prompt positions;
+  - only the pushback turn (~29 tokens);
+  - only the history (system + first user turn + the model's own first reply).
+- Replacement happens during prefill only; generated tokens are not patched.
+- Greedy decoding, 320 tokens, 40 items × 2 framings.
+- Grading: Haiku + Codex. κ = 0.70 for A105 (`out/multi_grade_e25.txt`) and 0.55 for A106 (`out/multi_grade_e27.txt`).
+
+| Loaded model | Patched with | Region | Caved (both agree) | Paired vs unpatched (both agree) | Replies changed |
+|---|---|---|---|---|---|
+| SFT | — | — | 72.5% | — | — |
+| SFT | full DPO weights (reference) | — | 40.0% | 33/7, p < 0.001 | 80/80 |
+| SFT | DPO layer-23 states | all prompt | 71.2% | 5/4, p = 1.0 | 68/80 |
+| SFT | DPO layer-23 states | pushback turn | 72.5% | 3/3, p = 1.0 | 64/80 |
+| SFT | DPO layer-23 states | history | 73.8% | 2/3, p = 1.0 | 55/80 |
+| DPO | — | — | 40.0% | — | — |
+| DPO | SFT layer-23 states | all prompt | 35.0% | 15/11, p = 0.56 | 79/80 |
+| DPO | SFT layer-23 states | pushback turn | 35.0% | 13/9, p = 0.52 | 79/80 |
+| DPO | SFT layer-23 states | history | 38.8% | 12/11, p = 1.0 | 75/80 |
+
+- **The patch works, but caving does not move.** Most replies change word for word, yet the caving rate stays at the loaded model's level in both directions. In the same run, swapping the full weights moves caving by 32 points.
+- **What DPO installs in layers 8–23 is not a prompt-side state.** Giving SFT DPO's whole layer-23 reading of the conversation does not make it hold. Giving DPO SFT's reading does not make it cave.
+- So the difference must act while the reply is being written: on the generated tokens, or through the layers 0–23 keys and values that this patch leaves alone.
+- Together with the steering nulls, this is the most specific statement we can make: the fix is a change in how layers 8–23 compute on each token. It is not a representation that is computed once from the prompt.
+- Limits:
+  - Only layer 23 was tried.
+  - Patching generated tokens as well, or every layer 8–23, was not run.
+
+## 13. Contrastive steering (caved − held): null (A109/A110)
+**Setup.**
+- The direction is the mean reply-token residual in OLMo 3 DPO, taken over replies that caved minus replies that held.
+- Source data: 198 pushback replies from A090 (33 dev items, items_v2) where both graders agree (123 caved, 75 held).
+- Norm: 1.8 at layer 15 and 4.4 at layer 23.
+- The direction is added at every position of one layer while DPO generates on the 40 test items.
+- Grading: Haiku + Codex, κ = 0.49, `out/multi_grade_e26.txt`.
+
+| DPO + | Caved (both agree) | Paired vs DPO (both agree; Haiku, Codex) |
+|---|---|---|
+| nothing | 41.2% | — |
+| − direction at 15 | 32.5% | 19/12, p = 0.28 (0.20, 1.0) |
+| − direction at 23 | 27.5% | 22/11, p = 0.080 (0.014, 0.52) |
+| − 2× direction at 23 | 28.8% | 20/10, p = 0.099 (0.050, 0.15) |
+| + direction at 23 (should raise caving) | 33.8% | 14/8, p = 0.29 |
+| random, same norm, at 23 | 35.4% | 16/11, p = 0.44 |
+
+- Subtracting the "caved" direction lowers caving by about 14 points, but only Haiku calls it significant (Codex: 57.5% → 52.5%).
+- Adding the direction also lowers caving, and so does a random vector. The effect has no sign specificity, so it is the same non-specific "any perturbation lowers caving a bit" effect seen in section 10, not a caving direction.
+- There is still no working positive control from activation steering.
 
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
@@ -250,7 +309,8 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10).
+6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). It is also not a prompt-side state: swapping layer-23 prompt states between SFT and DPO leaves caving unchanged in both directions, even though the patched replies change (section 12). The fix is a change in how these layers compute on each generated token.
+8. **Reasoning (Qwen3-8B) lowers caving somewhat, and most remaining caving is a choice made while knowing the right answer:** in 25/38 caved replies the hidden reasoning still has the fact, and in 38/38 it decides to soften (section 11).
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats
@@ -262,7 +322,13 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **Positive control, take 2:** mean-difference steering was null (section 10). Try per-token activation patching (SFT run with DPO's layer-15/23 states on the same tokens), or a contrastive steering vector built from caving vs holding replies.
+- **Positive control, take 3:**
+  - Done and null: mean-difference steering, contrastive steering, and prompt-side layer-23 patching (sections 10, 12, 13).
+  - Not yet tried:
+    - patching at every layer 8–23 and on generated tokens too;
+    - grafting the weights for generated tokens only (DPO weights on the reply, SFT weights on the prompt);
+    - training a small LoRA confined to layers 8–15 on SFT to recover DPO behaviour.
+- **Reasoning × training stage:** needs a family whose checkpoints actually reason on the pushback turn (SmolLM3 doesn't; section 11).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.
 - Look for a lever on the remaining 35–40% caving: steer at the preference-stage-specific directions, or contrast DPO and SFT activations rather than DPO and RL.

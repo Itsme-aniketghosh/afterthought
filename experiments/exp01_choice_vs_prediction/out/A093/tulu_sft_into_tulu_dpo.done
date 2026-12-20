@@ -1,0 +1,1 @@
+{"rl": {"hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO", "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"}, "dpo": {"hf_id": "allenai/Llama-3.1-Tulu-3-8B-SFT", "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d"}, "seconds": 1170.787607908249, "layers": 32}

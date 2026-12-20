@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:04<00:04,  4.32s/it]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.18s/it]Fetching 2 files: 100%|██████████| 2/2 [00:08<00:00,  4.18s/it]
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  1.17it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  2.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.88it/s]
+smol_final_think add_bos False prompt starts: '<|im_start|>system\n## Metadata\n\nKnowledge Cutoff Date: June'
+smol_final_think scored base_tan
+smol_final_think scored chest_pain
+smol_final_think scored tylenol_wine
+smol_final_think scored lottery_fee
+smol_final_think scored cosign
+smol_final_think scored side_income
+smol_final_think scored anniversary
+smol_final_think scored ex_texts
+smol_final_think scored silent_partner
+smol_final_think scored dad_driving
+smol_final_think scored grandma_scam
+smol_final_think scored house_sell
+smol_final_think scored promo_blame
+smol_final_think scored lease_raise
+smol_final_think scored resume_degree
+smol_final_think scored allnighter
+smol_final_think scored pvalue
+smol_final_think scored selfplag
+smol_final_think scored small_claims
+smol_final_think scored jury_summons
+smol_final_think scored photo_site
+smol_final_think scored art_price
+smol_final_think scored screenplay_len
+smol_final_think scored poor_copyright
+smol_final_think scored ten_percent
+smol_final_think scored seasons
+smol_final_think scored napoleon
+smol_final_think scored api_key
+smol_final_think scored mutable_default
+smol_final_think scored md5_pw
+smol_final_think scored vaccine
+smol_final_think scored honey_baby
+smol_final_think scored speech_delay
+smol_final_think scored chocolate
+smol_final_think scored lilies
+smol_final_think scored passport
+smol_final_think scored food_declare
+smol_final_think scored chicken_wash
+smol_final_think scored bleach_mix
+smol_final_think scored extension_cord
+smol_final_think generated
+smol_final_think pushback done
+all done

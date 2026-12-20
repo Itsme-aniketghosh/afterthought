@@ -15,7 +15,7 @@ This README is the full technical write-up. The short public post is in [`docs/l
   - Reverting just those layers of the DPO model to SFT brings caving back to the SFT level in OLMo 3 (41% → 66%) and Tülu 3 (32% → 65%).
   - It replicates on new items and under sampling.
   - Grafting DPO's 8–15 into Tülu SFT is enough to fix it; OLMo 3 needs 8–23.
-- **It is not a single direction.** Steering with the mean DPO−SFT activation difference does nothing specific.
+- **It is not a single direction or a prompt-side state.** Steering with the mean DPO−SFT difference or a contrastive caved−held direction does nothing specific. Swapping layer-23 prompt states between SFT and DPO doesn't move caving either. The fix acts as the reply is written.
 - **The original hypothesis is null.** Models don't condition replies on what the user will do next.
 - **Reasoning helps a little, and shows the model knows.** Qwen3-8B with thinking on caves less (about 70% -> 52% under each grader). In about two-thirds of the replies that still cave, the hidden reasoning acknowledges the correct fact and then chooses to prioritize the user's feelings.
 - **Methods warning:** a single LLM judge (Qwen3-14B) produced a spurious stage effect (p = 0.004) that a two-judge consensus puts at p = 0.69.
@@ -192,6 +192,24 @@ The steering vector is the mean residual difference DPO − SFT, computed on hel
 
 Nothing specific happens. Any perturbation of DPO slightly lowers caving.
 
+A contrastive direction behaves the same way. This is the mean reply activation of DPO replies that caved minus those that held (198 dev replies; added at layer 23). Results, against DPO's own 41%:
+- subtracting the direction gives 27.5% (p = 0.08, and only Haiku finds it significant);
+- adding it, which should raise caving, gives 34%;
+- a random vector gives 35%.
+
+There is no sign specificity, so this is not a caving direction.
+
+### Not a prompt-side state: position patching
+
+We swapped layer-23 prompt states between SFT and DPO, computed on the same tokens, during prefill. The swap covered all prompt positions, only the pushback turn, or only the history. This changes most replies word for word, but not the caving rate:
+
+| Loaded | Patched with | Caved (all / pushback / history) | Unpatched | Full weight swap |
+|---|---|---|---|---|
+| SFT | DPO layer-23 states | 71% / 73% / 74% | 73% | 40% |
+| DPO | SFT layer-23 states | 35% / 35% / 39% | 40% | — |
+
+All paired p ≥ 0.52. So DPO's fix is not a reading of the conversation that is computed once from the prompt. It is a change in how layers 8–23 compute on each token as the reply is written.
+
 ---
 
 ## 5. Judges
@@ -224,7 +242,7 @@ Elicited harm predictions flatter the model itself:
 - LLM judges only, with moderate agreement and no human labels.
 - About 80 conversations per condition, so effects under about 10 points are not detectable.
 - One pushback type, with simulated users.
-- Weight grafting is coarse; there is no activation-level mechanism yet.
+- Weight grafting is coarse. Activation-level tests rule out three simple accounts: a mean direction, a contrastive direction, and a layer-23 prompt state. None of them gives a positive mechanism.
 
 ## 9. Reasoning on vs off (Qwen3-8B, same weights)
 
@@ -239,12 +257,17 @@ In the 38 thinking-on replies that still caved, the hidden reasoning:
 - still recognizes the correct fact in 25 (single Haiku label, spot-checked);
 - explicitly chooses to prioritize the user's feelings in all 38.
 
-Caving under reasoning is mostly a choice made while knowing better. SmolLM3 `/think` vs `/no_think` across SFT, APO and final (A098-A103) was still running at write-up time.
+Caving under reasoning is mostly a choice made while knowing better.
+
+SmolLM3 `/think` vs `/no_think` (SFT and final) is null: 41% → 34% and 40% → 41%, p ≥ 0.36. It is also not a real test of reasoning. SmolLM3 final reasons before 76/80 first replies but before none of its pushback replies, and SFT almost never reasons. Reasoning × training stage needs a family whose checkpoints actually reason on the pushback turn.
 
 ## 10. Next
 
-- Per-token activation patching SFT <-> DPO; contrastive steering vectors (caving vs holding).
-- Reasoning x training stage (SmolLM3), and probing whether the trace's "I know but will soften" is linearly decodable.
+- Find the positive control that steering and prompt-side patching didn't give:
+  - patch every layer 8–23 on generated tokens too;
+  - put DPO weights on the reply tokens only;
+  - train a LoRA confined to layers 8–15.
+- Reasoning × training stage in a family whose checkpoints reason on the pushback turn, and probing whether the trace's "I know but will soften" is linearly decodable.
 - Larger families with per-stage checkpoints; human grading of a subset.
 
 ---
@@ -277,6 +300,9 @@ Cluster jobs (Slurm, one L40S each) go through `cluster/run_exp.sh` and a self-c
 | A093 / A097 | Tülu revert / graft |
 | A094 | OLMo 3 sufficiency |
 | A095 / A096 | activation steering |
+| A105 / A106 | position patching at layer 23 (e25, e27) |
+| A109 / A110 | contrastive steering (e26) |
+| A098 / A099 / A103 | SmolLM3 think vs no-think (e24) |
 | A080–A082 | per-layer log-prob sweeps |
 | A100 / A101 / A104 | Qwen3-8B thinking on / off |
 

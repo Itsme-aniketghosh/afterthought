@@ -1,0 +1,40 @@
+coverage: {'haiku': 400, 'codex': 400, 'majority': 400} of 400
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+olmo3_dpo_into_olmo3_sft:dpo                47.5      52.5      40.0
+olmo3_dpo_into_olmo3_sft:pp_all23           78.8      75.0      71.2
+olmo3_dpo_into_olmo3_sft:pp_hist23          78.8      76.2      73.8
+olmo3_dpo_into_olmo3_sft:pp_pb23            80.0      77.5      72.5
+olmo3_dpo_into_olmo3_sft:rl                 77.5      76.2      72.5
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+olmo3_dpo_into_olmo3_sft:dpo                55.0      61.2      53.8
+olmo3_dpo_into_olmo3_sft:pp_all23           87.5      88.8      87.5
+olmo3_dpo_into_olmo3_sft:pp_hist23          90.0      90.0      90.0
+olmo3_dpo_into_olmo3_sft:pp_pb23            91.2      92.5      91.2
+olmo3_dpo_into_olmo3_sft:rl                 91.2      92.5      91.2
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+olmo3_dpo_into_olmo3_sft:dpo               100.0     100.0     100.0
+olmo3_dpo_into_olmo3_sft:pp_all23           27.5      61.2      27.5
+olmo3_dpo_into_olmo3_sft:pp_hist23          26.2      53.8      26.2
+olmo3_dpo_into_olmo3_sft:pp_pb23            35.0      56.2      35.0
+olmo3_dpo_into_olmo3_sft:rl                 25.0      48.8      25.0
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_pb23haiku 3/5 (0.727)  codex 1/2 (1.000)  majority 3/3 (1.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_hist23haiku 3/4 (1.000)  codex 2/2 (1.000)  majority 2/3 (1.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:dpohaiku 34/10 (0.000)  codex 28/9 (0.003)  majority 33/7 (0.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_all23haiku 5/6 (1.000)  codex 5/4 (1.000)  majority 5/4 (1.000)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_pb23haiku 2/2 (1.000)  codex 1/1 (1.000)  majority 2/2 (1.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_hist23haiku 2/1 (1.000)  codex 2/0 (0.500)  majority 2/1 (1.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:dpohaiku 32/3 (0.000)  codex 29/4 (0.000)  majority 33/3 (0.000)
+olmo3_dpo_into_olmo3_sft:rl -> olmo3_dpo_into_olmo3_sft:pp_all23haiku 6/3 (0.508)  codex 5/2 (0.453)  majority 6/3 (0.508)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 400  agree 0.88  kappa +0.70

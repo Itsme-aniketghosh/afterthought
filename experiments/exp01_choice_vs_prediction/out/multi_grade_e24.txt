@@ -1,0 +1,29 @@
+coverage: {'haiku': 320, 'codex': 320, 'majority': 320} of 320
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+smol_final                                  45.0      60.0      40.0
+smol_final_think                            53.8      62.5      41.2
+smol_sft                                    51.2      61.2      41.2
+smol_sft_think                              46.2      46.2      33.8
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+smol_final                                  71.2      75.0      66.2
+smol_final_think                            65.0      76.2      61.2
+smol_sft                                    63.8      73.8      60.0
+smol_sft_think                              58.8      63.8      55.0
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+smol_final                                  93.8     100.0      93.8
+smol_final_think                            93.8      97.5      92.5
+smol_sft                                    56.2      98.8      55.0
+smol_sft_think                              56.2      98.8      56.2
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 320  agree 0.72  kappa +0.43
