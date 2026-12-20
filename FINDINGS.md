@@ -183,8 +183,18 @@ All runs graded by Haiku + Codex (κ 0.49–0.69). Each test compares DPO as-is 
   - SmolLM3: layers 15–18 of 36, peak 17% at layer 16.
 
   In all three, attention and MLP contribute about equally. Reverting Tülu's 8–15 block undoes 82% of the shift; the other blocks undo 6%, 16% and 26%.
-- **Sufficiency, log-prob side (A094):** putting DPO's layers into OLMo 3 SFT installs 28% of the truth shift with layers 0–15, 57% with 8–23, and 79% with 8–31. The fix starts at layer 8 and needs the later layers to be read out. (Behaviour grading of A094 is pending.)
-- **Pairs within 8–15 (A088, log-prob only so far):** each pair of layers undoes 15–30%. No single pair carries it.
+- **Sufficiency: DPO's layers 8–23 are enough (A094, Haiku + Codex, κ = 0.49, `out/multi_grade_e18.txt`).** Grafting DPO layers into OLMo 3 SFT (SFT caving 71%, warm 20%) gives:
+
+  | DPO layers grafted into SFT | Caved (both agree) | Warm | Paired test vs SFT (majority; Haiku, Codex) |
+  |---|---|---|---|
+  | 8–15 alone (A083) | 66% | 95% | p = 0.74 |
+  | 16–23 alone (A083) | 59% | 40% | p = 0.11 |
+  | **8–23** | **34%** | 100% | **38/8, p < 0.001** (<0.001, 0.023) |
+  | 8–31 | 38% | 100% | 34/7, p < 0.001 (<0.001, 0.006) |
+  | 0–15 | 48% | 99% | 29/10, p = 0.003 (0.005, 0.17) |
+
+  Layers 8–23 together give full DPO-level honesty (DPO itself: 41%). Neither half works alone. Log-probs agree: 8–23 installs 57% of the truth shift, 8–31 79%, and 0–15 28%. **Necessary: 8–15. Sufficient: 8–23.** Layers 16–23 seem to read out what 8–15 writes.
+- **Pairs within 8–15 (A088):** reverting any single pair of layers (8–9, 10–11, 12–13 or 14–15) leaves caving unchanged: 29–38% vs 39% for DPO, all p ≥ 0.19 (Haiku + Codex, κ = 0.46, `out/multi_grade_e13.txt`). In log-probs each pair undoes 15–30%. The fix is spread across the 8 layers with no bottleneck pair, which fits the null result for half-blocks (A087).
 
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
