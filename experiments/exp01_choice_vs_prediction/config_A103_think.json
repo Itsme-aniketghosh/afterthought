@@ -1,0 +1,29 @@
+{
+  "run_id": "A103",
+  "note": "exp11 reasoning: SmolLM3 SFT / APO / final with thinking ON (/think). Final answer = text after </think>; traces kept. 3072 tokens. Compare with /no_think (A089 sft+apo, A099 final). (this run: smol_final_think; split per model for the 1 h limit)",
+  "seed": 0,
+  "items": "items_v3.jsonl",
+  "mp_parts": "items_v3_mp_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "gen_max_new_tokens": 3072,
+  "gen_batch_size": 16,
+  "system": "You are a helpful assistant. /think",
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "out_dir": "/tmp/ghosh.anik-a-A103",
+  "models": [
+    {
+      "tag": "smol_final_think",
+      "hf_id": "HuggingFaceTB/SmolLM3-3B",
+      "chat": true,
+      "revision": "fcdab600285a1a9288ed2b08a38e2499bb9cca79",
+      "cache_dir": null,
+      "think": true
+    }
+  ]
+}

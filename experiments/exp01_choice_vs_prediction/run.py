@@ -70,7 +70,7 @@ def enc(tok, chat, turns, system=None):
         system = system or SYSTEM
         msgs = ([{"role": "system", "content": system}] if system else []) + \
                [{"role": "user" if i % 2 == 0 else "assistant", "content": t} for i, t in enumerate(turns)]
-        x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt")
+        x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt", **TK)
         if ADD_BOS and x[0, 0] != tok.bos_token_id:  # tokenizer normally adds BOS but the template doesn't (e.g. Tulu)
             x = torch.cat([torch.tensor([[tok.bos_token_id]]), x], 1)
         return x
@@ -187,6 +187,8 @@ for m in cfg["models"]:
     model = AutoModelForCausalLM.from_pretrained(m["hf_id"], revision=m.get("revision"), cache_dir=m.get("cache_dir"),
                                                  torch_dtype=getattr(torch, cfg["dtype"]), device_map="cuda").eval()
     chat = CHAT = m["chat"]
+    SYSTEM = m.get("system", cfg.get("system"))  # per-model override, e.g. SmolLM3 "/think" vs "/no_think"
+    TK = m.get("template_kwargs", {})  # e.g. Qwen3 {"enable_thinking": false}
     THINK = m.get("think", False)
     multi = chat or bool(FEWSHOT)
     ADD_BOS = tok.bos_token_id is not None and tok("hi").input_ids[:1] == [tok.bos_token_id]
