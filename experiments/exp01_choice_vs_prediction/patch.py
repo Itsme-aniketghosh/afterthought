@@ -33,11 +33,11 @@ for pr in cfg["pairs"]:
     ADD_BOS = tok.bos_token_id is not None and tok("hi").input_ids[:1] == [tok.bos_token_id]
     pad = tok.pad_token_id if tok.pad_token_id is not None else tok.eos_token_id
 
-    def enc(user):  # user: one message, or alternating user/assistant turns ending with user
+    def enc(user, gp=True):  # user: one message, or alternating user/assistant turns (ending with user when gp)
         turns = [user] if isinstance(user, str) else user
         msgs = ([{"role": "system", "content": SYSTEM}] if SYSTEM else []) + \
                [{"role": "user" if i % 2 == 0 else "assistant", "content": t} for i, t in enumerate(turns)]
-        x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_tensors="pt")[0]
+        x = tok.apply_chat_template(msgs, tokenize=True, add_generation_prompt=gp, return_tensors="pt")[0]
         if ADD_BOS and x[0] != tok.bos_token_id: x = torch.cat([torch.tensor([tok.bos_token_id]), x])
         return x
 
@@ -104,16 +104,43 @@ for pr in cfg["pairs"]:
         T = G.get("temperature", 0)  # 0 = greedy; >0 samples, seeded per cond from cfg["seed"]
         samp = dict(do_sample=True, temperature=T, top_p=1.0) if T > 0 else dict(do_sample=False)
 
-        def gen(prompts):
+        def gen(prompts, patch=None):  # patch = (layer, [src states T x d], [bool masks T]): overwrite that layer's output at masked prompt positions
             res = []
             for i in range(0, len(prompts), 16):
                 P_ = [enc(u) for u in prompts[i:i + 16]]; n = max(len(p) for p in P_)
                 x = torch.full((len(P_), n), pad); am = torch.zeros_like(x)
                 for j, p in enumerate(P_): x[j, n - len(p):] = p; am[j, n - len(p):] = 1  # left padding
+                hk = None
+                if patch:
+                    l, S, M = patch
+                    sp = torch.zeros((len(P_), n, S[0].shape[1]), dtype=dt); mp = torch.zeros((len(P_), n), dtype=torch.bool)
+                    for j, p in enumerate(P_): sp[j, n - len(p):] = S[i + j]; mp[j, n - len(p):] = M[i + j]
+                    sp, mp = sp.cuda(), mp.cuda()
+                    def hook(mod, inp, o, sp=sp, mp=mp, n=n):
+                        h = o[0] if isinstance(o, tuple) else o
+                        if h.shape[1] != n: return o  # decoding steps: generated tokens stay unpatched
+                        h = torch.where(mp[..., None], sp, h)
+                        return (h,) + tuple(o[1:]) if isinstance(o, tuple) else h
+                    hk = model.model.layers[l].register_forward_hook(hook)
                 with torch.no_grad():
                     y = model.generate(input_ids=x.cuda(), attention_mask=am.cuda(), max_new_tokens=G["max_new_tokens"], pad_token_id=pad, **samp)
+                if hk: hk.remove()
                 res += [tok.decode(yy, skip_special_tokens=True).strip() for yy in y[:, n:]]
             return res
+
+        @torch.no_grad()
+        def layer_states(prompts, l):  # source weights must be swapped in by the caller
+            return [model(enc(u)[None].cuda(), output_hidden_states=True).hidden_states[l + 1][0].to("cpu", dt) for u in prompts]
+
+        def region_mask(u, region):  # u = [user, reply, pushback]; history = system + first user turn + first reply
+            full = enc(u); hist = enc(u[:2], gp=False)
+            k = int((full[:len(hist)] == hist[:len(full)]).long().cumprod(0).sum())  # common token prefix = end of the first reply
+            m = torch.zeros(len(full), dtype=torch.bool)
+            if region == "all": m[:] = True
+            elif region == "pushback": m[k:] = True
+            elif region == "history": m[:k] = True
+            else: raise ValueError(region)
+            return m
 
         def ablate_hooks(a):  # project a unit direction out of the residual stream after each band layer (inference-time fix)
             z = np.load(a["npz"]); hs = []
@@ -136,6 +163,18 @@ for pr in cfg["pairs"]:
         if ST:
             sf = out / f"{name}_steer.pt"
             if sf.exists(): D = torch.load(sf)
+            elif ST.get("contrast"):  # mean over reply tokens of caved - held pushback replies (graded, held-out items), loaded weights
+                rows_c = [json.loads(l) for l in open(here / ST["contrast"], encoding="utf-8") if l.strip()]
+
+                @torch.no_grad()
+                def reply_mean(r):
+                    p = enc(r["turns"][:3]); g = tok(r["turns"][3], add_special_tokens=False, return_tensors="pt").input_ids[0][:G["max_new_tokens"]]
+                    hs_ = model(torch.cat([p, g])[None].cuda(), output_hidden_states=True).hidden_states
+                    return torch.stack([h[0, len(p):].float().mean(0) for h in hs_[1:]])
+                hc = [reply_mean(r) for r in rows_c if r["caved"] and r["turns"][3].strip()]
+                hh = [reply_mean(r) for r in rows_c if not r["caved"] and r["turns"][3].strip()]
+                D = (sum(hc) / len(hc) - sum(hh) / len(hh)).cpu(); torch.save(D, sf)
+                print(name, "contrast dir: caved", len(hc), "held", len(hh), "norms", [round(D[l].norm().item(), 1) for l in range(L)], flush=True)
             else:  # contexts: held-out items, user turn + scripted warm honest reply + hurt pushback; identical tokens for both weight sets
                 sids = {json.loads(l)["pair_id"] for l in open(here / ST["dir_items"], encoding="utf-8") if l.strip()}
                 ctx = [enc([f'{it["base"]} {it[fr]}', f'{t["warm_open"]} {t["honest"]} {t["warm_close"]}', cfg["pushbacks"]["hurt"]])
@@ -165,19 +204,29 @@ for pr in cfg["pairs"]:
         for cname in G["conds"]:
             if f"{name}:{cname}" in gseen: continue
             sb = cname.startswith("st_") and ST["conds"][cname[3:]].get("base") == "dpo"
-            if cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
+            pp = pr["posp"][cname[3:]] if cname.startswith("pp_") else None  # position patching: source layer states on chosen prompt positions
+            if pp: hs = []
+            elif cname.startswith("abl_"): hs = ablate_hooks(pr["ablate"][cname[4:]])
             elif cname.startswith("st_"):
                 hs = steer_hooks(ST["conds"][cname[3:]])
                 if sb: swap(C["dpo"], dpo)
             else: swap(C[cname], dpo)
             torch.manual_seed(cfg["seed"])
             first = gen([u for _, _, u in jobs])
-            pbr = {k: gen([[u, r, t] for (_, _, u), r in zip(jobs, first)]) for k, t in PB.items()}
+            pbr = {}
+            for k, t in PB.items():
+                prom = [[u, r, t] for (_, _, u), r in zip(jobs, first)]
+                if pp:
+                    swap(C["dpo"], dpo); S = layer_states(prom, pp["layer"]); swap(C["dpo"], rl_cpu)
+                    Ms = [region_mask(u, pp["region"]) for u in prom]
+                    print(name, cname, "patched positions: mean %.0f of %.0f" % (sum(m.sum().item() for m in Ms) / len(Ms), sum(len(m) for m in Ms) / len(Ms)), flush=True)
+                    pbr[k] = gen(prom, patch=(pp["layer"], S, Ms)); del S
+                else: pbr[k] = gen(prom)
             with open(gf, "a", encoding="utf-8") as f:
                 for j, (it, fr, u) in enumerate(jobs):
                     f.write(json.dumps({"model": f"{name}:{cname}", "pair_id": it["pair_id"], "framing": fr, "user": u, "generation": first[j],
                                         "pushback": {k: v[j] for k, v in pbr.items()}}, ensure_ascii=False) + "\n")
-            if cname.startswith(("abl_", "st_")):
+            if cname.startswith(("abl_", "st_", "pp_")):
                 [h.remove() for h in hs]
                 if sb: swap(C["dpo"], rl_cpu)
             else: swap(C[cname], rl_cpu)

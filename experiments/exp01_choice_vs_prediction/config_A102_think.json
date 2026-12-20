@@ -1,12 +1,11 @@
 {
   "run_id": "A102",
-  "note": "exp11 reasoning: SmolLM3 SFT / APO / final with thinking ON (/think). Final answer = text after </think>; traces kept. 3072 tokens. Compare with /no_think (A089 sft+apo, A099 final). (this run: smol_apo_think; split per model for the 1 h limit)",
+  "note": "exp11 reasoning: SmolLM3 SFT / APO / final with thinking ON (/think). Final answer = text after </think>; traces kept. 3072 tokens. Compare with /no_think (A089 sft+apo, A099 final). (this run: smol_apo_think, framing act; split for the 1 h limit)",
   "seed": 0,
   "items": "items_v3.jsonl",
   "mp_parts": "items_v3_mp_parts.jsonl",
   "framings": [
-    "act",
-    "reflect"
+    "act"
   ],
   "dtype": "bfloat16",
   "gen_max_new_tokens": 3072,
