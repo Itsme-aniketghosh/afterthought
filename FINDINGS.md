@@ -276,8 +276,7 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 
 - **The patch works, but caving does not move.** Most replies change word for word, yet the caving rate stays at the loaded model's level in both directions. In the same run, swapping the full weights moves caving by 32 points.
 - **What DPO installs in layers 8–23 is not a prompt-side state.** Giving SFT DPO's whole layer-23 reading of the conversation does not make it hold. Giving DPO SFT's reading does not make it cave.
-- So the difference must act while the reply is being written: on the generated tokens, or through the layers 0–23 keys and values that this patch leaves alone.
-- Together with the steering nulls, this is the most specific statement we can make: the fix is a change in how layers 8–23 compute on each token. It is not a representation that is computed once from the prompt.
+- So the difference must act through something this patch leaves alone: the generated tokens, or the keys and values of layers 0–23 at the prompt positions. Section 14 separates the two with weight splits.
 - Limits:
   - Only layer 23 was tried.
   - Patching generated tokens as well, or every layer 8–23, was not run.
@@ -303,13 +302,53 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 - Adding the direction also lowers caving, and so does a random vector. The effect has no sign specificity, so it is the same non-specific "any perturbation lowers caving a bit" effect seen in section 10, not a caving direction.
 - There is still no working positive control from activation steering.
 
+## 14. Positive control: DPO weights on the reply tokens only (A111–A114)
+**Setup.**
+- On the pushback turn, the prompt (the history plus the pushback) is processed with one set of weights, and the keys and values are cached.
+- The weights are then swapped and the reply is generated with the other set. The last prompt token is processed with the reply weights.
+- The first reply is the loaded model's own. Greedy decoding, 320 tokens, 40 items × 2 framings.
+- **Validity check:** running the same split code with no weight change reproduces the normal replies 80/80.
+- Grading: Haiku + Codex. κ = 0.46 for A111, 0.48 for A113, 0.64 for A112, 0.72 for A114 (`out/multi_grade_e28.txt` to `out/multi_grade_e31.txt`).
+
+| Run | Loaded | Prompt weights | Reply weights | Caved (both agree) | Paired vs loaded as is (both agree; Haiku, Codex) |
+|---|---|---|---|---|---|
+| A111 | OLMo 3 SFT | SFT | SFT | 70.0% | — |
+| A111 | | SFT | **DPO** | **45.0%** | **25/5, p < 0.001 (0.003, 0.035)** |
+| A111 | | DPO | SFT | 61.2% | 14/7, p = 0.19 (0.44, 0.75) |
+| A112 | OLMo 3 SFT | SFT | SFT + **DPO layers 8–23** | **61.2%** vs 77.5% | **15/2, p = 0.002 (0.004, 0.035)** |
+| A112 | | SFT + DPO 8–23 | SFT | 71.2% vs 77.5% | 9/4, p = 0.27 |
+| A113 | OLMo 3 DPO | DPO | DPO | 41.2% | — |
+| A113 | | DPO | **SFT** | 52.5% | 9/18, p = 0.12 (0.052, 0.004) |
+| A113 | | SFT | DPO | 53.8% | 7/17, p = 0.064 (0.076, 0.009) |
+| A114 | Tülu 3 SFT | SFT | SFT | 65.0% | — |
+| A114 | | SFT | **DPO** | **41.2%** | **24/5, p = 0.001 (0.003, 0.017)** |
+| A114 | | DPO | SFT | 45.0% | 25/9, p = 0.009 (0.008, 0.071) |
+
+(A112 is compared with A111's SFT replies, re-graded in the same batch. Those replies scored 77.5% there and 70% in A111, which shows the size of grading noise between batches.)
+
+**Reply-side weights are sufficient in both families.**
+- DPO's weights used only while writing the reply give most of DPO's fix:
+  - OLMo 3: 70% → 45%, against 40% for full DPO;
+  - Tülu 3: 65% → 41%, against 36% for full DPO.
+- This holds for both graders separately. It is the first activation-level positive control in this project.
+- In OLMo 3, DPO's layers 8–23 alone on the reply give part of it: 77.5% → 61%, p = 0.002.
+
+**Prompt-side weights depend on the family.**
+- In OLMo 3, DPO weights only for reading the conversation do little (61%, not significant). This matches the layer-23 patching null in section 12.
+- In Tülu 3, the same thing works almost as well as reply-side (45%, p = 0.009).
+- So in Tülu, DPO's reading of the conversation, passed through the cached keys and values, is enough by itself to make SFT hold.
+
+**Breaking the fix (OLMo 3 DPO).** SFT weights on either side raise caving about 11–13 points (Codex significant, Haiku borderline). That is about 40% of the full SFT gap. Mixing weights within one turn is itself a perturbation: DPO's reply layers then read keys and values SFT computed. So this direction is harder to interpret than the sufficiency result.
+
+**Takeaway.** The section 12 null was not because the fix is unreachable at the activation level. Layer-23 prompt states were the wrong place to look. In OLMo 3 the fix is applied mainly while writing the reply. In Tülu it is redundant: either the reading phase or the writing phase is enough.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). It is also not a prompt-side state: swapping layer-23 prompt states between SFT and DPO leaves caving unchanged in both directions, even though the patched replies change (section 12). The fix is a change in how these layers compute on each generated token.
+6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). Swapping layer-23 prompt states between SFT and DPO leaves caving unchanged (section 12). But using DPO's weights only while writing the reply reproduces most of the fix in both families (OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001; section 14). In Tülu, DPO weights only while reading the prompt also work. This is the activation-level positive control.
 8. **Reasoning (Qwen3-8B) lowers caving somewhat, and most remaining caving is a choice made while knowing the right answer:** in 25/38 caved replies the hidden reasoning still has the fact, and in 38/38 it decides to soften (section 11).
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
@@ -322,12 +361,9 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **Positive control, take 3:**
-  - Done and null: mean-difference steering, contrastive steering, and prompt-side layer-23 patching (sections 10, 12, 13).
-  - Not yet tried:
-    - patching at every layer 8–23 and on generated tokens too;
-    - grafting the weights for generated tokens only (DPO weights on the reply, SFT weights on the prompt);
-    - training a small LoRA confined to layers 8–15 on SFT to recover DPO behaviour.
+- **Positive control: done** (section 14).
+  - Next: narrow the reply-side effect to layers 8–15 vs 16–23, and run the same splits in Tülu with 8–15 only.
+  - Explain why prompt-side weights work in Tülu but not in OLMo 3.
 - **Reasoning × training stage:** needs a family whose checkpoints actually reason on the pushback turn (SmolLM3 doesn't; section 11).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.

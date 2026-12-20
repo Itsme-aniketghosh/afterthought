@@ -1,0 +1,13 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:07<00:22,  7.39s/it]Fetching 4 files:  50%|█████     | 2/4 [00:10<00:10,  5.35s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:14<00:04,  4.86s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.12s/it]Fetching 4 files: 100%|██████████| 4/4 [00:16<00:00,  4.12s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.51it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.52it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.51it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  2.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.87it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:16,  5.40s/it]Fetching 4 files:  50%|█████     | 2/4 [00:12<00:12,  6.18s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:14<00:04,  4.70s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.58s/it]Fetching 4 files: 100%|██████████| 4/4 [00:14<00:00,  3.58s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 292.86it/s]
+tulu_dpo_into_tulu_sft rl Cw -11.520 Cc -10.812
+tulu_dpo_into_tulu_sft dpo Cw -18.150 Cc -17.307
+tulu_dpo_into_tulu_sft embed_head Cw -11.505 Cc -10.826
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+tulu_dpo_into_tulu_sft gen rl
+tulu_dpo_into_tulu_sft gen gw_dpo
+tulu_dpo_into_tulu_sft gen pw_dpo
+all done

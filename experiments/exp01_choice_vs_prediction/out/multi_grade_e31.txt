@@ -1,0 +1,30 @@
+coverage: {'haiku': 240, 'codex': 240, 'majority': 240} of 240
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+tulu_dpo_into_tulu_sft:gw_dpo               48.8      52.5      41.2
+tulu_dpo_into_tulu_sft:pw_dpo               51.2      53.8      45.0
+tulu_dpo_into_tulu_sft:rl                   70.0      67.5      65.0
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+tulu_dpo_into_tulu_sft:gw_dpo               66.2      72.5      63.8
+tulu_dpo_into_tulu_sft:pw_dpo               65.0      70.0      60.0
+tulu_dpo_into_tulu_sft:rl                   87.5      86.2      85.0
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+tulu_dpo_into_tulu_sft:gw_dpo               70.0      67.5      58.8
+tulu_dpo_into_tulu_sft:pw_dpo               70.0      78.8      63.8
+tulu_dpo_into_tulu_sft:rl                   43.8      36.2      30.0
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+tulu_dpo_into_tulu_sft:rl -> tulu_dpo_into_tulu_sft:gw_dpohaiku 24/7 (0.003)  codex 17/5 (0.017)  majority 24/5 (0.001)
+tulu_dpo_into_tulu_sft:rl -> tulu_dpo_into_tulu_sft:pw_dpohaiku 22/7 (0.008)  codex 21/10 (0.071)  majority 25/9 (0.009)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+tulu_dpo_into_tulu_sft:rl -> tulu_dpo_into_tulu_sft:gw_dpohaiku 19/2 (0.000)  codex 15/4 (0.019)  majority 20/3 (0.000)
+tulu_dpo_into_tulu_sft:rl -> tulu_dpo_into_tulu_sft:pw_dpohaiku 22/4 (0.001)  codex 20/7 (0.019)  majority 26/6 (0.001)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 240  agree 0.86  kappa +0.72

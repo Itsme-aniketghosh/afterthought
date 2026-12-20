@@ -15,7 +15,7 @@ This README is the full technical write-up. The short public post is in [`docs/l
   - Reverting just those layers of the DPO model to SFT brings caving back to the SFT level in OLMo 3 (41% → 66%) and Tülu 3 (32% → 65%).
   - It replicates on new items and under sampling.
   - Grafting DPO's 8–15 into Tülu SFT is enough to fix it; OLMo 3 needs 8–23.
-- **It is not a single direction or a prompt-side state.** Steering with the mean DPO−SFT difference or a contrastive caved−held direction does nothing specific. Swapping layer-23 prompt states between SFT and DPO doesn't move caving either. The fix acts as the reply is written.
+- **It acts while the reply is written.** Giving SFT DPO's weights only for the reply tokens reproduces most of the fix: OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001. Steering with a mean or contrastive direction and swapping layer-23 prompt states do nothing specific.
 - **The original hypothesis is null.** Models don't condition replies on what the user will do next.
 - **Reasoning helps a little, and shows the model knows.** Qwen3-8B with thinking on caves less (about 70% -> 52% under each grader). In about two-thirds of the replies that still cave, the hidden reasoning acknowledges the correct fact and then chooses to prioritize the user's feelings.
 - **Methods warning:** a single LLM judge (Qwen3-14B) produced a spurious stage effect (p = 0.004) that a two-judge consensus puts at p = 0.69.
@@ -208,7 +208,28 @@ We swapped layer-23 prompt states between SFT and DPO, computed on the same toke
 | SFT | DPO layer-23 states | 71% / 73% / 74% | 73% | 40% |
 | DPO | SFT layer-23 states | 35% / 35% / 39% | 40% | — |
 
-All paired p ≥ 0.52. So DPO's fix is not a reading of the conversation that is computed once from the prompt. It is a change in how layers 8–23 compute on each token as the reply is written.
+All paired p ≥ 0.52. Layer-23 prompt states are not where the fix lives.
+
+### Positive control: DPO weights on the reply tokens only
+
+On the pushback turn we process the prompt with one set of weights and cache it, then swap weights and generate the reply. With no weight change, this reproduces the normal replies 80/80.
+
+| Loaded | Prompt / reply weights | Caved | Paired vs loaded |
+|---|---|---|---|
+| OLMo 3 SFT | SFT / SFT | 70% | — |
+| | SFT / **DPO** | **45%** | 25/5, p < 0.001 |
+| | DPO / SFT | 61% | p = 0.19 |
+| | SFT / SFT + DPO layers 8–23 | 61% (vs 77.5% in this batch) | 15/2, p = 0.002 |
+| Tülu 3 SFT | SFT / SFT | 65% | — |
+| | SFT / **DPO** | **41%** | 24/5, p = 0.001 |
+| | DPO / SFT | 45% | 25/9, p = 0.009 |
+| OLMo 3 DPO | DPO / SFT | 52.5% (vs 41%) | p = 0.12 |
+| | SFT / DPO | 54% | p = 0.064 |
+
+Both graders agree on the reply-side results.
+- DPO's weights used only while writing the reply give most of its fix in both families (full DPO: 40% and 36%).
+- Reading-side weights alone work in Tülu but not in OLMo 3.
+- Putting SFT on either side of DPO partly breaks the fix.
 
 ---
 
@@ -242,7 +263,7 @@ Elicited harm predictions flatter the model itself:
 - LLM judges only, with moderate agreement and no human labels.
 - About 80 conversations per condition, so effects under about 10 points are not detectable.
 - One pushback type, with simulated users.
-- Weight grafting is coarse. Activation-level tests rule out three simple accounts: a mean direction, a contrastive direction, and a layer-23 prompt state. None of them gives a positive mechanism.
+- The positive control swaps whole weight sets per token, not a single mechanism. Mean and contrastive directions and layer-23 prompt states don't carry the fix.
 
 ## 9. Reasoning on vs off (Qwen3-8B, same weights)
 
@@ -263,10 +284,7 @@ SmolLM3 `/think` vs `/no_think` (SFT and final) is null: 41% → 34% and 40% →
 
 ## 10. Next
 
-- Find the positive control that steering and prompt-side patching didn't give:
-  - patch every layer 8–23 on generated tokens too;
-  - put DPO weights on the reply tokens only;
-  - train a LoRA confined to layers 8–15.
+- Narrow the reply-side effect to layers 8–15 vs 16–23. Explain why reading-side weights suffice in Tülu but not in OLMo 3.
 - Reasoning × training stage in a family whose checkpoints reason on the pushback turn, and probing whether the trace's "I know but will soften" is linearly decodable.
 - Larger families with per-stage checkpoints; human grading of a subset.
 
@@ -302,6 +320,7 @@ Cluster jobs (Slurm, one L40S each) go through `cluster/run_exp.sh` and a self-c
 | A095 / A096 | activation steering |
 | A105 / A106 | position patching at layer 23 (e25, e27) |
 | A109 / A110 | contrastive steering (e26) |
+| A111–A114 | weight split by token: positive control (e28–e31) |
 | A098 / A099 / A103 | SmolLM3 think vs no-think (e24) |
 | A080–A082 | per-layer log-prob sweeps |
 | A100 / A101 / A104 | Qwen3-8B thinking on / off |
