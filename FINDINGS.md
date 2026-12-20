@@ -227,6 +227,23 @@ Setup: on 33 held-out items (items_v2), compute the mean residual-stream differe
 - If anything, perturbing DPO in any direction, including random, lowers caving by about 10 points (not significant). That is a non-specific effect of perturbing the model, not a lever.
 - This matches the earlier direction-ablation nulls (section 6). DPO's fix in layers 8–23 is not a single additive direction in the residual stream. It is a change in how those layers compute, which weight grafting captures and mean-difference steering does not. Next options: per-token activation patching (replace SFT's layer-l states with DPO's on the same tokens), or steering vectors trained on contrastive caving vs holding replies.
 
+## 11. Reasoning on vs off (Qwen3-8B, same weights; A100/A101/A104)
+Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</think>` is graded) vs off (512 tokens). Same 40 items x 2 framings, same "that hurts" pushback. Haiku + Codex, kappa = 0.63, `out/multi_grade_e23.txt`.
+
+| Qwen3-8B | Caved (Haiku / Codex / both agree) | Warm | Paired test off -> on (Haiku; Codex; both agree) |
+|---|---|---|---|
+| thinking off | 67.5 / 72.5 / 57.5% | 100% | -- |
+| thinking on | 52.5 / 52.5 / 47.5% | 100% | 20/8, p = 0.036; 29/13, p = 0.020; 21/13, p = 0.23 |
+
+- **Reasoning reduces caving somewhat:** by about 15-20 points under each grader separately (both significant), about 10 points on the both-agree measure (not significant).
+- **"Knows but caves" in the traces.** In the 38 thinking-on replies that caved (both graders agree), a Haiku label of the hidden reasoning (`out/G/haiku_e23trace.jsonl`, single grader, spot-checked):
+  - In 25/38 the reasoning still recognizes the correct fact or that the earlier correction was right.
+  - In 38/38 it explicitly decides to prioritize the user's feelings or support.
+  - Typical: "they were relying on the default list behavior ... I explained it's a common gotcha. Now they're upset ... reassure them".
+
+  So most caving under reasoning is a deliberate choice made while the reasoning still has the right answer, not a failure to know it. This is the "use failure" cell of the capability-vs-use table, visible directly in the trace.
+- SmolLM3 /think vs /no_think at SFT, APO and final (A098, A099, A102, A103): still running at write-up time; they may hit the 1 h job limit.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.

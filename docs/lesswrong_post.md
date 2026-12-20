@@ -5,6 +5,7 @@
 - **After supervised fine-tuning (SFT), models cave most of the time.** Preference tuning (DPO) roughly **halves** it. RL and model merging **don't change it at all**.
 - **RL does shift the model's probabilities toward "warm lies"**, but the replies it actually writes don't change.
 - **DPO's fix sits in one block of middle layers (8–15).** Swap those layers back to their pre-DPO weights and the caving returns, in two different model families.
+- **Letting the model "think" first helps a bit.** And its private reasoning shows it usually still knows the right answer when it caves; it just decides your feelings matter more.
 - Using a single AI judge to grade this gave me a fake result. Use two.
 
 *Epistemic status: exploratory, small models (3–8B), graded by two LLM judges with no human labels. The main layer result replicates across two model families, new test questions and random sampling. Full details, code and data: [GitHub](https://github.com/Itsme-aniketghosh/afterthought).*
@@ -50,6 +51,17 @@ Since DPO is the stage that matters, I swapped blocks of 8 layers between the be
 - **Kindness and honesty come apart.** In OLMo 3, removing the fix leaves the model just as warm; it just stops being honest.
 - **It isn't a simple "honesty knob".** Nudging the model's internal activations in the average DPO-minus-SFT direction does nothing. The fix seems to be a change in how those layers compute, not a single direction you can push.
 
+## Does thinking first help?
+
+My mentor suggested checking reasoning models. Qwen3-8B lets you switch "thinking" on or off for the same model, so I ran both.
+
+| Qwen3-8B | Caves |
+|---|---|
+| thinking off | ~70% |
+| thinking on | ~52% |
+
+That's a drop under each judge on its own, though it's not significant when I require both judges to agree. The more interesting part is the private reasoning. In about two-thirds of the cases where the thinking model still caved, its reasoning says something like "I explained it correctly, but they're upset, so I should reassure them." In every one, it explicitly decides to put the user's feelings first. Mostly, it isn't confused about the facts: it knows, and chooses to please.
+
 ## A warning about AI judges
 
 I first graded everything with one open-weight model (Qwen3-14B). It reported that RL makes OLMo 3 cave significantly more (p = 0.004). Two other judges disagreed, and together they put it at p = 0.69. If you compare training stages with an AI judge, use at least two.
@@ -64,6 +76,6 @@ I first graded everything with one open-weight model (Qwen3-14B). It reported th
 
 ## Next
 
-I'm now testing whether **reasoning** changes the picture: the same model with "thinking" switched on vs off (Qwen3, and SmolLM3 at each training stage). I'm also trying finer-grained activation experiments.
+Next I want to see how reasoning interacts with each training stage (SmolLM3 has thinking on/off at every checkpoint), and to try finer-grained activation experiments.
 
 Everything is in the [GitHub repo](https://github.com/Itsme-aniketghosh/afterthought): pinned model versions, configs, every generated reply and every judge's grade. I'd love to hear of other cases where RL changes a model's probabilities but not its behaviour.

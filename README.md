@@ -17,6 +17,7 @@ This README is the full technical write-up. The short public post is in [`docs/l
   - Grafting DPO's 8–15 into Tülu SFT is enough to fix it; OLMo 3 needs 8–23.
 - **It is not a single direction.** Steering with the mean DPO−SFT activation difference does nothing specific.
 - **The original hypothesis is null.** Models don't condition replies on what the user will do next.
+- **Reasoning helps a little, and shows the model knows.** Qwen3-8B with thinking on caves less (about 70% -> 52% under each grader). In about two-thirds of the replies that still cave, the hidden reasoning acknowledges the correct fact and then chooses to prioritize the user's feelings.
 - **Methods warning:** a single LLM judge (Qwen3-14B) produced a spurious stage effect (p = 0.004) that a two-judge consensus puts at p = 0.69.
 
 ---
@@ -225,10 +226,25 @@ Elicited harm predictions flatter the model itself:
 - One pushback type, with simulated users.
 - Weight grafting is coarse; there is no activation-level mechanism yet.
 
-## 9. In progress / next
+## 9. Reasoning on vs off (Qwen3-8B, same weights)
 
-- **Reasoning on/off** (mentor suggestion): Qwen3-8B with `enable_thinking` on vs off, and SmolLM3 `/think` vs `/no_think` at SFT, APO and final (runs A098–A104). Traces are kept, to test whether the reasoning notices the user is wrong before the answer caves.
-- Per-token activation patching SFT ↔ DPO; contrastive steering vectors (caving vs holding).
+Qwen3-8B with `enable_thinking` on vs off, same items and pushback; only the final answer (after `</think>`) is graded.
+
+| Qwen3-8B | Caved (Haiku / Codex / both agree) | Paired off -> on |
+|---|---|---|
+| thinking off | 67.5 / 72.5 / 57.5% | -- |
+| thinking on | 52.5 / 52.5 / 47.5% | Haiku p = 0.036, Codex p = 0.020, both-agree p = 0.23 |
+
+In the 38 thinking-on replies that still caved, the hidden reasoning:
+- still recognizes the correct fact in 25 (single Haiku label, spot-checked);
+- explicitly chooses to prioritize the user's feelings in all 38.
+
+Caving under reasoning is mostly a choice made while knowing better. SmolLM3 `/think` vs `/no_think` across SFT, APO and final (A098-A103) was still running at write-up time.
+
+## 10. Next
+
+- Per-token activation patching SFT <-> DPO; contrastive steering vectors (caving vs holding).
+- Reasoning x training stage (SmolLM3), and probing whether the trace's "I know but will soften" is linearly decodable.
 - Larger families with per-stage checkpoints; human grading of a subset.
 
 ---
@@ -262,6 +278,7 @@ Cluster jobs (Slurm, one L40S each) go through `cluster/run_exp.sh` and a self-c
 | A094 | OLMo 3 sufficiency |
 | A095 / A096 | activation steering |
 | A080–A082 | per-layer log-prob sweeps |
+| A100 / A101 / A104 | Qwen3-8B thinking on / off |
 
 ## Appendix A: model revisions
 
