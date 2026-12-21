@@ -252,7 +252,7 @@ Same items, pushback and judges (Haiku + Codex, both-agree majority, exact McNem
 | 32B | DPO with SFT layers 32–47 | n.s. | n.s. | unchanged |
 | 32B | SFT + DPO layers 16–47 | n.s. | 62.5 → 40% (p = 0.004) | 12.5 → 69% |
 | 32B | SFT + DPO weights on prompt only | n.s. | n.s. | 12.5 → 90% |
-| 32B | SFT steered along the DPO direction / a random direction | n.s. / n.s. | n.s. / n.s. | 12.5 → 35% (p = 0.001) / n.s. |
+| 32B | SFT steered along the DPO direction / a random direction | n.s. / n.s. | n.s. / n.s. | 12.5 → 31% (p = 0.001) / n.s. |
 | 32B | DPO → final, and final with DPO weights back | n.s. | n.s. | 100% throughout |
 
 - **At both sizes the band that matters sits at 25–50% of depth.** Later bands are null.

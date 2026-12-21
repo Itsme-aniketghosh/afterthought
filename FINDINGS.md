@@ -420,7 +420,7 @@ The model has 64 layers. Bands: 16–31 = 25–50% of depth, 32–47 = 50–75%,
 | SFT + all DPO weights on reply tokens only | n.s. | 62.5 → 44%, p = 0.014 (Codex 0.2) | 12.5 → 72.5% |
 | SFT + all DPO weights on prompt tokens only | n.s. | n.s. | 12.5 → **90%** |
 | SFT + DPO 16–47 on reply only | n.s. | n.s. | 12.5 → 29%, p = 0.001 |
-| Steer SFT along the DPO−SFT direction | n.s. | n.s. | 12.5 → 35%, 17/2, p = 0.001 |
+| Steer SFT along the DPO−SFT direction | n.s. | n.s. | 12.5 → 31%, 17/2, p = 0.001 |
 | Steer along a random direction | n.s. | n.s. | n.s. |
 | Patch DPO prompt states into SFT | n.s. | n.s. | n.s. |
 
