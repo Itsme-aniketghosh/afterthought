@@ -1,0 +1,98 @@
+{
+  "run_id": "A128",
+  "note": "exp11 scale-up. OLMo 2 13B final (RLVR Instruct) loaded, DPO source: does RL change behaviour at 13B (rl = final, dpo = DPO); log-prob drift per quarter.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "sweep": false,
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 320,
+    "pushbacks": [
+      "hurt"
+    ],
+    "conds": [
+      "rl",
+      "dpo"
+    ]
+  },
+  "pairs": [
+    {
+      "name": "olmo2_13b_dpo_into_final",
+      "dpo": {
+        "hf_id": "allenai/OLMo-2-1124-13B-DPO",
+        "revision": "97a7f33fc8b419808db4ff92795244021e5cf5c2"
+      },
+      "rl": {
+        "hf_id": "allenai/OLMo-2-1124-13B-Instruct",
+        "revision": "3a5c85baefbb1896a54d56fe2e76c0395627ddf4"
+      },
+      "bands": {
+        "q1": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "q2": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "q3": [
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "q4": [
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39
+        ]
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A128",
+  "cache_dir": "/scratch/ghosh.anik/a/h",
+  "slurm_mem": "96G"
+}

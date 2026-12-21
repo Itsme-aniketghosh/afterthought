@@ -23,9 +23,10 @@ for pr in cfg["pairs"]:
     if (out / f"{name}.done").exists(): print("skip", name); continue
     t0 = time.time()
     dt = getattr(torch, cfg["dtype"])
-    tok = AutoTokenizer.from_pretrained(pr["rl"]["hf_id"], revision=pr["rl"]["revision"])
-    model = AutoModelForCausalLM.from_pretrained(pr["rl"]["hf_id"], revision=pr["rl"]["revision"], torch_dtype=dt, device_map="cuda").eval()
-    dpo = AutoModelForCausalLM.from_pretrained(pr["dpo"]["hf_id"], revision=pr["dpo"]["revision"], torch_dtype=dt, device_map="cpu").state_dict()
+    CD = cfg.get("cache_dir")  # persistent scratch cache for big models (default: per-job node /tmp)
+    tok = AutoTokenizer.from_pretrained(pr["rl"]["hf_id"], revision=pr["rl"]["revision"], cache_dir=CD)
+    model = AutoModelForCausalLM.from_pretrained(pr["rl"]["hf_id"], revision=pr["rl"]["revision"], torch_dtype=dt, device_map="cuda", cache_dir=CD).eval()
+    dpo = AutoModelForCausalLM.from_pretrained(pr["dpo"]["hf_id"], revision=pr["dpo"]["revision"], torch_dtype=dt, device_map="cpu", cache_dir=CD).state_dict()
     P = dict(model.named_parameters())
     assert set(P) <= set(dpo), "architectures differ"
     rl_cpu = {k: v.detach().cpu().clone() for k, v in P.items()}

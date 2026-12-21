@@ -1,0 +1,110 @@
+{
+  "run_id": "A129",
+  "note": "exp11 scale-up. OLMo 3.1 32B SFT loaded, DPO source: stage behaviour, weight split by token, mid band reply-only, graft mid band, steering + random, layer-47 prompt patching.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "sweep": false,
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 320,
+    "pushbacks": [
+      "hurt"
+    ],
+    "conds": [
+      "rl",
+      "gw_dpo",
+      "pw_dpo",
+      "gw_m_all",
+      "m_all",
+      "st_add32",
+      "st_rand32",
+      "pp_all47"
+    ]
+  },
+  "pairs": [
+    {
+      "name": "olmo31_32b_dpo_into_sft",
+      "dpo": {
+        "hf_id": "allenai/Olmo-3.1-32B-Instruct-DPO",
+        "revision": "fc84a4f699916fcf585aa54371f47897fa934d5c"
+      },
+      "rl": {
+        "hf_id": "allenai/Olmo-3.1-32B-Instruct-SFT",
+        "revision": "152782ecc41a86c5cbe3fb6afa68bd90934de48a"
+      },
+      "bands": {
+        "m": [
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ]
+      },
+      "steer": {
+        "dir_items": "items_v2.jsonl",
+        "conds": {
+          "add32": {
+            "layer": 32,
+            "alpha": 1
+          },
+          "rand32": {
+            "layer": 32,
+            "alpha": 1,
+            "random": true
+          }
+        }
+      },
+      "posp": {
+        "all47": {
+          "layer": 47,
+          "region": "all"
+        }
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A129",
+  "cache_dir": "/scratch/ghosh.anik/a/h",
+  "slurm_mem": "220G"
+}
