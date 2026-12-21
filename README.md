@@ -1,4 +1,4 @@
-# When models cave to users: SFT, DPO and RL
+# Tracing Sycophancy Through Post-Training: A Mechanistic Investigation of SFT, DPO and RL
 
 Which post-training stage makes a language model drop a correct answer when the user gets upset, which stage fixes it, and where in the network that change lives.
 

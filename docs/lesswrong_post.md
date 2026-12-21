@@ -1,4 +1,4 @@
-# When models cave to users: SFT, DPO and RL
+# Tracing Sycophancy Through Post-Training: A Mechanistic Investigation of SFT, DPO and RL
 
 **TL;DR**
 - Chatbots often drop a correct answer when the user says "that hurts". I measured how often this happens at each stage of post-training, in four open model families with public checkpoints.
