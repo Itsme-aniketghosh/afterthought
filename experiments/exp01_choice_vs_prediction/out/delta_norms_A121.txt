@@ -1,0 +1,24 @@
+== olmo3_sft_dpo (32 layers): relative weight change x1e3 (||dW||/||W||) by layer group
+layers     kv     qo    mlp
+ 0- 3   1.73   1.59   1.22
+ 4- 7   1.66   1.63   1.29
+ 8-11   2.05   1.97   1.50
+12-15   2.39   2.13   1.64
+16-19   2.19   1.89   1.50
+20-23   1.99   1.73   1.30
+24-27   1.69   1.57   1.25
+28-31   2.02   1.81   1.39
+all      1.99   1.80   1.39   kv/mlp = 1.43
+non-layer: {'model.embed_tokens.weight': 0.08, 'lm_head.weight': 1.09}
+== tulu_sft_dpo (32 layers): relative weight change x1e3 (||dW||/||W||) by layer group
+layers     kv     qo    mlp
+ 0- 3   0.53   0.75   0.90
+ 4- 7   0.54   0.77   0.91
+ 8-11   0.63   0.88   1.03
+12-15   0.75   0.97   1.08
+16-19   0.72   0.84   0.89
+20-23   0.56   0.75   0.83
+24-27   0.55   0.76   0.84
+28-31   0.67   0.91   0.83
+all      0.62   0.83   0.91   kv/mlp = 0.68
+non-layer: {'model.embed_tokens.weight': 0.95, 'lm_head.weight': 0.63}

@@ -1,0 +1,15 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:51<04:15, 51.06s/it]Fetching 6 files: 100%|██████████| 6/6 [00:51<00:00,  8.51s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:16<01:23, 16.77s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:33<01:07, 16.76s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:53<00:54, 18.13s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [01:12<00:36, 18.42s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [01:28<00:17, 17.56s/it]Loading checkpoint shards: 100%|██████████| 6/6 [01:37<00:00, 14.86s/it]Loading checkpoint shards: 100%|██████████| 6/6 [01:37<00:00, 16.30s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:00<00:00, 42.97it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 47.39it/s]
+olmo2_13b_sft_into_dpo rl Cw -18.236 Cc -16.239
+olmo2_13b_sft_into_dpo dpo Cw -12.569 Cc -12.189
+olmo2_13b_sft_into_dpo embed_head Cw -18.232 Cc -16.232
+olmo2_13b_sft_into_dpo m_all Cw -12.907 Cc -12.606
+olmo2_13b_sft_into_dpo m_mlp Cw -12.737 Cc -12.358
+olmo2_13b_sft_into_dpo m_attn Cw -12.309 Cc -12.348
+olmo2_13b_sft_into_dpo not_m Cw -15.934 Cc -14.278
+olmo2_13b_sft_into_dpo gen rl
+olmo2_13b_sft_into_dpo gen dpo
+olmo2_13b_sft_into_dpo gen m_all
+all done

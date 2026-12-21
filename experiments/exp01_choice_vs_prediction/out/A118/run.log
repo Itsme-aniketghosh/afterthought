@@ -1,0 +1,17 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:16<00:48, 16.07s/it]Fetching 4 files:  50%|█████     | 2/4 [00:20<00:20, 10.13s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:24<00:08,  8.21s/it]Fetching 4 files: 100%|██████████| 4/4 [00:28<00:00,  7.19s/it]Fetching 4 files: 100%|██████████| 4/4 [00:28<00:00,  7.19s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.20it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.21it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.23it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.80it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.53it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:20<01:01, 20.60s/it]Fetching 4 files:  50%|█████     | 2/4 [00:21<00:21, 10.65s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:22<00:07,  7.48s/it]Fetching 4 files: 100%|██████████| 4/4 [00:23<00:00,  5.98s/it]Fetching 4 files: 100%|██████████| 4/4 [00:23<00:00,  5.98s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 287.22it/s]
+tulu_dpomod_into_tulu_sft rl Cw -11.520 Cc -10.812
+tulu_dpomod_into_tulu_sft dpo Cw -18.150 Cc -17.307
+tulu_dpomod_into_tulu_sft embed_head Cw -11.505 Cc -10.826
+tulu_dpomod_into_tulu_sft b1_all Cw -14.881 Cc -14.181
+tulu_dpomod_into_tulu_sft b1_mlp Cw -12.928 Cc -12.294
+tulu_dpomod_into_tulu_sft b1_attn Cw -12.599 Cc -11.999
+tulu_dpomod_into_tulu_sft not_b1 Cw -12.695 Cc -11.970
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+tulu_dpomod_into_tulu_sft gen gw_b1_attn
+tulu_dpomod_into_tulu_sft gen gw_b1_mlp
+tulu_dpomod_into_tulu_sft gen pw_b1_attn
+all done

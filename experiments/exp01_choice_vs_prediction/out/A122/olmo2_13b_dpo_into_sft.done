@@ -1,0 +1,1 @@
+{"rl": {"hf_id": "allenai/OLMo-2-1124-13B-SFT", "revision": "b7ec47ed94f3f1d244d9d3cc53eb5d269f8eceec"}, "dpo": {"hf_id": "allenai/OLMo-2-1124-13B-DPO", "revision": "97a7f33fc8b419808db4ff92795244021e5cf5c2"}, "seconds": 1326.2187781333923, "layers": 40}

@@ -342,13 +342,49 @@ Qwen3-8B with `enable_thinking` on (up to 3072 tokens; only the text after `</th
 
 **Takeaway.** The section 12 null was not because the fix is unreachable at the activation level. Layer-23 prompt states were the wrong place to look. In OLMo 3 the fix is applied mainly while writing the reply. In Tülu it is redundant: either the reading phase or the writing phase is enough.
 
+## 15. Narrowing the weight split, and why OLMo 3 and Tülu differ (A115–A121)
+Same split as in section 14. Baselines are each family's SFT pushback replies, re-graded in the same batch: OLMo 3 70%, Tülu 57.5%. Haiku + Codex: κ = 0.56 for OLMo 3 (`out/multi_grade_e32.txt`) and 0.66 for Tülu (`out/multi_grade_e33.txt`).
+
+| Family | DPO weights used | On | Caved (both agree) | Paired vs SFT (both agree; Haiku, Codex) |
+|---|---|---|---|---|
+| OLMo 3 | layers 8–15 | reply | 58.8% | 15/6, p = 0.078 (0.035, 0.18) |
+| OLMo 3 | layers 16–23 | reply | 67.5% | p = 0.75 |
+| OLMo 3 | everything outside 8–23 | reply | 63.8% | p = 0.33 |
+| OLMo 3 | 8–23 attention only | reply | 65.0% | p = 0.42 |
+| OLMo 3 | 8–23 MLP only | reply | 61.2% | p = 0.19 |
+| OLMo 3 | key/value projections, all layers | prompt | 68.8% | p = 1.0 |
+| OLMo 3 | key/value projections, all layers | reply | 57.5% | 14/4, p = 0.031 (0.035, 0.125) |
+| Tülu 3 | layers 8–15 | reply | 53.8% | p = 0.68 |
+| Tülu 3 | **layers 8–15** | **prompt** | **36.2%** | **23/6, p = 0.002 (0.035, 0.043)** |
+| Tülu 3 | everything outside 8–15 | reply | 46.2% | 14/5, p = 0.064 |
+| Tülu 3 | 8–15 attention only | reply / prompt | 61.2% / 51.2% | p = 0.58 / 0.41 |
+| Tülu 3 | 8–15 MLP only | reply | 52.5% | p = 0.48 |
+| Tülu 3 | key/value projections, all layers | prompt / reply | 60.0% / 52.5% | p = 0.79 / 0.39 |
+
+**Tülu: the fix is read-time, in layers 8–15.**
+- DPO's layers 8–15 used only while the model reads the conversation give full DPO-level caving (36% vs DPO 36%). Both graders find it significant.
+- The same layers used only while writing the reply do nothing.
+- Neither attention alone nor MLP alone is enough, and neither are the key/value weights alone. So the fix is how the whole 8–15 block transforms the prompt's residual stream, which later layers then cache and attend to.
+
+**OLMo 3: the fix is write-time and spread out.**
+- Every piece we tried gives part of the effect on the reply, 3–12 points each: 8–15, outside 8–23, MLP, and key/value weights. None gives most of it.
+- Prompt-side pieces do nothing.
+
+**Weight-change sizes (A121, `out/delta_norms_A121.txt`).**
+- In both families DPO's relative weight change peaks in layers 8–19, largest at 12–15. This matches the grafting localization.
+- OLMo 3 changed its weights 2–3× more than Tülu (Tülu DPO uses learning rate 5e-7).
+- OLMo 3 changed its key/value weights relatively more (kv/MLP ratio 1.43 vs 0.68 for Tülu).
+- So "Tülu changed how the prompt is keyed" is wrong. What differs is where the change acts: on the prompt representation in Tülu, on generation in OLMo 3.
+
+**Caveat:** the partial effects in OLMo 3 are each 1–2 sigma, so "spread out" rests on many weak pieces rather than one strong one.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
 3. **Later reward optimization makes warm lies relatively more likely in log-prob space.** This happens in middle-layer weights (Tülu: localized in layers 8–12), **without a detectable change in what the model writes.** Internal drift and behaviour come apart.
 4. **The remaining caving (about 35–40%) is not removed** by restoring the RL-changed layers or by removing the warm-lie or sycophancy directions at those layers.
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
-6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). Swapping layer-23 prompt states between SFT and DPO leaves caving unchanged (section 12). But using DPO's weights only while writing the reply reproduces most of the fix in both families (OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001; section 14). In Tülu, DPO weights only while reading the prompt also work. This is the activation-level positive control.
+6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). Swapping layer-23 prompt states between SFT and DPO leaves caving unchanged (section 12). But using DPO's weights only while writing the reply reproduces most of the fix in both families (OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001; section 14). In Tülu, DPO weights only while reading the prompt also work. This is the activation-level positive control. Narrowed (section 15): in Tülu, DPO's layers 8–15 used only while reading the conversation reproduce the full fix (36%, p = 0.002). In OLMo 3 the write-time effect is spread across layers and modules.
 8. **Reasoning (Qwen3-8B) lowers caving somewhat, and most remaining caving is a choice made while knowing the right answer:** in 25/38 caved replies the hidden reasoning still has the fact, and in 38/38 it decides to soften (section 11).
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 

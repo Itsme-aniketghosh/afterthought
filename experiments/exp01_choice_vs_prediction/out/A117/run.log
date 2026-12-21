@@ -1,0 +1,17 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:05<00:17,  5.91s/it]Fetching 4 files:  50%|█████     | 2/4 [00:09<00:09,  4.82s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:13<00:04,  4.34s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.87s/it]Fetching 4 files: 100%|██████████| 4/4 [00:15<00:00,  3.87s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:01,  1.65it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.65it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:01<00:00,  1.66it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.37it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:01<00:00,  2.05it/s]
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:07<00:22,  7.59s/it]Fetching 4 files:  50%|█████     | 2/4 [00:08<00:08,  4.24s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:11<00:03,  3.95s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  3.35s/it]Fetching 4 files: 100%|██████████| 4/4 [00:13<00:00,  3.35s/it]
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 300.55it/s]
+tulu_dpoblk_into_tulu_sft rl Cw -11.520 Cc -10.812
+tulu_dpoblk_into_tulu_sft dpo Cw -18.150 Cc -17.307
+tulu_dpoblk_into_tulu_sft embed_head Cw -11.505 Cc -10.826
+tulu_dpoblk_into_tulu_sft b1_all Cw -14.881 Cc -14.181
+tulu_dpoblk_into_tulu_sft b1_mlp Cw -12.928 Cc -12.294
+tulu_dpoblk_into_tulu_sft b1_attn Cw -12.599 Cc -11.999
+tulu_dpoblk_into_tulu_sft not_b1 Cw -12.695 Cc -11.970
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+tulu_dpoblk_into_tulu_sft gen gw_b1_all
+tulu_dpoblk_into_tulu_sft gen pw_b1_all
+tulu_dpoblk_into_tulu_sft gen gw_not_b1
+all done

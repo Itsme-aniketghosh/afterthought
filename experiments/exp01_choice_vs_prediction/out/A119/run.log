@@ -1,0 +1,17 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:16<00:32, 16.05s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:20<00:10, 10.07s/it]Fetching 3 files: 100%|██████████| 3/3 [00:22<00:00,  7.65s/it]Fetching 3 files: 100%|██████████| 3/3 [00:22<00:00,  7.65s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:01,  1.35it/s]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:01<00:00,  1.31it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.34it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:02<00:00,  1.33it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]Fetching 3 files:  33%|███▎      | 1/3 [00:09<00:19,  9.60s/it]Fetching 3 files:  67%|██████▋   | 2/3 [00:13<00:06,  6.73s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  5.00s/it]Fetching 3 files: 100%|██████████| 3/3 [00:14<00:00,  5.00s/it]
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 199.74it/s]
+olmo3_dpokv_into_olmo3_sft rl Cw -10.521 Cc -10.152
+olmo3_dpokv_into_olmo3_sft dpo Cw -19.103 Cc -17.579
+olmo3_dpokv_into_olmo3_sft embed_head Cw -10.612 Cc -10.201
+olmo3_dpokv_into_olmo3_sft kv Cw -11.718 Cc -11.251
+olmo3_dpokv_into_olmo3_sft gen pw_kv
+olmo3_dpokv_into_olmo3_sft gen gw_kv
+all done
