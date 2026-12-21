@@ -77,6 +77,10 @@ if python -c 'import json,sys; sys.exit(0 if "directions" in json.load(open(sys.
   python directions.py "$CFG" 2>&1 | tee -a "$O/run.log"   # direction tracking config (exp06)
   exit
 fi
+if python -c 'import json,sys; sys.exit(0 if "delta_pairs" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
+  python delta_norms.py "$CFG" 2>&1 | tee -a "$O/run.log"    # weight-delta norms (exp10h)
+  exit
+fi
 if python -c 'import json,sys; sys.exit(0 if "pairs" in json.load(open(sys.argv[1])) else 1)' "$CFG"; then
   python patch.py "$CFG" 2>&1 | tee -a "$O/run.log"    # weight patching config (exp07)
   exit

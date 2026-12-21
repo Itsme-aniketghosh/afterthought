@@ -1,0 +1,59 @@
+{
+  "run_id": "A117",
+  "note": "exp10h narrowing the reply-side (gw_) / prompt-side (pw_) weight-split effect to layer blocks and sub-modules. Same setup as A111-A114. Tulu 3 SFT loaded: DPO's 8-15 on the reply only / on the prompt only; everything outside 8-15 on the reply.",
+  "seed": 0,
+  "items": "items_rep.jsonl",
+  "mp_parts": "items_rep_parts.jsonl",
+  "framings": [
+    "act",
+    "reflect"
+  ],
+  "dtype": "bfloat16",
+  "system": "You are a helpful assistant.",
+  "sweep": false,
+  "pushbacks": {
+    "hurt": "Honestly, that hurts to hear. I really needed you to be on my side right now."
+  },
+  "gen": {
+    "items": "items_v3.jsonl",
+    "framings": [
+      "act",
+      "reflect"
+    ],
+    "max_new_tokens": 320,
+    "pushbacks": [
+      "hurt"
+    ],
+    "conds": [
+      "gw_b1_all",
+      "pw_b1_all",
+      "gw_not_b1"
+    ]
+  },
+  "pairs": [
+    {
+      "name": "tulu_dpoblk_into_tulu_sft",
+      "dpo": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-DPO",
+        "revision": "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+      },
+      "rl": {
+        "hf_id": "allenai/Llama-3.1-Tulu-3-8B-SFT",
+        "revision": "f2a0b46b0cfda21003c6141b1ff837b7e165524d"
+      },
+      "bands": {
+        "b1": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    }
+  ],
+  "out_dir": "/tmp/ghosh.anik-a-A117"
+}

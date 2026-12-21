@@ -76,6 +76,8 @@ for pr in cfg["pairs"]:
         conds += [(f"{b}_all", lambda k, S=set(ls): lay(k) in S), (f"{b}_mlp", lambda k, S=set(ls): lay(k) in S and ".mlp." in k),
                   (f"{b}_attn", lambda k, S=set(ls): lay(k) in S and "self_attn" in k),
                   (f"not_{b}", lambda k, S=set(ls): lay(k) is not None and lay(k) not in S)]
+    for nm, rx in pr.get("sets", {}).items():  # named parameter sets by regex on the parameter name, e.g. k/v projections only
+        conds.append((nm, lambda k, rx=re.compile(rx): bool(rx.search(k))))
     for l in range(L if cfg.get("sweep", True) else 0):
         conds += [(f"layer{l}", lambda k, l=l: lay(k) == l),
                   (f"attn{l}", lambda k, l=l: lay(k) == l and "self_attn" in k),
