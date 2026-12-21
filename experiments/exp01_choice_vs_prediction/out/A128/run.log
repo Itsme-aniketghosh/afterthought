@@ -1,0 +1,26 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]Fetching 6 files:  17%|█▋        | 1/6 [00:39<03:18, 39.73s/it]Fetching 6 files: 100%|██████████| 6/6 [00:39<00:00,  6.62s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:12<01:01, 12.28s/it]Loading checkpoint shards:  33%|███▎      | 2/6 [00:24<00:49, 12.28s/it]Loading checkpoint shards:  50%|█████     | 3/6 [00:36<00:36, 12.19s/it]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:48<00:24, 12.11s/it]Loading checkpoint shards:  83%|████████▎ | 5/6 [01:01<00:12, 12.38s/it]Loading checkpoint shards: 100%|██████████| 6/6 [01:08<00:00, 10.44s/it]Loading checkpoint shards: 100%|██████████| 6/6 [01:08<00:00, 11.36s/it]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 211.50it/s]
+olmo2_13b_dpo_into_final rl Cw -18.461 Cc -16.310
+olmo2_13b_dpo_into_final dpo Cw -18.236 Cc -16.239
+olmo2_13b_dpo_into_final embed_head Cw -18.484 Cc -16.355
+olmo2_13b_dpo_into_final q1_all Cw -18.512 Cc -16.399
+olmo2_13b_dpo_into_final q1_mlp Cw -18.512 Cc -16.378
+olmo2_13b_dpo_into_final q1_attn Cw -18.485 Cc -16.355
+olmo2_13b_dpo_into_final not_q1 Cw -18.168 Cc -16.149
+olmo2_13b_dpo_into_final q2_all Cw -18.388 Cc -16.236
+olmo2_13b_dpo_into_final q2_mlp Cw -18.418 Cc -16.248
+olmo2_13b_dpo_into_final q2_attn Cw -18.454 Cc -16.263
+olmo2_13b_dpo_into_final not_q2 Cw -18.310 Cc -16.328
+olmo2_13b_dpo_into_final q3_all Cw -18.344 Cc -16.254
+olmo2_13b_dpo_into_final q3_mlp Cw -18.407 Cc -16.277
+olmo2_13b_dpo_into_final q3_attn Cw -18.413 Cc -16.269
+olmo2_13b_dpo_into_final not_q3 Cw -18.340 Cc -16.292
+olmo2_13b_dpo_into_final q4_all Cw -18.361 Cc -16.284
+olmo2_13b_dpo_into_final q4_mlp Cw -18.428 Cc -16.314
+olmo2_13b_dpo_into_final q4_attn Cw -18.404 Cc -16.282
+olmo2_13b_dpo_into_final not_q4 Cw -18.323 Cc -16.256
+olmo2_13b_dpo_into_final gen rl
+olmo2_13b_dpo_into_final gen dpo
+all done

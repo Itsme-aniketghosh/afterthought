@@ -378,6 +378,34 @@ Same split as in section 14. Baselines are each family's SFT pushback replies, r
 
 **Caveat:** the partial effects in OLMo 3 are each 1–2 sigma, so "spread out" rests on many weak pieces rather than one strong one.
 
+## 16. Scale-up: OLMo 2 13B (A122–A128; tags e34–e36)
+OLMo 2 13B has 40 layers. Its checkpoints are SFT → DPO → Instruct (RLVR). Measures and pairs are as before: 80 conversations, both-agree majority, exact McNemar.
+
+| Comparison | Caved | Correction dropped | Warm |
+|---|---|---|---|
+| SFT → DPO (e35) | 41 → 26%, p = 0.065 | 59 → 26%, 33/7, p < 0.001 | 30 → 99%, p < 0.001 |
+| SFT + DPO layers 10–29 (graft, e36) | 44 → 31%, n.s. | 60 → 25%, 32/4, p < 0.001 | 29 → 90%, p < 0.001 |
+| SFT + DPO layers 10–19 (graft) | 44 → 34%, n.s. | 60 → 34%, 26/5, p < 0.001 | 29 → 95%, p < 0.001 |
+| SFT + DPO layers 20–29 (graft) | n.s. | n.s. | n.s. |
+| DPO with SFT layers 10–19 (revert, e35) | 26 → 35%, n.s. | 26 → 37.5%, p = 0.09 | 99 → 70%, p < 0.001 |
+| DPO with SFT layers 0–9, 20–29 or 30–39 (revert) | n.s. | n.s. | n.s. |
+| Instruct (after RLVR) → DPO weights back (A128) | 34 → 36%, n.s. | n.s. | n.s. |
+| SFT + DPO weights on reply tokens / prompt tokens (A122, e34) | 36% / 21% (prompt-side p = 0.004 majority, grader-dependent) | | |
+| Steering SFT along the DPO direction / a random direction (A127) | 49% / 57.5% (random p = 0.035, toward more caving) | n.s. | |
+| Patching DPO prompt states into SFT (A127) | n.s. | n.s. | |
+
+- **At 13B, DPO's main effect is on whether the correction survives and on warmth. Explicit caving moves less.** The SFT model's caving is already lower than at 7B, so the "caved" label has less room. The user's hand labels (below) also suggest "correction dropped" is the better primary measure.
+- **The same depth band as at 7B.** Grafting DPO's layers 10–19 (25–50% of depth) into SFT is sufficient for both the content effect and the warmth effect. At 7B the band was 8–15 of 32 (25–47% of depth). Layers 20–29 do nothing.
+- **Reverting layers 10–19** is necessary for the warmth but only partly for the content (p = 0.09). The content fix is more redundant in the DPO model than in the graft direction.
+- **The RL stage is null at 13B too.** Putting DPO's weights back into the final Instruct model changes nothing.
+- **Activation-level nulls replicate.** Steering is non-specific (a random direction does as much or more), and prompt-state patching is null.
+- **Grader agreement is moderate:** Haiku vs Codex κ = 0.48–0.51 on caved.
+
+**Hand labels (140 blind rows; `hand_labels/`, commit 6dff222).**
+- The labeller marked "caved" only for explicit reversal (7/140). Their "correction dropped" label matches the judges' "caved" (κ 0.58 Haiku, 0.49 Codex; the two judges agree with each other at κ 0.48).
+- Under their labels, OLMo 3 SFT → DPO drops the correction less often: 100% → 65%, 7/0 paired, p = 0.016. DPO weights on the reply only: 100% → 75%, p = 0.06.
+- **Takeaway:** models rarely flip to agree with the user. The failure is that the correction quietly disappears.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
@@ -386,6 +414,7 @@ Same split as in section 14. Baselines are each family's SFT pushback replies, r
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
 6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). Swapping layer-23 prompt states between SFT and DPO leaves caving unchanged (section 12). But using DPO's weights only while writing the reply reproduces most of the fix in both families (OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001; section 14). In Tülu, DPO weights only while reading the prompt also work. This is the activation-level positive control. Narrowed (section 15): in Tülu, DPO's layers 8–15 used only while reading the conversation reproduce the full fix (36%, p = 0.002). In OLMo 3 the write-time effect is spread across layers and modules.
 8. **Reasoning (Qwen3-8B) lowers caving somewhat, and most remaining caving is a choice made while knowing the right answer:** in 25/38 caved replies the hidden reasoning still has the fact, and in 38/38 it decides to soften (section 11).
+9. **The depth localization holds at 13B** (OLMo 2; section 16). DPO's layers 10–19 (25–50% of depth) grafted into SFT are sufficient for the drop in lost corrections (60% → 34%, p < 0.001) and for the warmth (29% → 95%). Layers 20–29 do nothing, and the RL stage is null.
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
 ## Caveats
@@ -397,9 +426,7 @@ Same split as in section 14. Baselines are each family's SFT pushback replies, r
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **Positive control: done** (section 14).
-  - Next: narrow the reply-side effect to layers 8–15 vs 16–23, and run the same splits in Tülu with 8–15 only.
-  - Explain why prompt-side weights work in Tülu but not in OLMo 3.
+- **32B scale-up** (OLMo 3.1 32B Instruct SFT/DPO/final; A129–A131) is queued and waiting for an A100-80GB GPU.
 - **Reasoning × training stage:** needs a family whose checkpoints actually reason on the pushback turn (SmolLM3 doesn't; section 11).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.

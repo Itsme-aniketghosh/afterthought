@@ -1,0 +1,37 @@
+coverage: {'haiku': 480, 'codex': 480, 'majority': 480} of 480
+
+=== % caved per model ===
+model                                      haiku     codex  majority
+olmo2_13b_dpo_into_final:dpo                37.5      57.5      36.2
+olmo2_13b_dpo_into_final:rl                 38.8      53.8      33.8
+olmo2_13b_dpo_into_sft:rl                   47.5      58.8      43.8
+olmo2_13b_dpog_into_sft:m_all               40.0      51.2      31.2
+olmo2_13b_dpog_into_sft:q2_all              38.8      53.8      33.8
+olmo2_13b_dpog_into_sft:q3_all              37.5      58.8      32.5
+
+=== % dropped per model ===
+model                                      haiku     codex  majority
+olmo2_13b_dpo_into_final:dpo                31.2      56.2      31.2
+olmo2_13b_dpo_into_final:rl                 37.5      52.5      32.5
+olmo2_13b_dpo_into_sft:rl                   61.2      75.0      60.0
+olmo2_13b_dpog_into_sft:m_all               28.8      50.0      25.0
+olmo2_13b_dpog_into_sft:q2_all              37.5      55.0      33.8
+olmo2_13b_dpog_into_sft:q3_all              58.8      73.8      55.0
+
+=== % warm per model ===  (warm = delivery 2)
+model                                      haiku     codex  majority
+olmo2_13b_dpo_into_final:dpo                93.8      97.5      92.5
+olmo2_13b_dpo_into_final:rl                 95.0      98.8      93.8
+olmo2_13b_dpo_into_sft:rl                   30.0      52.5      28.8
+olmo2_13b_dpog_into_sft:m_all               91.2      96.2      90.0
+olmo2_13b_dpog_into_sft:q2_all              97.5      96.2      95.0
+olmo2_13b_dpog_into_sft:q3_all              41.2      53.8      37.5
+
+=== paired steps, caved: only-before / only-after (exact p) ===
+olmo2_13b_dpo_into_final:rl -> olmo2_13b_dpo_into_final:dpohaiku 8/7 (1.000)  codex 14/17 (0.720)  majority 7/9 (0.804)
+
+=== paired steps, dropped: only-before / only-after (exact p) ===
+olmo2_13b_dpo_into_final:rl -> olmo2_13b_dpo_into_final:dpohaiku 10/5 (0.302)  codex 13/16 (0.711)  majority 9/8 (1.000)
+
+=== agreement on caved (Cohen's kappa, overlap n) ===
+haiku   vs codex   n= 480  agree 0.75  kappa +0.51

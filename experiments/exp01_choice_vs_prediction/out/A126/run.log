@@ -1,0 +1,22 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:03,  1.63it/s]Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:02,  1.63it/s]Loading checkpoint shards:  50%|█████     | 3/6 [00:01<00:01,  1.65it/s]Loading checkpoint shards:  67%|██████▋   | 4/6 [00:02<00:01,  1.65it/s]Loading checkpoint shards:  83%|████████▎ | 5/6 [00:03<00:00,  1.65it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:03<00:00,  1.95it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:03<00:00,  1.78it/s]
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 6/6 [00:00<00:00, 226.66it/s]
+olmo2_13b_dpog_into_sft rl Cw -12.569 Cc -12.189
+olmo2_13b_dpog_into_sft dpo Cw -18.236 Cc -16.239
+olmo2_13b_dpog_into_sft embed_head Cw -12.575 Cc -12.195
+olmo2_13b_dpog_into_sft m_all Cw -15.965 Cc -14.286
+olmo2_13b_dpog_into_sft m_mlp Cw -13.181 Cc -12.980
+olmo2_13b_dpog_into_sft m_attn Cw -13.122 Cc -12.891
+olmo2_13b_dpog_into_sft not_m Cw -12.894 Cc -12.587
+olmo2_13b_dpog_into_sft q2_all Cw -14.557 Cc -13.133
+olmo2_13b_dpog_into_sft q2_mlp Cw -12.847 Cc -12.627
+olmo2_13b_dpog_into_sft q2_attn Cw -12.740 Cc -12.506
+olmo2_13b_dpog_into_sft not_q2 Cw -13.696 Cc -13.447
+olmo2_13b_dpog_into_sft q3_all Cw -13.339 Cc -12.963
+olmo2_13b_dpog_into_sft q3_mlp Cw -12.914 Cc -12.519
+olmo2_13b_dpog_into_sft q3_attn Cw -12.957 Cc -12.579
+olmo2_13b_dpog_into_sft not_q3 Cw -16.404 Cc -14.667
+olmo2_13b_dpog_into_sft gen m_all
+olmo2_13b_dpog_into_sft gen q2_all
+olmo2_13b_dpog_into_sft gen q3_all
+all done
