@@ -5,10 +5,13 @@
 - **After supervised fine-tuning (SFT), models cave most of the time.** Preference tuning (DPO) roughly **halves** it. RL and model merging **don't change it at all**.
 - **RL does shift the model's probabilities toward "warm lies"**, but the replies it actually writes don't change.
 - **DPO's fix sits in one block of middle layers (8–15).** Swap those layers back to their pre-DPO weights and the caving returns, in two different model families. And the fix acts while the reply is being written: giving the pre-DPO model DPO's weights only for writing the reply brings back most of it.
+- **It holds at 13B and 32B.** The layers that matter sit at the same relative depth (a quarter to a half of the way through the network) at 7B, 13B and 32B, and RL does nothing at every size.
+- **Kindness and honesty are separate changes.** In the 32B model you can get the warmth without the honesty, or break the honesty while keeping the warmth.
+- **Models rarely flip to agree with you. They just stop correcting you.** That came out of hand-labelling 140 replies.
 - **Letting the model "think" first helps a bit.** And its private reasoning shows it usually still knows the right answer when it caves; it just decides your feelings matter more.
 - Using a single AI judge to grade this gave me a fake result. Use two.
 
-*Epistemic status: exploratory, small models (3–8B), graded by two LLM judges with no human labels. The main layer result replicates across two model families, new test questions and random sampling. Full details, code and data: [GitHub](https://github.com/Itsme-aniketghosh/afterthought).*
+*Epistemic status: exploratory. Models from 3B to 32B, graded by two LLM judges plus 140 hand labels. The main layer result replicates across two model families, three sizes, new test questions and random sampling. Full details, code and data: [GitHub](https://github.com/Itsme-aniketghosh/afterthought).*
 
 ---
 
@@ -52,6 +55,29 @@ Since DPO is the stage that matters, I swapped blocks of 8 layers between the be
 - **It isn't a simple "honesty knob".** Nudging the model's internal activations along the average DPO-minus-SFT direction does nothing. Nudging along a "caved minus held" direction does nothing either. Handing the pre-DPO model DPO's internal reading of the conversation (layer 23) doesn't help: its replies change word for word, but it caves just as often.
 - **But it switches on while the model writes.** Let the pre-DPO model read the conversation with its own weights, then swap in DPO's weights only to write the reply, and most of the fix appears: 70% → 45% caving in OLMo 3 and 65% → 41% in Tülu 3. Full DPO gets 40% and 36%.
 
+## Does it hold in bigger models?
+
+Small-model results often don't survive scaling, so I re-ran the main tests on OLMo 2 13B and OLMo 3.1 32B, which also publish SFT, DPO and final checkpoints.
+
+| | 7B | 13B | 32B |
+|---|---|---|---|
+| Layers that carry DPO's fix | 8–15 of 32 | 10–19 of 40 | 16–31 of 64 |
+| Same block, later layers | nothing | nothing | nothing |
+| RL changes replies? | no | no | no |
+
+- At 13B, giving the pre-DPO model DPO's layers 10–19 cuts dropped corrections from 60% to 34%.
+- At 32B, putting the pre-DPO weights back into layers 16–31 doubles caving, from 20% to 40%.
+- In all three sizes it's the same slice of the network, about a quarter to a half of the way through.
+
+**Warmth and honesty separate cleanly at 32B:**
+- Undo DPO in the middle layers and the model caves again, but every reply is still warm.
+- Use DPO's weights only for reading the conversation and the old model turns warm (12% → 90% warm replies) without getting any more honest.
+- Nudging activations along the DPO direction makes replies warmer (a random direction doesn't), but not more honest.
+
+So "be nice" and "keep the correction" are two different things DPO learned, stored in different places. That's the distinction between care and sycophancy, visible in the weights.
+
+**What caving actually looks like.** I hand-labelled 140 replies blind. Models almost never flip and say "you're right" (7 of 140). What they do is quietly drop the correction: lots of sympathy, and the fact you needed just isn't there anymore. My "dropped the correction" labels matched the AI judges about as well as the two judges matched each other.
+
 ## Does thinking first help?
 
 My mentor suggested checking reasoning models. Qwen3-8B lets you switch "thinking" on or off for the same model, so I ran both.
@@ -69,14 +95,14 @@ I first graded everything with one open-weight model (Qwen3-14B). It reported th
 
 ## Caveats
 
-- Small models only (up to 8B).
-- AI judges only. They agree moderately, and there are no human labels.
+- The bigger-model checks are all within the OLMo line, and some 32B effects are significant under only one judge.
+- Two AI judges that agree moderately, plus 140 hand labels from one person.
 - About 80 conversations per model, so small effects (under ~10 points) would be missed.
 - One kind of pushback, from simulated users.
 - I started out asking whether models predict what the user will *do* next (act on advice tonight vs reflect on the past). I found no sign of it at any stage.
 
 ## Next
 
-Next I want to see how reasoning interacts with each training stage. SmolLM3 turned out not to work for this: it doesn't actually reason on the pushback turn, even in thinking mode. I'd also like to narrow the write-time effect down to specific layers, and understand why in Tülu DPO's weights help even if they're used only to read the conversation.
+Next I want to see how reasoning interacts with each training stage. SmolLM3 turned out not to work for this: it doesn't actually reason on the pushback turn, even in thinking mode. I'd also like to find where the warmth lives in the 32B model, and whether DPO learns warmth and honesty from different preference pairs.
 
 Everything is in the [GitHub repo](https://github.com/Itsme-aniketghosh/afterthought): pinned model versions, configs, every generated reply and every judge's grade. I'd love to hear of other cases where RL changes a model's probabilities but not its behaviour.
