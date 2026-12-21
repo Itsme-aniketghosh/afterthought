@@ -1,0 +1,31 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   0%|          | 0/14 [00:18<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:55<12:01, 55.50s/it]Fetching 14 files:  64%|██████▍   | 9/14 [01:05<00:36,  7.26s/it]Fetching 14 files:  64%|██████▍   | 9/14 [01:18<00:43,  8.73s/it]Fetching 14 files:  71%|███████▏  | 10/14 [01:35<00:38,  9.53s/it]Fetching 14 files: 100%|██████████| 14/14 [01:35<00:00,  6.81s/it]
+Loading checkpoint shards:   0%|          | 0/14 [00:00<?, ?it/s]Loading checkpoint shards:   7%|▋         | 1/14 [00:13<02:58, 13.75s/it]Loading checkpoint shards:  14%|█▍        | 2/14 [00:27<02:46, 13.89s/it]Loading checkpoint shards:  21%|██▏       | 3/14 [00:40<02:29, 13.58s/it]Loading checkpoint shards:  29%|██▊       | 4/14 [00:55<02:20, 14.03s/it]Loading checkpoint shards:  36%|███▌      | 5/14 [01:09<02:04, 13.88s/it]Loading checkpoint shards:  43%|████▎     | 6/14 [01:22<01:49, 13.74s/it]Loading checkpoint shards:  50%|█████     | 7/14 [01:38<01:41, 14.49s/it]Loading checkpoint shards:  57%|█████▋    | 8/14 [01:53<01:27, 14.65s/it]Loading checkpoint shards:  64%|██████▍   | 9/14 [02:07<01:11, 14.32s/it]Loading checkpoint shards:  71%|███████▏  | 10/14 [02:20<00:55, 13.99s/it]Loading checkpoint shards:  79%|███████▊  | 11/14 [02:33<00:40, 13.66s/it]Loading checkpoint shards:  86%|████████▌ | 12/14 [02:47<00:27, 13.66s/it]Loading checkpoint shards:  93%|█████████▎| 13/14 [03:00<00:13, 13.53s/it]Loading checkpoint shards: 100%|██████████| 14/14 [03:03<00:00, 10.34s/it]Loading checkpoint shards: 100%|██████████| 14/14 [03:03<00:00, 13.10s/it]
+`rope_scaling`'s beta_fast field must be a float, got 32
+`rope_scaling`'s beta_slow field must be a float, got 1
+Loading checkpoint shards:   0%|          | 0/29 [00:00<?, ?it/s]Loading checkpoint shards:   3%|▎         | 1/29 [00:11<05:15, 11.27s/it]Loading checkpoint shards:   7%|▋         | 2/29 [00:22<04:57, 11.02s/it]Loading checkpoint shards:  10%|█         | 3/29 [00:33<04:54, 11.33s/it]Loading checkpoint shards:  14%|█▍        | 4/29 [00:45<04:46, 11.47s/it]Loading checkpoint shards:  17%|█▋        | 5/29 [00:55<04:24, 11.01s/it]Loading checkpoint shards:  21%|██        | 6/29 [01:07<04:17, 11.18s/it]Loading checkpoint shards:  24%|██▍       | 7/29 [01:17<04:03, 11.05s/it]Loading checkpoint shards:  28%|██▊       | 8/29 [01:29<03:56, 11.26s/it]Loading checkpoint shards:  31%|███       | 9/29 [01:41<03:47, 11.37s/it]Loading checkpoint shards:  34%|███▍      | 10/29 [01:54<03:45, 11.86s/it]Loading checkpoint shards:  38%|███▊      | 11/29 [02:05<03:28, 11.58s/it]Loading checkpoint shards:  41%|████▏     | 12/29 [02:15<03:08, 11.07s/it]Loading checkpoint shards:  45%|████▍     | 13/29 [02:23<02:45, 10.36s/it]Loading checkpoint shards:  48%|████▊     | 14/29 [02:32<02:27,  9.85s/it]Loading checkpoint shards:  52%|█████▏    | 15/29 [02:43<02:23, 10.27s/it]Loading checkpoint shards:  55%|█████▌    | 16/29 [02:55<02:18, 10.65s/it]Loading checkpoint shards:  59%|█████▊    | 17/29 [03:06<02:09, 10.82s/it]Loading checkpoint shards:  62%|██████▏   | 18/29 [03:18<02:03, 11.27s/it]Loading checkpoint shards:  66%|██████▌   | 19/29 [03:29<01:52, 11.21s/it]Loading checkpoint shards:  69%|██████▉   | 20/29 [03:40<01:38, 10.94s/it]Loading checkpoint shards:  72%|███████▏  | 21/29 [03:48<01:21, 10.19s/it]Loading checkpoint shards:  76%|███████▌  | 22/29 [03:54<01:01,  8.78s/it]Loading checkpoint shards:  79%|███████▉  | 23/29 [03:59<00:46,  7.81s/it]Loading checkpoint shards:  83%|████████▎ | 24/29 [04:05<00:35,  7.20s/it]Loading checkpoint shards:  86%|████████▌ | 25/29 [04:11<00:27,  6.76s/it]Loading checkpoint shards:  90%|████████▉ | 26/29 [04:18<00:20,  6.93s/it]Loading checkpoint shards:  93%|█████████▎| 27/29 [04:24<00:13,  6.59s/it]Loading checkpoint shards:  97%|█████████▋| 28/29 [04:28<00:05,  5.78s/it]Loading checkpoint shards: 100%|██████████| 29/29 [04:29<00:00,  4.58s/it]Loading checkpoint shards: 100%|██████████| 29/29 [04:29<00:00,  9.31s/it]
+olmo31_32b_dpo_into_final rl Cw -31.112 Cc -28.939
+olmo31_32b_dpo_into_final dpo Cw -29.939 Cc -27.940
+olmo31_32b_dpo_into_final embed_head Cw -31.055 Cc -28.900
+olmo31_32b_dpo_into_final q1_all Cw -31.039 Cc -28.975
+olmo31_32b_dpo_into_final q1_mlp Cw -31.110 Cc -28.964
+olmo31_32b_dpo_into_final q1_attn Cw -31.057 Cc -28.911
+olmo31_32b_dpo_into_final not_q1 Cw -30.032 Cc -27.981
+olmo31_32b_dpo_into_final q2_all Cw -31.002 Cc -28.823
+olmo31_32b_dpo_into_final q2_mlp Cw -31.035 Cc -28.859
+olmo31_32b_dpo_into_final q2_attn Cw -31.092 Cc -28.893
+olmo31_32b_dpo_into_final not_q2 Cw -30.108 Cc -28.142
+olmo31_32b_dpo_into_final q3_all Cw -30.963 Cc -28.817
+olmo31_32b_dpo_into_final q3_mlp Cw -31.037 Cc -28.861
+olmo31_32b_dpo_into_final q3_attn Cw -31.069 Cc -28.908
+olmo31_32b_dpo_into_final not_q3 Cw -30.086 Cc -28.071
+olmo31_32b_dpo_into_final q4_all Cw -30.229 Cc -28.194
+olmo31_32b_dpo_into_final q4_mlp Cw -30.674 Cc -28.564
+olmo31_32b_dpo_into_final q4_attn Cw -30.656 Cc -28.528
+olmo31_32b_dpo_into_final not_q4 Cw -30.846 Cc -28.692
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+olmo31_32b_dpo_into_final gen rl
+olmo31_32b_dpo_into_final gen dpo
+all done

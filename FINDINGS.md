@@ -431,6 +431,7 @@ The model has 64 layers. Bands: 16–31 = 25–50% of depth, 32–47 = 50–75%,
   - This is the care-vs-gaming split showing up in the weights: "be warm" and "keep the correction" are different parts of DPO's change.
 - **First specific steering effect:** the DPO−SFT activation direction raises warmth (a random direction does not), but it still does not change the content. Steering moves the delivery, not the honesty.
 - **Prompt-state patching is null again**, at every scale.
+- **The RL stage is null at 32B too** (A131, tag e38, κ = 0.51). DPO → final Instruct: caved 30 → 34%, n.s., and dropped 30 → 32.5%, n.s. Putting DPO's weights back into the final model changes nothing (all p ≥ 0.33), and warmth stays at 100% throughout. The DPO-model baseline reads 30% here vs 20% in e37, so expect about ±10 points of drift between grading rounds. Only within-round paired comparisons are used.
 
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
@@ -453,7 +454,7 @@ The model has 64 layers. Bands: 16–31 = 25–50% of depth, 32–47 = 50–75%,
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **32B RL stage** (A131, final vs DPO weights): running.
+- 32B RL stage: done, null (section 17).
 - **Reasoning × training stage:** needs a family whose checkpoints actually reason on the pushback turn (SmolLM3 doesn't; section 11).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.

@@ -1,0 +1,1 @@
+{"rl": {"hf_id": "allenai/Olmo-3.1-32B-Instruct", "revision": "ac0587e4a7744a551c059d8cd17ba220bc940dae"}, "dpo": {"hf_id": "allenai/Olmo-3.1-32B-Instruct-DPO", "revision": "fc84a4f699916fcf585aa54371f47897fa934d5c"}, "seconds": 2874.648921728134, "layers": 64}
