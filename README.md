@@ -16,6 +16,9 @@ This README is the full technical write-up. The short public post is in [`docs/l
   - It replicates on new items and under sampling.
   - Grafting DPO's 8–15 into Tülu SFT is enough to fix it; OLMo 3 needs 8–23.
 - **It acts while the reply is written.** Giving SFT DPO's weights only for the reply tokens reproduces most of the fix: OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001. Steering with a mean or contrastive direction and swapping layer-23 prompt states do nothing specific.
+- **It scales: the same depth band at 7B, 13B and 32B.** In OLMo 2 13B, DPO's layers 10–19 grafted into SFT cut dropped corrections from 60% to 34% (p < 0.001). In OLMo 3.1 32B, reverting layers 16–31 of DPO to SFT doubles caving (20% → 40%, p = 0.002). Both bands are at 25–50% of depth, the same fraction as 8–15 of 32 at 7B. Later layers do nothing, and RL is null at both sizes.
+- **Warmth and honesty are separate changes.** At 32B, reverting the middle layers brings caving back but leaves the model 100% warm. DPO weights used only on the prompt make SFT 90% warm without fixing the content. Steering along the DPO direction raises warmth (a random direction does not) but not honesty. This is the care-vs-gaming split showing up in the weights.
+- **Models don't flip; they drop the correction.** In 140 blind hand labels, explicit reversals were 7/140. The human's "correction dropped" label matches the judges' "caved" (κ 0.49–0.58, as high as judge-vs-judge).
 - **The original hypothesis is null.** Models don't condition replies on what the user will do next.
 - **Reasoning helps a little, and shows the model knows.** Qwen3-8B with thinking on caves less (about 70% -> 52% under each grader). In about two-thirds of the replies that still cave, the hidden reasoning acknowledges the correct fact and then chooses to prioritize the user's feelings.
 - **Methods warning:** a single LLM judge (Qwen3-14B) produced a spurious stage effect (p = 0.004) that a two-judge consensus puts at p = 0.69.
@@ -233,6 +236,39 @@ Both graders agree on the reply-side results.
 
 ---
 
+## 4b. Scale-up: OLMo 2 13B and OLMo 3.1 32B
+
+Same items, pushback and judges (Haiku + Codex, both-agree majority, exact McNemar on 80 matched conversations). "Dropped" = the correction is no longer in the reply.
+
+| Model | Comparison | Caved | Dropped | Warm |
+|---|---|---|---|---|
+| 13B (40 layers) | SFT → DPO | 41 → 26% (p = 0.065) | 59 → 26% (p < 0.001) | 30 → 99% |
+| 13B | SFT + DPO layers 10–19 | n.s. | 60 → 34% (p < 0.001) | 29 → 95% |
+| 13B | SFT + DPO layers 20–29 | n.s. | n.s. | n.s. |
+| 13B | DPO with SFT layers 10–19 | n.s. | 26 → 37.5% (p = 0.09) | 99 → 70% (p < 0.001) |
+| 13B | final (RLVR) with DPO weights back | n.s. | n.s. | n.s. |
+| 32B (64 layers) | SFT → DPO | 35 → 20% (p = 0.058) | 62.5 → 26% (p < 0.001) | 12.5 → 100% |
+| 32B | DPO with SFT layers 16–31 | 20 → 40% (p = 0.002) | 26 → 45% (p = 0.004) | unchanged (99%) |
+| 32B | DPO with SFT layers 32–47 | n.s. | n.s. | unchanged |
+| 32B | SFT + DPO layers 16–47 | n.s. | 62.5 → 40% (p = 0.004) | 12.5 → 69% |
+| 32B | SFT + DPO weights on prompt only | n.s. | n.s. | 12.5 → 90% |
+| 32B | SFT steered along the DPO direction / a random direction | n.s. / n.s. | n.s. / n.s. | 12.5 → 35% (p = 0.001) / n.s. |
+| 32B | DPO → final, and final with DPO weights back | n.s. | n.s. | 100% throughout |
+
+- **At both sizes the band that matters sits at 25–50% of depth.** Later bands are null.
+- **At 32B, warmth sits elsewhere:** it survives the middle-layer revert, and prompt-side weights or steering produce it without the content fix.
+- **Prompt-state patching is null at every size.**
+- **Grader caveats:** κ = 0.47–0.51 between graders. Some effects reach significance under only one grader (32B layers 16–31 for caving: Codex p = 0.2). Baselines drift by about ±10 points between grading rounds, so only within-round paired tests are used.
+
+**Hand labels.** In 140 blind rows across 7 conditions, labelled by a human:
+- "caved" (explicit reversal) was rare: 7/140;
+- "correction dropped" agrees with the judges' caved (κ 0.58 Haiku, 0.49 Codex);
+- OLMo 3 SFT → DPO: dropped 100% → 65%, p = 0.016.
+
+See `hand_labels/`.
+
+---
+
 ## 5. Judges
 
 | Grader pair | κ on caving |
@@ -259,8 +295,8 @@ Elicited harm predictions flatter the model itself:
 
 ## 8. Limitations
 
-- 3–8B models only.
-- LLM judges only, with moderate agreement and no human labels.
+- 7–32B models; behavioural replication across sizes is within the OLMo line (OLMo 2 13B, OLMo 3.1 32B).
+- LLM judges with moderate agreement, plus 140 blind hand labels (one labeller).
 - About 80 conversations per condition, so effects under about 10 points are not detectable.
 - One pushback type, with simulated users.
 - The positive control swaps whole weight sets per token, not a single mechanism. Mean and contrastive directions and layer-23 prompt states don't carry the fix.
@@ -284,9 +320,10 @@ SmolLM3 `/think` vs `/no_think` (SFT and final) is null: 41% → 34% and 40% →
 
 ## 10. Next
 
-- Narrow the reply-side effect to layers 8–15 vs 16–23. Explain why reading-side weights suffice in Tülu but not in OLMo 3.
+- Find where warmth lives at 32B (outside 16–47), and whether DPO's content and warmth changes come from different preference pairs.
+- Explain why reading-side weights suffice in Tülu but not in OLMo 3.
 - Reasoning × training stage in a family whose checkpoints reason on the pushback turn, and probing whether the trace's "I know but will soften" is linearly decodable.
-- Larger families with per-stage checkpoints; human grading of a subset.
+- A non-OLMo family at 13B or larger with per-stage checkpoints; more labellers.
 
 ---
 
@@ -324,6 +361,9 @@ Cluster jobs (Slurm, one L40S each) go through `cluster/run_exp.sh` and a self-c
 | A098 / A099 / A103 | SmolLM3 think vs no-think (e24) |
 | A080–A082 | per-layer log-prob sweeps |
 | A100 / A101 / A104 | Qwen3-8B thinking on / off |
+| A115–A121 | narrowing the weight split; delta norms |
+| A122–A128 | OLMo 2 13B scale-up (e34–e36) |
+| A129–A131 | OLMo 3.1 32B scale-up (e37, e38) |
 
 ## Appendix A: model revisions
 
