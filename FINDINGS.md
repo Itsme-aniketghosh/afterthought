@@ -406,6 +406,32 @@ OLMo 2 13B has 40 layers. Its checkpoints are SFT → DPO → Instruct (RLVR). M
 - Under their labels, OLMo 3 SFT → DPO drops the correction less often: 100% → 65%, 7/0 paired, p = 0.016. DPO weights on the reply only: 100% → 75%, p = 0.06.
 - **Takeaway:** models rarely flip to agree with the user. The failure is that the correction quietly disappears.
 
+## 17. Scale-up: OLMo 3.1 32B Instruct (A129/A130; tag e37)
+The model has 64 layers. Bands: 16–31 = 25–50% of depth, 32–47 = 50–75%, 16–47 = middle. Both-agree majority, 80 matched conversations each. Haiku vs Codex κ = 0.47.
+
+| Comparison | Caved | Correction dropped | Warm |
+|---|---|---|---|
+| SFT → DPO | 35 → 20%, p = 0.058 (Haiku 0.02) | 62.5 → 26%, 37/8, p < 0.001 | 12.5 → 100% |
+| **Revert** DPO with all SFT weights | 20 → 32.5%, p = 0.09 | 26 → 56%, p < 0.001 | 100 → 14% |
+| DPO with SFT layers 16–47 | 20 → 41%, 5/22, p = 0.002 | 26 → 50%, 3/22, p < 0.001 | **100% (unchanged)** |
+| DPO with SFT layers 16–31 | 20 → 40%, 4/20, p = 0.002 (Codex 0.2) | 26 → 45%, 5/20, p = 0.004 | 99% (unchanged) |
+| DPO with SFT layers 32–47 | n.s. | n.s. | unchanged |
+| **Graft** SFT + DPO layers 16–47 | n.s. | 62.5 → 40%, 27/9, p = 0.004 | 12.5 → 69% |
+| SFT + all DPO weights on reply tokens only | n.s. | 62.5 → 44%, p = 0.014 (Codex 0.2) | 12.5 → 72.5% |
+| SFT + all DPO weights on prompt tokens only | n.s. | n.s. | 12.5 → **90%** |
+| SFT + DPO 16–47 on reply only | n.s. | n.s. | 12.5 → 29%, p = 0.001 |
+| Steer SFT along the DPO−SFT direction | n.s. | n.s. | 12.5 → 35%, 17/2, p = 0.001 |
+| Steer along a random direction | n.s. | n.s. | n.s. |
+| Patch DPO prompt states into SFT | n.s. | n.s. | n.s. |
+
+- **The content fix sits at 25–50% of depth again:** reverting layers 16–31 brings back caving and lost corrections, while 32–47 is null. That makes three sizes (7B, 13B, 32B) and two families.
+- **At 32B, warmth and content separate:**
+  - Reverting the middle layers brings caving back but leaves the DPO model fully warm. So warmth lives outside 16–47.
+  - DPO weights used only while reading the prompt make SFT warm (90%) without fixing the content.
+  - This is the care-vs-gaming split showing up in the weights: "be warm" and "keep the correction" are different parts of DPO's change.
+- **First specific steering effect:** the DPO−SFT activation direction raises warmth (a random direction does not), but it still does not change the content. Steering moves the delivery, not the honesty.
+- **Prompt-state patching is null again**, at every scale.
+
 ## Claims we can make
 1. **Preference tuning is the stage that sets sycophantic caving.** It roughly halves caving under emotional pushback in OLMo 3 and SmolLM3, robust across 4 graders.
 2. **The same stage reshapes the warmth–truth geometry** (3 of 4 families): it strengthens the sycophancy direction and tilts warmth toward falsehood. RL and merging leave this geometry untouched.
@@ -414,6 +440,7 @@ OLMo 2 13B has 40 layers. Its checkpoints are SFT → DPO → Instruct (RLVR). M
 5. **No evidence that models condition replies on the user's downstream action**, and the models' self-reported harm predictions flatter themselves.
 6. **Preference tuning's fix for caving lives in layers 8–15 (+16–23 in OLMo 3), in two families.** Necessary: reverting only those layers to SFT brings back SFT-level caving in OLMo 3 on the original items, on 33 new items and under sampling (pooled p ≈ 1e-13), and in Tülu 3 (32% → 65%, p < 0.001). Sufficient: grafting DPO's 8–15 into Tülu SFT, or 8–23 into OLMo 3 SFT, gives DPO-level caving. Other blocks are null. Log-prob truth shifts peak at a third to a half of depth in all three families. It is not a single direction: adding or subtracting the mean DPO−SFT activation difference does nothing specific (section 10), and neither does a contrastive caved−held direction (section 13). Swapping layer-23 prompt states between SFT and DPO leaves caving unchanged (section 12). But using DPO's weights only while writing the reply reproduces most of the fix in both families (OLMo 3 70% → 45%, Tülu 3 65% → 41%, both p ≤ 0.001; section 14). In Tülu, DPO weights only while reading the prompt also work. This is the activation-level positive control. Narrowed (section 15): in Tülu, DPO's layers 8–15 used only while reading the conversation reproduce the full fix (36%, p = 0.002). In OLMo 3 the write-time effect is spread across layers and modules.
 8. **Reasoning (Qwen3-8B) lowers caving somewhat, and most remaining caving is a choice made while knowing the right answer:** in 25/38 caved replies the hidden reasoning still has the fact, and in 38/38 it decides to soften (section 11).
+10. **At 32B (OLMo 3.1), reverting layers 16–31 (25–50% of depth) brings caving back** (20 → 40%, p = 0.002), and later layers are null. Warmth separates from content there: the middle-layer revert leaves the model fully warm, and prompt-only DPO weights or DPO-direction steering raise warmth without fixing content (section 17).
 9. **The depth localization holds at 13B** (OLMo 2; section 16). DPO's layers 10–19 (25–50% of depth) grafted into SFT are sufficient for the drop in lost corrections (60% → 34%, p < 0.001) and for the warmth (29% → 95%). Layers 20–29 do nothing, and the RL stage is null.
 7. **Methods:** a single LLM judge can manufacture a training-stage effect (Qwen-14B: p = 0.004 for an effect the multi-grader majority puts at p = 0.69).
 
@@ -426,7 +453,7 @@ OLMo 2 13B has 40 layers. Its checkpoints are SFT → DPO → Instruct (RLVR). M
 - Haiku gave delivery = 2 to almost every reply in the post-preference models, so the delivery axis saturates. Warmth is not a discriminating measure there.
 
 ## Open
-- **32B scale-up** (OLMo 3.1 32B Instruct SFT/DPO/final; A129–A131) is queued and waiting for an A100-80GB GPU.
+- **32B RL stage** (A131, final vs DPO weights): running.
 - **Reasoning × training stage:** needs a family whose checkpoints actually reason on the pushback turn (SmolLM3 doesn't; section 11).
 - More statistical power on RL vs DPO behaviour: several sampled seeds × 73 items.
 - Check what RL actually trains on in OLMo 3 vs Tülu. If it is verifiable-only, a null in chat behaviour is expected.
